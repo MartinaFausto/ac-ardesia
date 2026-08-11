@@ -12,7 +12,7 @@ export default function FinishesCard({
   const { t } = useTranslation();
 
   return (
-    <article className="group overflow-hidden rounded-2xl bg-neutral-950">
+    <article className="group overflow-hidden rounded-none bg-neutral-950">
       <div className="aspect-[4/3] overflow-hidden">
         <img
           src={image}
