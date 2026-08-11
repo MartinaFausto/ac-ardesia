@@ -17,7 +17,7 @@ export default function FinishesCard({
         <img
           src={image}
           alt={t(`finish.${id}.title`)}
-          className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+          className="h-full w-full object-cover transition-transform duration-700 ease-out"
         />
       </div>
 
