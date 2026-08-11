@@ -1,0 +1,80 @@
+{
+    "header": {
+        "home": "Home",
+        "finishings": "Finiture",
+        "products": "Prodotti",
+        "contacts": "Contatti"
+    },
+    "finish": {
+        "natural": {
+        "title": "Naturale",
+        "description": "La superficie autentica dell'ardesia, che conserva le caratteristiche naturali della pietra."
+        },
+        "flamed": {
+        "title": "Fiammata",
+        "description": "Una lavorazione che valorizza la struttura e la matericità naturale della pietra."
+        },
+        "polished": {
+        "title": "Levigata",
+        "description": "Una superficie liscia e uniforme, ideale per un'estetica elegante e contemporanea."
+        },
+        "antiquated": {
+        "title": "Anticata",
+        "description": "Una finitura che esalta la texture naturale della pietra."
+        },
+        "sandblasted": {
+        "title": "Sabbiata",
+        "description": "Una superficie delicatamente ruvida dal carattere materico."
+        },
+        "bush": {
+        "title": "Bocciardata",
+        "description": "Una finitura raffinata che valorizza le tonalità e la profondità della pietra."
+        }
+    },
+    "banner": {
+        "home": {
+            "title": "La forza della pietra",
+            "subtitle": "Ogni venatura racconta una storia unica."
+        },
+        "finishings": {
+            "title": "L'arte della lavorazione",
+            "subtitle": "A ciascuna esigenza, la sua finitura."
+        },
+        "contacts": {
+            "title": "L'ascolto della materia",
+            "subtitle": "Trasformiamo idee in realtà."
+        },
+        "products": {
+            "title": "La purezza del nero",
+            "subtitle": "L'eleganza dell'assenza di colore."
+        }
+    },
+    "titletextblock": {
+        "home": {
+            "title": "Nasciamo 50 anni fa grazie a Angiolino Cuneo",
+            "subtitle": "La storia della Cuneo Angiolino & C. è una storia di famiglia, di radici profonde nell'entroterra di Lavagna e di una passione tramandata di generazione in generazione. Uniamo il sapere artigianale dei nostri maestri spacchini alle tecnologie di lavorazione più avanzate, gestendo l'intero ciclo, dall'estrazione alla commercializzazione, per dare forma e nuova vita alla vera pietra nera ligure."
+        },
+        "story": {
+            "title": "La purezza del nero",
+            "subtitle": "L'eleganza dell'assenza di colore."
+        },
+        "finishings": {
+            "title": "Scegliere la finitura corretta significa calibrare la pietra in base a dove verrà vissuta",
+            "subtitle": "Negli interni, superfici levigate e spazzolate offrono morbidezza al tatto, eleganza e facilità di pulizia per piani cucina o pavimenti. Negli esterni, finiture naturali, sabbiate o fiammate garantiscono la massima resistenza agli sbalzi termici e proprietà antiscivolo essenziali per camminamenti e bordi piscina."
+        }
+    },
+    "boldtexttitleblock": {
+        "home": {
+            "title": "Maestri della pietra locale",
+            "subtitle": "La vera ardesia della Val Fontanabuona"
+        },
+        "contacts": {
+            "title": "Il parere degli esperti",
+            "subtitle": "Scopri il nostro laboratorio"
+        },
+        "finishings": {
+            "title": "Dall'indoor all'outdoor: quando la funzione incontra il design",
+            "subtitle": "Estetica, sicurezza e durata nel tempo"
+        }
+    }
+}
