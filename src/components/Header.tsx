@@ -215,28 +215,61 @@ export default function Header() {
             </Link>
           </nav>
 
-          {/* Cambio Lingua Mobile */}
-          <div className="pt-8 border-t border-neutral-800/80 flex items-center justify-between">
-            <span className="text-xs uppercase tracking-widest text-neutral-500">
-              {t("header.language")}
-            </span>
-            <div className="flex gap-3">
-              {languages.map((language) => (
-                <button
-                  key={language.code}
-                  type="button"
-                  onClick={() => changeLanguage(language.code)}
-                  className={`text-xs uppercase tracking-wider px-3 py-1.5 rounded transition-colors ${
-                    i18n.language === language.code
-                      ? "bg-white text-neutral-950 font-medium"
-                      : "text-neutral-400 border border-neutral-800 hover:text-white"
-                  }`}
-                >
-                  {language.label}
-                </button>
-              ))}
-            </div>
+        {/* Cambio Lingua Mobile */}
+        <div className="pt-8 border-t border-neutral-800/80 flex items-center justify-between">
+          <span className="text-xs uppercase tracking-widest text-neutral-500">
+            {t("header.language")}
+          </span>
+
+          <div className="relative">
+            <button
+              type="button"
+              onClick={() => setLanguageOpen((open) => !open)}
+              className="flex items-center gap-2 text-sm font-medium text-white transition-opacity hover:opacity-70"
+            >
+              {currentLanguage}
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                strokeWidth={1.5}
+                stroke="currentColor"
+                className={`h-4 w-4 transition-transform ${
+                  languageOpen ? "rotate-180" : ""
+                }`}
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="m19.5 8.25-7.5 7.5-7.5-7.5"
+                />
+              </svg>
+            </button>
+
+            {languageOpen && (
+              <div className="absolute right-0 bottom-full mb-3 min-w-24 overflow-hidden rounded-xl bg-white py-1 shadow-xl">
+                {languages.map((language) => (
+                  <button
+                    key={language.code}
+                    type="button"
+                    onClick={() => changeLanguage(language.code)}
+                    className={`
+                      block w-full px-4 py-2.5 text-left text-sm transition-colors
+                      ${
+                        i18n.language === language.code
+                          ? "bg-neutral-100 font-medium text-neutral-950"
+                          : "text-neutral-600 hover:bg-neutral-50 hover:text-neutral-950"
+                      }
+                    `}
+                  >
+                    {language.label}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
+        </div>
         </div>
       )}
     </header>
