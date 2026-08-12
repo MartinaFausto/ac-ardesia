@@ -203,7 +203,7 @@ export default function Header() {
           {/* Cambio Lingua Mobile */}
           <div className="pt-8 border-t border-neutral-800/80 flex items-center justify-between">
             <span className="text-xs uppercase tracking-widest text-neutral-500">
-              Lingua / Language
+              {t("header.language")}
             </span>
             <div className="flex gap-3">
               {languages.map((language) => (
