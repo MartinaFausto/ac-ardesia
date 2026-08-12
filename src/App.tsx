@@ -6,10 +6,13 @@ import Header from './components/Header'
 import Finisching from './pages/Finishing';
 import Products from './pages/Products';
 import Footer from './components/Footer';
+import ScrollToTop from './utils/ScrollToTop';
 
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
+
       <Header />
 
       <Routes>
