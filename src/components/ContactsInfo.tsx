@@ -56,7 +56,7 @@ export default function Contacts() {
               {/* Colonna Sede & Dettagli */}
               <div className="lg:col-span-5 lg:border-l lg:border-neutral-200 lg:pl-12 flex flex-col gap-8 text-sm font-light text-neutral-600 leading-relaxed">
                 
-                <div className="pt-4 border-t border-neutral-100 flex justify-between items-end">
+                <div className="pt-4 border-neutral-100 flex justify-between items-end">
 
                     <div>
                     <span className="text-[10px] font-medium uppercase tracking-[0.25em] text-neutral-400 block mb-2">
