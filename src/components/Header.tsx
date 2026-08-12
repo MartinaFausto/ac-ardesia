@@ -183,6 +183,14 @@ export default function Header() {
             </Link>
 
             <Link
+              to="/perche"
+              onClick={() => setMobileMenuOpen(false)}
+              className="border-b border-neutral-800/80 pb-4 hover:text-neutral-400 transition-colors"
+            >
+              {t("header.why")}
+            </Link>
+
+            <Link
               to="/finiture"
               onClick={() => setMobileMenuOpen(false)}
               className="border-b border-neutral-800/80 pb-4 hover:text-neutral-400 transition-colors"
