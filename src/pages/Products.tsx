@@ -1,6 +1,6 @@
 import ImageBanner from "../components/ImageBanner";
 
-import sottile from "../assets/imgs/sottile.jpeg";
+import sottile from "../assets/imgs/sottile.jpg";
 
 export default function Products() {
   return (
