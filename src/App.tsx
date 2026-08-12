@@ -7,6 +7,7 @@ import Finisching from './pages/Finishing';
 import Products from './pages/Products';
 import Footer from './components/Footer';
 import ScrollToTop from './utils/ScrollToTop';
+import Why from './pages/Why';
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/perche" element={<Why />} />
         <Route path="/finiture" element={<Finisching />} />
         <Route path="/prodotti" element={<Products />} />
         <Route path="/contatti" element={<Contacts />} />

@@ -81,6 +81,13 @@ export default function Header() {
           </Link>
 
           <Link
+            to="/perche"
+            className="text-sm text-white/80 transition-colors hover:text-white"
+          >
+            {t("header.why")}
+          </Link>
+
+          <Link
             to="/finiture"
             className="text-sm text-white/80 transition-colors hover:text-white"
           >

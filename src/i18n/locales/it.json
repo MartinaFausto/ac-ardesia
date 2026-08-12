@@ -4,7 +4,8 @@
         "finishings": "Finiture",
         "products": "Prodotti",
         "contacts": "Contatti",
-        "language": "Lingua"
+        "language": "Lingua",
+        "why": "Perchè"
     },
     "finish": {
         "natural": {
@@ -48,6 +49,10 @@
         "products": {
             "title": "La purezza del nero",
             "subtitle": "L'eleganza dell'assenza di colore."
+        },
+        "why": {
+            "title": "L'autenticità della pietra",
+            "subtitle": "Nera non vuol dire ardesia."
         }
     },
     "titletextblock": {
@@ -76,6 +81,10 @@
         "finishings": {
             "title": "Dall'indoor all'outdoor: quando la funzione incontra il design",
             "subtitle": "Estetica, sicurezza e durata nel tempo"
+        },
+        "why": {
+            "title": "Nera per natura, unica per origine",
+            "subtitle": "Conoscere il suo colore nel tempo"
         }
     },
     "contacts": {
