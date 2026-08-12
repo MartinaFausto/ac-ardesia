@@ -1,5 +1,5 @@
 import ImageBanner from "../components/ImageBanner";
-import lastra from "../assets/imgs/lastra.jpeg";
+import lastra from "../assets/imgs/lastra.jpg";
 import BoldTextTitleBlock from "../components/BoldTextTitleBlock";
 import ContactsInfo from "../components/ContactsInfo";
 

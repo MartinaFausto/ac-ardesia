@@ -19,6 +19,8 @@ export default function ImageBanner({
       <img
         src={image}
         alt={altKey ? t(`banner.${altKey}`) : ""}
+        fetchPriority="high"
+        decoding="async"
         className="absolute inset-0 h-full w-full object-cover object-center"
       />
 

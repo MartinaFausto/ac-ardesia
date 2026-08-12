@@ -1,6 +1,6 @@
 import ImageBanner from "../components/ImageBanner";
 import lavagnine from "../assets/imgs/lavagnine.png";
-import sottile from "../assets/imgs/sottile.jpeg";
+import sottile from "../assets/imgs/sottile.jpg";
 import BoldTextTitleBlock from "../components/BoldTextTitleBlock";
 import BulletPoints from "../components/BulletPoints";
 import TitleTextBlock from "../components/TitleTextBlock";
