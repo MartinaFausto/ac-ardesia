@@ -1,8 +1,9 @@
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 
 export default function Contacts() {
   const [copied, setCopied] = useState<string | null>(null);
-
+  const { t } = useTranslation();
   const email = "patrizia@ac-ardesia.com";
   const phone = "+39 0185 929983";
 
@@ -22,7 +23,7 @@ export default function Contacts() {
                 {/* Email */}
                 <div className="group flex flex-col items-start">
                   <span className="text-[10px] font-medium uppercase tracking-[0.25em] text-neutral-400 mb-1">
-                    Email
+                    {t('contacts.email')}
                   </span>
                   <button
                     onClick={() => handleCopy(email, "email")}
@@ -30,7 +31,7 @@ export default function Contacts() {
                   >
                     <span>{email}</span>
                     <span className="text-[10px] uppercase tracking-widest text-neutral-400 border border-neutral-200 px-2 py-0.5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                      {copied === "email" ? "Copiato ✓" : "Copia"}
+                      {copied === "email" ? `${t("contacts.copied")} ✓` : t("contacts.copy")}
                     </span>
                   </button>
                 </div>
@@ -38,7 +39,7 @@ export default function Contacts() {
                 {/* Telefono */}
                 <div className="group flex flex-col items-start">
                   <span className="text-[10px] font-medium uppercase tracking-[0.25em] text-neutral-400 mb-1">
-                    Telefono
+                    {t('contacts.telephone')}
                   </span>
                   <button
                     onClick={() => handleCopy(phone, "phone")}
@@ -46,7 +47,7 @@ export default function Contacts() {
                   >
                     <span>{phone}</span>
                     <span className="text-[10px] uppercase tracking-widest text-neutral-400 border border-neutral-200 px-2 py-0.5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                      {copied === "phone" ? "Copiato ✓" : "Copia"}
+                      {copied === "phone" ? `${t("contacts.copied")} ✓` : t("contacts.copy")}
                     </span>
                   </button>
                 </div>
@@ -60,7 +61,7 @@ export default function Contacts() {
 
                     <div>
                     <span className="text-[10px] font-medium uppercase tracking-[0.25em] text-neutral-400 block mb-2">
-                        Sede Operativa
+                      {t('contacts.location')}
                     </span>
                     <p className="font-normal text-neutral-900">Cuneo Angiolino & C.</p>
                     <p>Via Pian degli Alberi, 29</p>
