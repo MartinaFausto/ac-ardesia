@@ -4,7 +4,6 @@ import Home from './pages/Home'
 import Contacts from './pages/Contacts';
 import Header from './components/Header'
 import Finisching from './pages/Finishing';
-import Products from './pages/Products';
 import Footer from './components/Footer';
 import ScrollToTop from './utils/ScrollToTop';
 import Why from './pages/Why';
