@@ -1,88 +1,101 @@
 {
-    "header": {
-        "home": "Home",
-        "finishings": "Finiture",
-        "products": "Prodotti",
-        "contacts": "Contatti",
-        "language": "Language"
+  "header": {
+    "home": "Home",
+    "finishings": "Finishes",
+    "products": "Products",
+    "contacts": "Contacts",
+    "language": "Language",
+    "why": "Why Us"
+  },
+  "finish": {
+    "natural": {
+      "title": "Natural",
+      "description": "The authentic surface of slate, preserving the natural characteristics of the stone."
     },
-    "finish": {
-        "natural": {
-        "title": "Naturale",
-        "description": "La superficie autentica dell'ardesia, che conserva le caratteristiche naturali della pietra."
-        },
-        "flamed": {
-        "title": "Fiammata",
-        "description": "Una lavorazione che valorizza la struttura e la matericità naturale della pietra."
-        },
-        "polished": {
-        "title": "Levigata",
-        "description": "Una superficie liscia e uniforme, ideale per un'estetica elegante e contemporanea."
-        },
-        "antiquated": {
-        "title": "Anticata",
-        "description": "Una finitura che esalta la texture naturale della pietra."
-        },
-        "sandblasted": {
-        "title": "Sabbiata",
-        "description": "Una superficie delicatamente ruvida dal carattere materico."
-        },
-        "bush": {
-        "title": "Bocciardata",
-        "description": "Una finitura raffinata che valorizza le tonalità e la profondità della pietra."
-        }
+    "flamed": {
+      "title": "Flamed",
+      "description": "A treatment that enhances the natural structure and texture of the stone."
     },
-    "banner": {
-        "home": {
-            "title": "La precisione del taglio",
-            "subtitle": "Ogni venatura racconta una storia unica."
-        },
-        "finishings": {
-            "title": "L'arte della lavorazione",
-            "subtitle": "A ciascuna esigenza, la sua finitura."
-        },
-        "contacts": {
-            "title": "L'ascolto della materia",
-            "subtitle": "Trasformiamo idee in realtà."
-        },
-        "products": {
-            "title": "La purezza del nero",
-            "subtitle": "L'eleganza dell'assenza di colore."
-        }
+    "polished": {
+      "title": "Polished",
+      "description": "A smooth and uniform surface, ideal for an elegant and contemporary aesthetic."
     },
-    "titletextblock": {
-        "home": {
-            "title": "Nata 50 anni fa dall'intuizione di Angiolino Cuneo",
-            "subtitle": "La storia della Cuneo Angiolino & C. è una storia di famiglia, di radici profonde nell'entroterra di Lavagna e di una passione tramandata di generazione in generazione. Uniamo il sapere artigianale dei nostri maestri spacchini alle tecnologie di lavorazione più avanzate, gestendo l'intero ciclo, dall'estrazione alla commercializzazione, per dare forma e nuova vita alla vera pietra nera ligure."
-        },
-        "story": {
-            "title": "La purezza del nero",
-            "subtitle": "L'eleganza dell'assenza di colore."
-        },
-        "finishings": {
-            "title": "Scegliere la finitura corretta significa calibrare la pietra in base a dove verrà vissuta",
-            "subtitle": "Negli interni, superfici levigate e spazzolate offrono morbidezza al tatto, eleganza e facilità di pulizia per piani cucina o pavimenti. Negli esterni, finiture naturali, sabbiate o fiammate garantiscono la massima resistenza agli sbalzi termici e proprietà antiscivolo essenziali per camminamenti e bordi piscina."
-        }
+    "antiquated": {
+      "title": "Antiqued",
+      "description": "A finish that enhances the natural texture of the stone."
     },
-    "boldtexttitleblock": {
-        "home": {
-            "title": "Maestri della pietra locale",
-            "subtitle": "La vera ardesia della Val Fontanabuona"
-        },
-        "contacts": {
-            "title": "Il parere degli esperti",
-            "subtitle": "Scopri il nostro laboratorio"
-        },
-        "finishings": {
-            "title": "Dall'indoor all'outdoor: quando la funzione incontra il design",
-            "subtitle": "Estetica, sicurezza e durata nel tempo"
-        }
+    "sandblasted": {
+      "title": "Sandblasted",
+      "description": "A subtly textured, slightly rough surface with a distinctive material character."
+    },
+    "bush": {
+      "title": "Bush-Hammered",
+      "description": "A refined finish that enhances the tones and depth of the stone."
+    }
+  },
+  "banner": {
+    "home": {
+      "title": "The Precision of Cutting",
+      "subtitle": "Every vein tells a unique story."
+    },
+    "finishings": {
+      "title": "The Art of Craftsmanship",
+      "subtitle": "The right finish for every need."
     },
     "contacts": {
-        "telephone": "Telephone",
-        "email": "Email",
-        "copy": "Copy",
-        "copied": "Copied",
-        "location": "Operating Location"
+      "title": "Listening to the Material",
+      "subtitle": "We turn ideas into reality."
+    },
+    "products": {
+      "title": "The Purity of Black",
+      "subtitle": "The elegance of the absence of color."
+    },
+    "why": {
+      "title": "The Authenticity of Stone",
+      "subtitle": "Black does not mean slate."
     }
+  },
+  "titletextblock": {
+    "home": {
+      "title": "Founded 50 Years Ago by Angiolino Cuneo's Vision",
+      "subtitle": "The story of Cuneo Angiolino & C. is a family story, rooted deeply in the hinterland of Lavagna and driven by a passion passed down from generation to generation. We combine the craftsmanship of our master splitters with the most advanced processing technologies, managing the entire process from extraction to distribution to give shape and new life to authentic Ligurian black stone."
+    },
+    "story": {
+      "title": "The Purity of Black",
+      "subtitle": "The elegance of the absence of color."
+    },
+    "finishings": {
+      "title": "Choosing the right finish means adapting the stone to the environment where it will be experienced",
+      "subtitle": "For interiors, polished and brushed surfaces offer a soft touch, elegance, and easy maintenance for kitchen countertops and floors. Outdoors, natural, sandblasted, or flamed finishes provide maximum resistance to temperature changes and essential anti-slip properties for walkways and pool surrounds."
+    },
+    "why": {
+      "title": "Carried on Shoulders from the Mountains to the Sea",
+      "subtitle": "For centuries, the Lavagnine women walked the paths of the Ligurian hinterland, carrying heavy slate slabs extracted from the quarries on their heads, bringing them towards the villages and the coast. It was hard work that indissolubly linked the stone to the history and culture of the region. Liguria has known this stone for centuries, and it is precisely this knowledge, built through generations, that makes Ligurian slate a reliable choice compared to stones from more recent sources, for which the same historical experience is not yet available."
+    }
+  },
+  "boldtexttitleblock": {
+    "home": {
+      "title": "Masters of Local Stone",
+      "subtitle": "The Authentic Slate of Val Fontanabuona"
+    },
+    "contacts": {
+      "title": "Expert Advice",
+      "subtitle": "Discover Our Workshop"
+    },
+    "finishings": {
+      "title": "From Indoor to Outdoor: Where Function Meets Design",
+      "subtitle": "Aesthetics, Safety, and Lasting Durability"
+    },
+    "why": {
+      "title": "Black by Nature, Unique by Origin",
+      "subtitle": "Understanding Its Color Over Time"
+    }
+  },
+  "contacts": {
+    "telephone": "Phone",
+    "email": "Email",
+    "copy": "Copy",
+    "copied": "Copied",
+    "location": "Operating Facility"
+  }
 }

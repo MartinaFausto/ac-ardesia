@@ -94,12 +94,14 @@ export default function Header() {
             {t("header.finishings")}
           </Link>
 
+          {/*
           <Link
             to="/prodotti"
             className="text-sm text-white/80 transition-colors hover:text-white"
           >
             {t("header.products")}
           </Link>
+          */}
 
           <Link
             to="/contatti"

@@ -20,7 +20,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/perche" element={<Why />} />
         <Route path="/finiture" element={<Finisching />} />
-        <Route path="/prodotti" element={<Products />} />
+        {/*<Route path="/prodotti" element={<Products />} />*/}
         <Route path="/contatti" element={<Contacts />} />
       </Routes>
 
