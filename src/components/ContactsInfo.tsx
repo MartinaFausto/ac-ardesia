@@ -5,7 +5,7 @@ export default function Contacts() {
   const [copied, setCopied] = useState<string | null>(null);
   const { t } = useTranslation();
   const email = "patrizia@ac-ardesia.com";
-  const phone = "+39 0185 929983";
+  const phone = "0185 929983";
 
   const handleCopy = (text: string, key: string) => {
     navigator.clipboard.writeText(text);
