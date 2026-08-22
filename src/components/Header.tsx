@@ -200,6 +200,7 @@ export default function Header() {
               {t("header.finishings")}
             </Link>
 
+            {/*
             <Link
               to="/prodotti"
               onClick={() => setMobileMenuOpen(false)}
@@ -207,6 +208,7 @@ export default function Header() {
             >
               {t("header.products")}
             </Link>
+            */}
 
             <Link
               to="/contatti"

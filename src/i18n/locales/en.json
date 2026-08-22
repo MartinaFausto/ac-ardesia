@@ -35,23 +35,23 @@
   },
   "banner": {
     "home": {
-      "title": "The Precision of Cutting",
+      "title": "The precision of cutting",
       "subtitle": "Every vein tells a unique story."
     },
     "finishings": {
-      "title": "The Art of Craftsmanship",
+      "title": "The art of craftsmanship",
       "subtitle": "The right finish for every need."
     },
     "contacts": {
-      "title": "Listening to the Material",
+      "title": "Listening to the material",
       "subtitle": "We turn ideas into reality."
     },
     "products": {
-      "title": "The Purity of Black",
+      "title": "The purity of black",
       "subtitle": "The elegance of the absence of color."
     },
     "why": {
-      "title": "The Authenticity of Stone",
+      "title": "The authenticity of stone",
       "subtitle": "Black does not mean slate."
     }
   },
@@ -61,7 +61,7 @@
       "subtitle": "The story of Cuneo Angiolino & C. is a family story, rooted deeply in the hinterland of Lavagna and driven by a passion passed down from generation to generation. We combine the craftsmanship of our master splitters with the most advanced processing technologies, managing the entire process from extraction to distribution to give shape and new life to authentic Ligurian black stone."
     },
     "story": {
-      "title": "The Purity of Black",
+      "title": "The purity of black",
       "subtitle": "The elegance of the absence of color."
     },
     "finishings": {
@@ -75,20 +75,20 @@
   },
   "boldtexttitleblock": {
     "home": {
-      "title": "Masters of Local Stone",
-      "subtitle": "The Authentic Slate of Val Fontanabuona"
+      "title": "Masters of local stone",
+      "subtitle": "The authentic slate of Val Fontanabuona"
     },
     "contacts": {
-      "title": "Expert Advice",
-      "subtitle": "Discover Our Workshop"
+      "title": "Expert advice",
+      "subtitle": "Discover our workshop"
     },
     "finishings": {
-      "title": "From Indoor to Outdoor: Where Function Meets Design",
-      "subtitle": "Aesthetics, Safety, and Lasting Durability"
+      "title": "From indoor to outdoor: where function meets design",
+      "subtitle": "Aesthetics, safety, and lasting durability"
     },
     "why": {
-      "title": "Black by Nature, Unique by Origin",
-      "subtitle": "Understanding Its Color Over Time"
+      "title": "Black by nature, unique by origin",
+      "subtitle": "Understanding its color over time"
     }
   },
   "contacts": {
