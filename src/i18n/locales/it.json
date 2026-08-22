@@ -97,5 +97,25 @@
         "copy": "Copia",
         "copied": "Copiato",
         "location": "Sede operativa"
+    },
+    "why": {
+        "bulletPoints": {
+            "color": {
+                "title": "Colore che evolvec nel tempo",
+                "description": "Conosciamo come il nero naturale dell'ardesia ligure si trasforma negli anni, assumendo le sue caratteristiche tonalità grigie."
+            },
+            "aesthetic": {
+                "title": "Estetica autentica",
+                "description": "Le variazioni di tonalità e texture sono parte naturale della pietra e rendono ogni superficie unica."
+            },
+            "experience": {
+                "title": "Esperienza nel tempo",
+                "description": "Una tradizione di posa ci permette di conoscere la pietra non solo quando viene estratta, ma anche dopo decenni di utilizzo."
+            },
+            "durability": {
+                "title": "Una scelta destinata a durare",
+                "description": "Conoscere l'evoluzione naturale dell'ardesia significa poter scegliere consapevolmente un materiale pensato per durare nel tempo."
+            }
+        }
     }
 }

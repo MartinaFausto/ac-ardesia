@@ -97,5 +97,25 @@
     "copy": "Copy",
     "copied": "Copied",
     "location": "Operating Facility"
+  },
+  "why": {
+    "bulletPoints": {
+      "color": {
+        "title": "A color that evolves over time",
+        "description": "We know how the natural black of Ligurian slate transforms over the years, developing its characteristic shades of grey."
+      },
+      "aesthetic": {
+        "title": "Authentic aesthetics",
+        "description": "Variations in tone and texture are a natural part of the stone, making every surface unique."
+      },
+      "experience": {
+        "title": "Experience over time",
+        "description": "A tradition of installation allows us to understand the stone not only when it is extracted, but also after decades of use."
+      },
+      "durability": {
+        "title": "A choice made to last",
+        "description": "Understanding the natural evolution of slate means being able to consciously choose a material designed to last over time."
+      }
+    }
   }
 }

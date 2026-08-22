@@ -4,6 +4,7 @@ import sottile from "../assets/imgs/sottile.jpg";
 import BoldTextTitleBlock from "../components/BoldTextTitleBlock";
 import BulletPoints from "../components/BulletPoints";
 import TitleTextBlock from "../components/TitleTextBlock";
+import { motivations } from "../data/motivations";
 
 export default function Why() {
   return (
@@ -18,7 +19,7 @@ export default function Why() {
             titleKey="why"
         />
 
-        <BulletPoints />
+        <BulletPoints items={motivations} />
 
         <TitleTextBlock
             titleKey="why"
