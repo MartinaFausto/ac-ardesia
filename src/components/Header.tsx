@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import i18n from "../i18n";
 import logo_bianco from "../assets/imgs/logo_bianco.png";
+import { ROUTES } from "../routes/routes";
 
 const languages = [
   { code: "it", label: "IT" },
@@ -81,14 +82,14 @@ export default function Header() {
           </Link>
 
           <Link
-            to="/perche"
+            to={ROUTES.WHY}
             className="text-sm text-white/80 transition-colors hover:text-white"
           >
             {t("header.why")}
           </Link>
 
           <Link
-            to="/finiture"
+            to={ROUTES.FINISHES}
             className="text-sm text-white/80 transition-colors hover:text-white"
           >
             {t("header.finishings")}
@@ -104,7 +105,7 @@ export default function Header() {
           */}
 
           <Link
-            to="/contatti"
+            to={ROUTES.CONTACTS}
             className="text-sm text-white/80 transition-colors hover:text-white"
           >
             {t("header.contacts")}
@@ -185,7 +186,7 @@ export default function Header() {
             </Link>
 
             <Link
-              to="/perche"
+              to={ROUTES.WHY}
               onClick={() => setMobileMenuOpen(false)}
               className="border-b border-neutral-800/80 pb-4 hover:text-neutral-400 transition-colors"
             >
@@ -193,7 +194,7 @@ export default function Header() {
             </Link>
 
             <Link
-              to="/finiture"
+              to={ROUTES.FINISHES}
               onClick={() => setMobileMenuOpen(false)}
               className="border-b border-neutral-800/80 pb-4 hover:text-neutral-400 transition-colors"
             >
@@ -211,7 +212,7 @@ export default function Header() {
             */}
 
             <Link
-              to="/contatti"
+              to={ROUTES.CONTACTS}
               onClick={() => setMobileMenuOpen(false)}
               className="border-b border-neutral-800/80 pb-4 hover:text-neutral-400 transition-colors"
             >

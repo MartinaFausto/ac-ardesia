@@ -1,12 +1,9 @@
 import './App.css'
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Home from './pages/Home'
-import Contacts from './pages/Contacts';
+import { BrowserRouter } from "react-router-dom";
 import Header from './components/Header'
-import Finisching from './pages/Finishing';
 import Footer from './components/Footer';
 import ScrollToTop from './utils/ScrollToTop';
-import Why from './pages/Why';
+import AppRoutes from './routes/AppRoutes';
 
 function App() {
   return (
@@ -15,13 +12,7 @@ function App() {
 
       <Header />
 
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/perche" element={<Why />} />
-        <Route path="/finiture" element={<Finisching />} />
-        {/*<Route path="/prodotti" element={<Products />} />*/}
-        <Route path="/contatti" element={<Contacts />} />
-      </Routes>
+      <AppRoutes />
 
       <Footer />
     </BrowserRouter>
