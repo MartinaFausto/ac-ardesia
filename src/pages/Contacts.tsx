@@ -2,6 +2,7 @@ import ImageBanner from "../components/ImageBanner";
 import lastra from "../assets/imgs/lastra.jpg";
 import BoldTextTitleBlock from "../components/BoldTextTitleBlock";
 import ContactsInfo from "../components/ContactsInfo";
+import TitleTextBlock from "../components/TitleTextBlock";
 
 export default function Contacts() {
   return (
@@ -13,7 +14,12 @@ export default function Contacts() {
         />
 
         <section className="mx-auto max-w-7xl px-6 pb-24 pt-16 sm:px-8 lg:px-12">
+          
           <BoldTextTitleBlock
+            titleKey="contacts"
+          />
+
+          <TitleTextBlock
             titleKey="contacts"
           />
 
