@@ -205,5 +205,23 @@
     "count_one": "{{count}} avaliação no Google",
     "count_other": "{{count}} avaliações no Google",
     "readAll": "Ler todas as avaliações no Google"
+  },
+  "seo": {
+    "home": {
+      "title": "Ardósia da Ligúria do Val Fontanabuona | AC Ardesia",
+      "description": "Há 50 anos trabalhamos a verdadeira ardósia da Ligúria do Val Fontanabuona: telhados, pavimentos, escadas e objetos à medida. Extração, clivagem e transformação em Cicagna."
+    },
+    "finishes": {
+      "title": "Acabamentos da ardósia: polida, flamejada, jateada | AC Ardesia",
+      "description": "Os acabamentos da ardósia da Ligúria para interior e exterior: natural, polida, flamejada, envelhecida, jateada e bujardada. Como escolher o certo."
+    },
+    "products": {
+      "title": "Telhados, pavimentos e escadas em ardósia da Ligúria | AC Ardesia",
+      "description": "Coberturas em ardósia (clássico francês, triplo lígure, recortado), pavimentos à genovesa e de face natural, escadas e objetos à medida em ardósia da Ligúria."
+    },
+    "contacts": {
+      "title": "Contactos e orçamentos, Cicagna (Génova) | AC Ardesia",
+      "description": "Peça um orçamento para telhados, pavimentos e escadas em ardósia da Ligúria. Estamos em Cicagna, Val Fontanabuona (Génova, Itália). Telefone +39 0185 929983."
+    }
   }
 }

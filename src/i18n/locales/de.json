@@ -205,5 +205,23 @@
     "count_one": "{{count}} Bewertung auf Google",
     "count_other": "{{count}} Bewertungen auf Google",
     "readAll": "Alle Bewertungen auf Google lesen"
+  },
+  "seo": {
+    "home": {
+      "title": "Ligurischer Schiefer aus dem Val Fontanabuona | AC Ardesia",
+      "description": "Seit 50 Jahren verarbeiten wir echten ligurischen Schiefer aus dem Val Fontanabuona: Dächer, Böden, Treppen und Objekte nach Maß. Abbau, Spaltung und Bearbeitung in Cicagna."
+    },
+    "finishes": {
+      "title": "Schiefer-Oberflächen: geschliffen, geflammt, gestrahlt | AC Ardesia",
+      "description": "Oberflächen für ligurischen Schiefer innen und außen: naturbelassen, geschliffen, geflammt, antik, sandgestrahlt und gestockt. So wählen Sie die richtige."
+    },
+    "products": {
+      "title": "Schieferdächer, Böden und Treppen aus Ligurien | AC Ardesia",
+      "description": "Schieferdeckungen (klassisch französisch, ligurische Dreifachdeckung, gestanzt), Böden „alla genovese“ und spaltrau, Treppen und Objekte nach Maß aus ligurischem Schiefer."
+    },
+    "contacts": {
+      "title": "Kontakt und Angebote, Cicagna (Genua) | AC Ardesia",
+      "description": "Fordern Sie ein Angebot für Dächer, Böden und Treppen aus ligurischem Schiefer an. Sie finden uns in Cicagna, Val Fontanabuona (Genua). Telefon +39 0185 929983."
+    }
   }
 }

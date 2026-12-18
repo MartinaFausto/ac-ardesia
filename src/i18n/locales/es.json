@@ -205,5 +205,23 @@
     "count_one": "{{count}} reseña en Google",
     "count_other": "{{count}} reseñas en Google",
     "readAll": "Leer todas las reseñas en Google"
+  },
+  "seo": {
+    "home": {
+      "title": "Pizarra de Liguria del Val Fontanabuona | AC Ardesia",
+      "description": "Desde hace 50 años trabajamos la auténtica pizarra de Liguria del Val Fontanabuona: tejados, suelos, escaleras y objetos a medida. Extracción, exfoliación y elaboración en Cicagna."
+    },
+    "finishes": {
+      "title": "Acabados de la pizarra: pulida, flameada, arenada | AC Ardesia",
+      "description": "Los acabados de la pizarra de Liguria para interior y exterior: natural, pulida, flameada, envejecida, arenada y abujardada. Cómo elegir el adecuado."
+    },
+    "products": {
+      "title": "Tejados, suelos y escaleras de pizarra de Liguria | AC Ardesia",
+      "description": "Cubiertas de pizarra (clásico francés, triple ligur, troquelado), suelos a la genovesa y de cara natural, escaleras y objetos a medida en pizarra de Liguria."
+    },
+    "contacts": {
+      "title": "Contacto y presupuestos, Cicagna (Génova) | AC Ardesia",
+      "description": "Solicita un presupuesto para tejados, suelos y escaleras de pizarra de Liguria. Estamos en Cicagna, Val Fontanabuona (Génova, Italia). Teléfono +39 0185 929983."
+    }
   }
 }

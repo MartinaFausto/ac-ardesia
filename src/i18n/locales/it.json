@@ -205,5 +205,23 @@
         "count_one": "{{count}} recensione su Google",
         "count_other": "{{count}} recensioni su Google",
         "readAll": "Leggi tutte le recensioni su Google"
+    },
+    "seo": {
+        "home": {
+            "title": "Ardesia ligure della Val Fontanabuona | AC Ardesia",
+            "description": "Da 50 anni lavoriamo la vera ardesia ligure della Val Fontanabuona: tetti, pavimenti, scale e oggetti su misura. Cava, spacco e lavorazione a Cicagna (GE)."
+        },
+        "finishes": {
+            "title": "Finiture dell'ardesia: levigata, fiammata, sabbiata | AC Ardesia",
+            "description": "Le finiture dell'ardesia ligure per interni ed esterni: naturale, levigata, fiammata, anticata, sabbiata e bocciardata. Come scegliere quella giusta."
+        },
+        "products": {
+            "title": "Tetti, pavimenti e scale in ardesia ligure | AC Ardesia",
+            "description": "Coperture in ardesia (classico francese, triplo ligure, tranciato), pavimenti alla genovese e a spacco, scale e oggetti su misura in ardesia ligure."
+        },
+        "contacts": {
+            "title": "Contatti e preventivi, Cicagna (GE) | AC Ardesia",
+            "description": "Richiedi un preventivo per tetti, pavimenti e scale in ardesia ligure. Ci trovi a Cicagna, in Val Fontanabuona (Genova). Telefono 0185 929983."
+        }
     }
 }

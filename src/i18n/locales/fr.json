@@ -205,5 +205,23 @@
     "count_one": "{{count}} avis sur Google",
     "count_other": "{{count}} avis sur Google",
     "readAll": "Lire tous les avis sur Google"
+  },
+  "seo": {
+    "home": {
+      "title": "Ardoise de Ligurie du Val Fontanabuona | AC Ardesia",
+      "description": "Depuis 50 ans, nous travaillons l'authentique ardoise de Ligurie du Val Fontanabuona : toitures, sols, escaliers et objets sur mesure. Extraction, clivage et façonnage à Cicagna."
+    },
+    "finishes": {
+      "title": "Finitions de l'ardoise : adoucie, flammée, sablée | AC Ardesia",
+      "description": "Les finitions de l'ardoise de Ligurie pour l'intérieur et l'extérieur : naturelle, adoucie, flammée, vieillie, sablée et bouchardée. Comment choisir la bonne."
+    },
+    "products": {
+      "title": "Toitures, sols et escaliers en ardoise de Ligurie | AC Ardesia",
+      "description": "Toitures en ardoise (classique à la française, triple ligure, coupé), sols à la génoise et clivés, escaliers et objets sur mesure en ardoise de Ligurie."
+    },
+    "contacts": {
+      "title": "Contact et devis, Cicagna (Gênes) | AC Ardesia",
+      "description": "Demandez un devis pour vos toitures, sols et escaliers en ardoise de Ligurie. Retrouvez-nous à Cicagna, Val Fontanabuona (Gênes, Italie). Tél. +39 0185 929983."
+    }
   }
 }

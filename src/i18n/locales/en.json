@@ -205,5 +205,23 @@
     "count_one": "{{count}} review on Google",
     "count_other": "{{count}} reviews on Google",
     "readAll": "Read all reviews on Google"
+  },
+  "seo": {
+    "home": {
+      "title": "Ligurian slate from Val Fontanabuona | AC Ardesia",
+      "description": "For 50 years we have worked genuine Ligurian slate from Val Fontanabuona: roofs, floors, stairs and custom objects. Quarrying, splitting and processing in Cicagna, Italy."
+    },
+    "finishes": {
+      "title": "Slate finishes: honed, flamed, sandblasted | AC Ardesia",
+      "description": "Ligurian slate finishes for indoors and outdoors: natural, honed, flamed, antiqued, sandblasted and bush-hammered. How to choose the right one."
+    },
+    "products": {
+      "title": "Ligurian slate roofs, floors and stairs | AC Ardesia",
+      "description": "Slate roofing (French classic, Ligurian triple lap, cut edge), Genoese and natural cleft floors, stairs and custom objects in Ligurian slate."
+    },
+    "contacts": {
+      "title": "Contact and quotes, Cicagna (Genoa) | AC Ardesia",
+      "description": "Request a quote for Ligurian slate roofs, floors and stairs. Find us in Cicagna, Val Fontanabuona (Genoa, Italy). Phone +39 0185 929983."
+    }
   }
 }

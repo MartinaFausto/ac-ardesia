@@ -37,6 +37,48 @@ function updateHeadLinks(pathname: string, language: LanguageCode) {
   addLink({ rel: "alternate", hreflang: "x-default", href: url(DEFAULT_LANGUAGE) });
 }
 
+// Pagina → chiave dei testi "seo.<chiave>" nelle traduzioni
+const SEO_KEYS: Record<string, string> = {
+  "/": "home",
+  "/finishes": "finishes",
+  "/products": "products",
+  "/contacts": "contacts",
+};
+
+// Codici lingua+paese per l'anteprima di condivisione (og:locale)
+const OG_LOCALES: Record<LanguageCode, string> = {
+  it: "it_IT",
+  en: "en_GB",
+  de: "de_DE",
+  fr: "fr_FR",
+  es: "es_ES",
+  pt: "pt_PT",
+};
+
+function setMeta(attribute: "name" | "property", key: string, content: string) {
+  let meta = document.head.querySelector<HTMLMetaElement>(`meta[${attribute}="${key}"]`);
+  if (!meta) {
+    meta = document.createElement("meta");
+    meta.setAttribute(attribute, key);
+    document.head.appendChild(meta);
+  }
+  meta.setAttribute("content", content);
+}
+
+// Titolo della scheda e descrizione mostrati da Google, nella lingua della pagina
+function updateHeadMeta(pathname: string, language: LanguageCode) {
+  const key = SEO_KEYS[stripLanguage(pathname)] ?? "home";
+  const title = i18n.t(`seo.${key}.title`, { lng: language });
+  const description = i18n.t(`seo.${key}.description`, { lng: language });
+
+  document.title = title;
+  setMeta("name", "description", description);
+  setMeta("property", "og:title", title);
+  setMeta("property", "og:description", description);
+  setMeta("property", "og:url", SITE_URL + pathname);
+  setMeta("property", "og:locale", OG_LOCALES[language]);
+}
+
 type LanguageLayoutProps = {
   language: LanguageCode;
 };
@@ -52,6 +94,7 @@ export default function LanguageLayout({ language }: LanguageLayoutProps) {
 
   useEffect(() => {
     updateHeadLinks(pathname, language);
+    updateHeadMeta(pathname, language);
   }, [pathname, language]);
 
   return <Outlet />;
