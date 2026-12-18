@@ -1,5 +1,5 @@
 import ImageBanner from "../components/ImageBanner";
-import lastra from "../assets/imgs/lastra.jpg";
+import lastra_spacco from "../assets/imgs/lastra_spacco.jpg";
 import BoldTextTitleBlock from "../components/BoldTextTitleBlock";
 import ContactsInfo from "../components/ContactsInfo";
 import TitleTextBlock from "../components/TitleTextBlock";
@@ -9,7 +9,7 @@ export default function Contacts() {
     <>     
       <main className="min-h-screen bg-white">
         <ImageBanner
-          image={lastra}
+          image={lastra_spacco}
           titleKey="contacts"
         />
 

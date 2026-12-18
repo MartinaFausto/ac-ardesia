@@ -1,6 +1,196 @@
 {
   "header": {
-    "home": "Home",
-    "contacts": "Contatti"
+    "home": "Inicio",
+    "finishings": "Acabados",
+    "products": "Productos",
+    "contacts": "Contacto",
+    "language": "Idioma"
+  },
+  "finish": {
+    "natural": {
+      "title": "Natural",
+      "description": "La superficie auténtica de la pizarra, que conserva las características naturales de la piedra."
+    },
+    "flamed": {
+      "title": "Flameada",
+      "description": "Un tratamiento que realza la estructura y la textura natural de la piedra."
+    },
+    "polished": {
+      "title": "Pulida",
+      "description": "Una superficie lisa y uniforme, ideal para una estética elegante y contemporánea."
+    },
+    "antiquated": {
+      "title": "Envejecida",
+      "description": "Un acabado que resalta la textura natural de la piedra."
+    },
+    "sandblasted": {
+      "title": "Arenada",
+      "description": "Una superficie ligeramente rugosa de carácter matérico."
+    },
+    "bush": {
+      "title": "Abujardada",
+      "description": "Un acabado refinado que pone en valor los tonos y la profundidad de la piedra."
+    }
+  },
+  "banner": {
+    "home": {
+      "title": "La precisión del corte",
+      "subtitle": "Cada veta cuenta una historia única."
+    },
+    "finishings": {
+      "title": "El arte de la elaboración",
+      "subtitle": "Para cada necesidad, su acabado."
+    },
+    "contacts": {
+      "title": "Escuchar la materia",
+      "subtitle": "Transformamos ideas en realidad."
+    },
+    "products": {
+      "title": "La pureza del negro",
+      "subtitle": "La elegancia de la ausencia de color."
+    }
+  },
+  "titletextblock": {
+    "home": {
+      "title": "Nacida hace 50 años de la intuición de Angiolino Cuneo",
+      "subtitle": "La historia de Cuneo Angiolino & C. es una historia de familia, de raíces profundas en el interior de Lavagna y de una pasión transmitida de generación en generación. Unimos el saber artesanal de nuestros maestros canteros a las tecnologías de elaboración más avanzadas, gestionando todo el ciclo, desde la extracción hasta la comercialización, para dar forma y nueva vida a la auténtica piedra negra de Liguria."
+    },
+    "story": {
+      "title": "La pureza del negro",
+      "subtitle": "La elegancia de la ausencia de color."
+    },
+    "finishings": {
+      "title": "Elegir el acabado correcto significa adaptar la piedra al lugar donde se va a vivir",
+      "subtitle": "En interiores, las superficies pulidas y cepilladas ofrecen suavidad al tacto, elegancia y facilidad de limpieza para encimeras de cocina o suelos. En exteriores, los acabados naturales, arenados o flameados garantizan la máxima resistencia a los cambios de temperatura y las propiedades antideslizantes esenciales para caminos y bordes de piscina."
+    },
+    "why": {
+      "title": "Llevada a hombros desde las montañas hasta el mar",
+      "subtitle": "Durante siglos, las «lavagnine» recorrieron los senderos del interior de Liguria transportando sobre la cabeza las pesadas losas de pizarra extraídas de las canteras, llevándolas hacia los pueblos y la costa. Un trabajo duro, que ha unido para siempre la piedra a la historia y la cultura del territorio. Liguria conoce esta piedra desde hace siglos, y es precisamente este conocimiento, madurado a lo largo de generaciones, lo que hace de la pizarra de Liguria una elección segura frente a piedras de origen más reciente, de las que aún no se tiene la misma experiencia histórica."
+    },
+    "contacts": {
+      "title": "Solicita un presupuesto o una consulta",
+      "subtitle": "Nos encontrarás en Cicagna, en el Val Fontanabuona, provincia de Génova. Para presupuestos y consultas, nuestra oficina está a tu disposición: escríbenos o llámanos. Si quieres ver los materiales en persona, puedes concertar una visita al taller, junto a la oficina."
+    },
+    "products": {
+      "title": "Cada trabajo hecho a medida",
+      "subtitle": "Para conocer todas las soluciones disponibles o solicitar un presupuesto, contacta con nuestra oficina. Para ver los materiales en persona, puedes visitarnos en el taller."
+    },
+    "roofs": {
+      "title": "Cubiertas para tejados",
+      "subtitle": "La pizarra es desde hace siglos la cubierta tradicional de los tejados de Liguria: ligera, resistente y capaz de proteger la casa durante generaciones. Realizamos cubiertas en distintos modelos, para obra nueva y restauraciones."
+    },
+    "objects": {
+      "title": "Objetos",
+      "subtitle": "Tablas de cortar, platos, posavasos y salvamanteles para la mesa, junto con decoraciones de pared cortadas según diseño: del timón al grifo, la pizarra de Liguria toma la forma que desees."
+    },
+    "floors": {
+      "title": "Suelos",
+      "subtitle": "Suelos de pizarra para interior y exterior: desde la tradicional colocación «a la genovesa», con losas octogonales alternadas con tacos claros, hasta los suelos de cara natural para patios, terrazas y caminos."
+    },
+    "stairs": {
+      "title": "Escaleras",
+      "subtitle": "Peldaños, contrahuellas y rellanos de pizarra para interior y exterior, hechos a medida y con el acabado más adecuado para su uso."
+    }
+  },
+  "boldtexttitleblock": {
+    "home": {
+      "title": "Maestros de la piedra local",
+      "subtitle": "La auténtica pizarra del Val Fontanabuona"
+    },
+    "contacts": {
+      "title": "La opinión de los expertos",
+      "subtitle": "Descubre nuestro taller"
+    },
+    "finishings": {
+      "title": "Del interior al exterior: cuando la función se encuentra con el diseño",
+      "subtitle": "Estética, seguridad y durabilidad"
+    },
+    "why": {
+      "title": "Negra por naturaleza, única por origen",
+      "subtitle": "Conocer su color a lo largo del tiempo"
+    },
+    "products": {
+      "title": "De la cantera al proyecto",
+      "subtitle": "Pizarra de Liguria para tejados, suelos, escaleras y objetos"
+    }
+  },
+  "contacts": {
+    "telephone": "Teléfono",
+    "mobile": "Móvil",
+    "email": "Correo electrónico",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "location": "Sede operativa"
+  },
+  "why": {
+    "bulletPoints": {
+      "color": {
+        "title": "Un color que evoluciona con el tiempo",
+        "description": "Sabemos cómo el negro natural de la pizarra de Liguria se transforma con los años, adquiriendo sus característicos tonos grises."
+      },
+      "aesthetic": {
+        "title": "Estética auténtica",
+        "description": "Las variaciones de tono y textura forman parte natural de la piedra y hacen única cada superficie."
+      },
+      "experience": {
+        "title": "Experiencia en el tiempo",
+        "description": "Una larga tradición de colocación nos permite conocer la piedra no solo cuando se extrae, sino también tras décadas de uso."
+      },
+      "durability": {
+        "title": "Una elección hecha para durar",
+        "description": "Conocer la evolución natural de la pizarra significa poder elegir con conocimiento un material pensado para durar en el tiempo."
+      }
+    }
+  },
+  "products": {
+    "nav": {
+      "label": "Secciones de la página",
+      "roofs": "Cubiertas",
+      "floors": "Suelos",
+      "stairs": "Escaleras",
+      "objects": "Objetos"
+    }
+  },
+  "gallery": {
+    "showAll": "Ver todas las fotos ({{total}})",
+    "showLess": "Ver menos",
+    "close": "Cerrar",
+    "previous": "Foto anterior",
+    "next": "Foto siguiente",
+    "objectsAlt": "Objeto de pizarra, foto {{current}} de {{total}}",
+    "roofsAlt": "Cubierta de pizarra, foto {{current}} de {{total}}",
+    "roofs": {
+      "classico-francese": "Clásico francés",
+      "triplo-ligure": "Triple ligur",
+      "tranciato": "Troquelado"
+    },
+    "objects": {
+      "timone": "Timón",
+      "tagliere": "Tabla de cortar",
+      "cuore": "Corazón",
+      "sottobicchieri": "Posavasos",
+      "sottopentola-teiera": "Salvamanteles tetera",
+      "decorazione-fiore": "Decoración de flor",
+      "grifone": "Grifo",
+      "tagliere-lungo": "Tabla de cortar larga",
+      "cuore-traforato": "Corazón calado",
+      "piatto-tondo": "Plato redondo",
+      "tagliere-manico": "Tabla con mango"
+    },
+    "floorsAlt": "Suelo de pizarra, foto {{current}} de {{total}}",
+    "floors": {
+      "genovese": "Suelo a la genovesa",
+      "esterno-spacco": "Exterior de cara natural"
+    },
+    "stairsAlt": "Escalera de pizarra, foto {{current}} de {{total}}",
+    "stairs": {
+      "scala-levigata": "Escalera pulida",
+      "scala-a-spacco": "Escalera de cara natural"
+    },
+    "roofsDescription": {
+      "classico-francese": "Cubierta de líneas regulares y ordenadas, adecuada tanto para edificios tradicionales como contemporáneos.",
+      "triplo-ligure": "La colocación típica de los tejados de Liguria, con las losas superpuestas en tres capas para la máxima protección.",
+      "tranciato": "Losas de bordes troquelados que conservan un aspecto natural y matérico."
+    }
   }
 }

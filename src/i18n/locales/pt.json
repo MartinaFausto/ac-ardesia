@@ -1,6 +1,196 @@
 {
   "header": {
-    "home": "Home",
-    "contacts": "Contatti"
+    "home": "Início",
+    "finishings": "Acabamentos",
+    "products": "Produtos",
+    "contacts": "Contactos",
+    "language": "Idioma"
+  },
+  "finish": {
+    "natural": {
+      "title": "Natural",
+      "description": "A superfície autêntica da ardósia, que conserva as características naturais da pedra."
+    },
+    "flamed": {
+      "title": "Flamejada",
+      "description": "Um tratamento que valoriza a estrutura e a textura natural da pedra."
+    },
+    "polished": {
+      "title": "Polida",
+      "description": "Uma superfície lisa e uniforme, ideal para uma estética elegante e contemporânea."
+    },
+    "antiquated": {
+      "title": "Envelhecida",
+      "description": "Um acabamento que realça a textura natural da pedra."
+    },
+    "sandblasted": {
+      "title": "Jateada",
+      "description": "Uma superfície ligeiramente rugosa, de caráter matérico."
+    },
+    "bush": {
+      "title": "Bujardada",
+      "description": "Um acabamento requintado que valoriza as tonalidades e a profundidade da pedra."
+    }
+  },
+  "banner": {
+    "home": {
+      "title": "A precisão do corte",
+      "subtitle": "Cada veio conta uma história única."
+    },
+    "finishings": {
+      "title": "A arte da transformação",
+      "subtitle": "Para cada necessidade, o seu acabamento."
+    },
+    "contacts": {
+      "title": "Ouvir a matéria",
+      "subtitle": "Transformamos ideias em realidade."
+    },
+    "products": {
+      "title": "A pureza do negro",
+      "subtitle": "A elegância da ausência de cor."
+    }
+  },
+  "titletextblock": {
+    "home": {
+      "title": "Nascida há 50 anos da intuição de Angiolino Cuneo",
+      "subtitle": "A história da Cuneo Angiolino & C. é uma história de família, de raízes profundas no interior de Lavagna e de uma paixão transmitida de geração em geração. Unimos o saber artesanal dos nossos mestres canteiros às tecnologias de transformação mais avançadas, gerindo todo o ciclo, da extração à comercialização, para dar forma e nova vida à verdadeira pedra negra da Ligúria."
+    },
+    "story": {
+      "title": "A pureza do negro",
+      "subtitle": "A elegância da ausência de cor."
+    },
+    "finishings": {
+      "title": "Escolher o acabamento certo significa adaptar a pedra ao lugar onde vai ser vivida",
+      "subtitle": "No interior, as superfícies polidas e escovadas oferecem suavidade ao toque, elegância e facilidade de limpeza para bancadas de cozinha ou pavimentos. No exterior, os acabamentos naturais, jateados ou flamejados garantem a máxima resistência às variações de temperatura e as propriedades antiderrapantes essenciais para caminhos e bordas de piscina."
+    },
+    "why": {
+      "title": "Levada aos ombros das montanhas até ao mar",
+      "subtitle": "Durante séculos, as «lavagnine» percorreram os trilhos do interior da Ligúria transportando à cabeça as pesadas placas de ardósia extraídas das pedreiras, levando-as para as aldeias e para a costa. Um trabalho duro, que ligou para sempre a pedra à história e à cultura do território. A Ligúria conhece esta pedra há séculos, e é precisamente este conhecimento, amadurecido ao longo de gerações, que faz da ardósia da Ligúria uma escolha segura, em comparação com pedras de origem mais recente, das quais ainda não se tem a mesma experiência histórica."
+    },
+    "contacts": {
+      "title": "Peça um orçamento ou uma consultoria",
+      "subtitle": "Encontra-nos em Cicagna, no Val Fontanabuona, província de Génova. Para orçamentos e consultoria, o nosso escritório está à sua disposição: escreva-nos ou ligue-nos. Para ver os materiais ao vivo, pode combinar uma visita à fábrica, ao lado do escritório."
+    },
+    "products": {
+      "title": "Cada trabalho feito à medida",
+      "subtitle": "Para conhecer todas as soluções disponíveis ou pedir um orçamento, contacte o nosso escritório. Para ver os materiais ao vivo, pode visitar-nos na fábrica."
+    },
+    "roofs": {
+      "title": "Coberturas para telhados",
+      "subtitle": "A ardósia é há séculos a cobertura tradicional dos telhados da Ligúria: leve, resistente e capaz de proteger a casa durante gerações. Fazemos coberturas em vários modelos, para construções novas e restauros."
+    },
+    "objects": {
+      "title": "Objetos",
+      "subtitle": "Tábuas de corte, pratos, bases para copos e bases para tachos para a mesa, a par de decorações de parede cortadas por desenho: do leme ao grifo, a ardósia da Ligúria ganha a forma que deseja."
+    },
+    "floors": {
+      "title": "Pavimentos",
+      "subtitle": "Pavimentos em ardósia para interior e exterior: da tradicional colocação «à genovesa», com placas octogonais alternadas com tacos claros, aos pavimentos de face natural para pátios, terraços e caminhos."
+    },
+    "stairs": {
+      "title": "Escadas",
+      "subtitle": "Degraus, espelhos e patamares em ardósia para interior e exterior, feitos à medida e com o acabamento mais adequado ao uso."
+    }
+  },
+  "boldtexttitleblock": {
+    "home": {
+      "title": "Mestres da pedra local",
+      "subtitle": "A verdadeira ardósia do Val Fontanabuona"
+    },
+    "contacts": {
+      "title": "A opinião dos especialistas",
+      "subtitle": "Descubra a nossa oficina"
+    },
+    "finishings": {
+      "title": "Do interior ao exterior: quando a função encontra o design",
+      "subtitle": "Estética, segurança e durabilidade"
+    },
+    "why": {
+      "title": "Negra por natureza, única pela origem",
+      "subtitle": "Conhecer a sua cor ao longo do tempo"
+    },
+    "products": {
+      "title": "Da pedreira ao projeto",
+      "subtitle": "Ardósia da Ligúria para telhados, pavimentos, escadas e objetos"
+    }
+  },
+  "contacts": {
+    "telephone": "Telefone",
+    "mobile": "Telemóvel",
+    "email": "E-mail",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "location": "Sede operacional"
+  },
+  "why": {
+    "bulletPoints": {
+      "color": {
+        "title": "Uma cor que evolui com o tempo",
+        "description": "Sabemos como o negro natural da ardósia da Ligúria se transforma ao longo dos anos, assumindo as suas características tonalidades cinzentas."
+      },
+      "aesthetic": {
+        "title": "Estética autêntica",
+        "description": "As variações de tonalidade e textura fazem parte natural da pedra e tornam cada superfície única."
+      },
+      "experience": {
+        "title": "Experiência ao longo do tempo",
+        "description": "Uma longa tradição de colocação permite-nos conhecer a pedra não só quando é extraída, mas também após décadas de utilização."
+      },
+      "durability": {
+        "title": "Uma escolha feita para durar",
+        "description": "Conhecer a evolução natural da ardósia significa poder escolher conscientemente um material pensado para durar no tempo."
+      }
+    }
+  },
+  "products": {
+    "nav": {
+      "label": "Secções da página",
+      "roofs": "Coberturas",
+      "floors": "Pavimentos",
+      "stairs": "Escadas",
+      "objects": "Objetos"
+    }
+  },
+  "gallery": {
+    "showAll": "Ver todas as fotos ({{total}})",
+    "showLess": "Ver menos",
+    "close": "Fechar",
+    "previous": "Foto anterior",
+    "next": "Foto seguinte",
+    "objectsAlt": "Objeto em ardósia, foto {{current}} de {{total}}",
+    "roofsAlt": "Cobertura em ardósia, foto {{current}} de {{total}}",
+    "roofs": {
+      "classico-francese": "Clássico francês",
+      "triplo-ligure": "Triplo lígure",
+      "tranciato": "Recortado"
+    },
+    "objects": {
+      "timone": "Leme",
+      "tagliere": "Tábua de corte",
+      "cuore": "Coração",
+      "sottobicchieri": "Bases para copos",
+      "sottopentola-teiera": "Base para tachos bule",
+      "decorazione-fiore": "Decoração em flor",
+      "grifone": "Grifo",
+      "tagliere-lungo": "Tábua de corte comprida",
+      "cuore-traforato": "Coração rendilhado",
+      "piatto-tondo": "Prato redondo",
+      "tagliere-manico": "Tábua com pega"
+    },
+    "floorsAlt": "Pavimento em ardósia, foto {{current}} de {{total}}",
+    "floors": {
+      "genovese": "Pavimento à genovesa",
+      "esterno-spacco": "Exterior de face natural"
+    },
+    "stairsAlt": "Escada em ardósia, foto {{current}} de {{total}}",
+    "stairs": {
+      "scala-levigata": "Escada polida",
+      "scala-a-spacco": "Escada de face natural"
+    },
+    "roofsDescription": {
+      "classico-francese": "Cobertura de linhas regulares e ordenadas, adequada tanto a edifícios tradicionais como contemporâneos.",
+      "triplo-ligure": "A colocação típica dos telhados da Ligúria, com as placas sobrepostas em três camadas para a máxima proteção.",
+      "tranciato": "Placas de bordas recortadas que conservam um aspeto natural e matérico."
+    }
   }
 }

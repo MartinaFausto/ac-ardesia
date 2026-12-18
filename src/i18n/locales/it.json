@@ -4,8 +4,7 @@
         "finishings": "Finiture",
         "products": "Prodotti",
         "contacts": "Contatti",
-        "language": "Lingua",
-        "why": "Perchè noi"
+        "language": "Lingua"
     },
     "finish": {
         "natural": {
@@ -49,10 +48,6 @@
         "products": {
             "title": "La purezza del nero",
             "subtitle": "L'eleganza dell'assenza di colore."
-        },
-        "why": {
-            "title": "L'autenticità della pietra",
-            "subtitle": "Nera non vuol dire ardesia."
         }
     },
     "titletextblock": {
@@ -70,7 +65,7 @@
         },
         "why": {
             "title": "Portata sulle spalle dalle montagne fino al mare",
-            "subtitle": "Per secoli, le lavagnine percorrevano i sentieri dell'entroterra ligure trasportando sulla testa le pesanti lastre di ardesia estratte dalle cave, portandole verso i paesi e la costa. Un lavoro duro, che ha legato indissolubilmente la pietra alla storia e alla cultura del territorio. È una pietra che la Liguria conosce da secoli ed è proprio questa conoscenza maturata attraverso le generazioni a renderce l'ardesia ligure una scelta sicura, rispetto a pietre di origine più recente di cui non si ha ancora la stessa esperienza storica."
+            "subtitle": "Per secoli, le lavagnine percorrevano i sentieri dell'entroterra ligure trasportando sulla testa le pesanti lastre di ardesia estratte dalle cave, portandole verso i paesi e la costa. Un lavoro duro, che ha legato indissolubilmente la pietra alla storia e alla cultura del territorio. È una pietra che la Liguria conosce da secoli ed è proprio questa conoscenza maturata attraverso le generazioni a rendere l'ardesia ligure una scelta sicura, rispetto a pietre di origine più recente di cui non si ha ancora la stessa esperienza storica."
         },
         "contacts": {
             "title": "Richiedi un preventivo o una consulenza",
@@ -130,7 +125,7 @@
     "why": {
         "bulletPoints": {
             "color": {
-                "title": "Colore che evolvec nel tempo",
+                "title": "Colore che evolve nel tempo",
                 "description": "Conosciamo come il nero naturale dell'ardesia ligure si trasforma negli anni, assumendo le sue caratteristiche tonalità grigie."
             },
             "aesthetic": {

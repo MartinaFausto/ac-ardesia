@@ -42,4 +42,11 @@ i18n
     },
   });
 
+// Tiene aggiornato <html lang> sulla lingua attiva (utile per Google e per i lettori di schermo)
+const setHtmlLang = (lng: string) => {
+  document.documentElement.lang = lng.split("-")[0];
+};
+setHtmlLang(i18n.resolvedLanguage ?? "it");
+i18n.on("languageChanged", setHtmlLang);
+
 export default i18n;

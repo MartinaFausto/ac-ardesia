@@ -1,7 +1,7 @@
 import ImageBanner from "../components/ImageBanner";
 import FinishCard from "../components/FinishesCard";
 
-import lastra_nera from "../assets/imgs/lastra_nera.jpg";
+import tavolo_giardino from "../assets/imgs/tavolo_giardino.jpg";
 import { finishes } from "../data/finishes";
 import BoldTextTitleBlock from "../components/BoldTextTitleBlock";
 import TitleTextBlock from "../components/TitleTextBlock";
@@ -10,7 +10,7 @@ export default function Finishing() {
   return (
     <main className="min-h-screen bg-white">
       <ImageBanner
-        image={lastra_nera}
+        image={tavolo_giardino}
         titleKey="finishings"
       />
 

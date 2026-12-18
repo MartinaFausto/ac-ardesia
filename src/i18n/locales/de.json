@@ -1,6 +1,196 @@
 {
   "header": {
     "home": "Home",
-    "contacts": "Contatti"
+    "finishings": "Oberflächen",
+    "products": "Produkte",
+    "contacts": "Kontakt",
+    "language": "Sprache"
+  },
+  "finish": {
+    "natural": {
+      "title": "Naturbelassen",
+      "description": "Die ursprüngliche Oberfläche des Schiefers, die die natürlichen Eigenschaften des Steins bewahrt."
+    },
+    "flamed": {
+      "title": "Geflammt",
+      "description": "Eine Bearbeitung, die die Struktur und die natürliche Materialität des Steins hervorhebt."
+    },
+    "polished": {
+      "title": "Geschliffen",
+      "description": "Eine glatte und gleichmäßige Oberfläche, ideal für eine elegante und zeitgemäße Ästhetik."
+    },
+    "antiquated": {
+      "title": "Antik",
+      "description": "Eine Oberfläche, die die natürliche Textur des Steins betont."
+    },
+    "sandblasted": {
+      "title": "Sandgestrahlt",
+      "description": "Eine leicht raue Oberfläche mit ausgeprägtem Materialcharakter."
+    },
+    "bush": {
+      "title": "Gestockt",
+      "description": "Eine raffinierte Oberfläche, die die Farbtöne und die Tiefe des Steins zur Geltung bringt."
+    }
+  },
+  "banner": {
+    "home": {
+      "title": "Die Präzision des Schnitts",
+      "subtitle": "Jede Maserung erzählt eine einzigartige Geschichte."
+    },
+    "finishings": {
+      "title": "Die Kunst der Bearbeitung",
+      "subtitle": "Für jeden Anspruch die passende Oberfläche."
+    },
+    "contacts": {
+      "title": "Dem Material zuhören",
+      "subtitle": "Wir verwandeln Ideen in Wirklichkeit."
+    },
+    "products": {
+      "title": "Die Reinheit des Schwarz",
+      "subtitle": "Die Eleganz der Farblosigkeit."
+    }
+  },
+  "titletextblock": {
+    "home": {
+      "title": "Vor 50 Jahren aus der Idee von Angiolino Cuneo entstanden",
+      "subtitle": "Die Geschichte von Cuneo Angiolino & C. ist eine Familiengeschichte, tief verwurzelt im Hinterland von Lavagna, getragen von einer Leidenschaft, die von Generation zu Generation weitergegeben wird. Wir verbinden das handwerkliche Können unserer Schieferspalter mit modernsten Bearbeitungstechnologien und betreuen den gesamten Prozess, vom Abbau bis zum Vertrieb, um dem echten schwarzen ligurischen Stein Form und neues Leben zu geben."
+    },
+    "story": {
+      "title": "Die Reinheit des Schwarz",
+      "subtitle": "Die Eleganz der Farblosigkeit."
+    },
+    "finishings": {
+      "title": "Die richtige Oberfläche zu wählen heißt, den Stein auf den Ort abzustimmen, an dem er gelebt wird",
+      "subtitle": "In Innenräumen bieten geschliffene und gebürstete Oberflächen eine angenehme Haptik, Eleganz und leichte Reinigung für Küchenarbeitsplatten oder Böden. Im Außenbereich garantieren naturbelassene, sandgestrahlte oder geflammte Oberflächen höchste Beständigkeit gegen Temperaturschwankungen und die rutschhemmenden Eigenschaften, die für Wege und Poolumrandungen unerlässlich sind."
+    },
+    "why": {
+      "title": "Auf den Schultern von den Bergen bis ans Meer getragen",
+      "subtitle": "Jahrhundertelang gingen die „Lavagnine“ die Pfade des ligurischen Hinterlands entlang und trugen die schweren, in den Brüchen gewonnenen Schieferplatten auf dem Kopf zu den Dörfern und an die Küste. Eine harte Arbeit, die den Stein untrennbar mit der Geschichte und Kultur der Region verbunden hat. Ligurien kennt diesen Stein seit Jahrhunderten, und genau dieses über Generationen gewachsene Wissen macht ligurischen Schiefer zu einer sicheren Wahl, im Vergleich zu Steinen jüngerer Herkunft, mit denen es noch nicht dieselbe historische Erfahrung gibt."
+    },
+    "contacts": {
+      "title": "Fordern Sie ein Angebot oder eine Beratung an",
+      "subtitle": "Sie finden uns in Cicagna, im Val Fontanabuona, in der Provinz Genua. Für Angebote und Beratungen steht Ihnen unser Büro zur Verfügung: Schreiben Sie uns oder rufen Sie uns an. Wenn Sie die Materialien vor Ort sehen möchten, können Sie einen Besuch in unserer Werkstatt neben dem Büro vereinbaren."
+    },
+    "products": {
+      "title": "Jede Arbeit nach Maß",
+      "subtitle": "Um alle verfügbaren Lösungen kennenzulernen oder ein Angebot anzufordern, kontaktieren Sie unser Büro. Die Materialien können Sie sich gerne bei uns in der Werkstatt ansehen."
+    },
+    "roofs": {
+      "title": "Dacheindeckungen",
+      "subtitle": "Schiefer ist seit Jahrhunderten die traditionelle Eindeckung ligurischer Dächer: leicht, widerstandsfähig und in der Lage, ein Haus über Generationen zu schützen. Wir fertigen Eindeckungen in verschiedenen Modellen, für Neubauten und Restaurierungen."
+    },
+    "objects": {
+      "title": "Wohnaccessoires",
+      "subtitle": "Schneidebretter, Teller, Untersetzer und Topfuntersetzer für den Tisch, dazu Wanddekorationen nach Zeichnung: vom Steuerrad bis zum Greif, ligurischer Schiefer nimmt die Form an, die Sie sich wünschen."
+    },
+    "floors": {
+      "title": "Böden",
+      "subtitle": "Schieferböden für innen und außen: von der traditionellen Verlegung „alla genovese“, mit achteckigen Platten im Wechsel mit hellen Einlegern, bis zu spaltrauen Böden für Höfe, Terrassen und Wege."
+    },
+    "stairs": {
+      "title": "Treppen",
+      "subtitle": "Stufen, Setzstufen und Podeste aus Schiefer für innen und außen, nach Maß gefertigt und mit der für die Nutzung am besten geeigneten Oberfläche."
+    }
+  },
+  "boldtexttitleblock": {
+    "home": {
+      "title": "Meister des heimischen Steins",
+      "subtitle": "Echter Schiefer aus dem Val Fontanabuona"
+    },
+    "contacts": {
+      "title": "Der Rat der Experten",
+      "subtitle": "Entdecken Sie unsere Werkstatt"
+    },
+    "finishings": {
+      "title": "Von innen nach außen: wenn Funktion auf Design trifft",
+      "subtitle": "Ästhetik, Sicherheit und Langlebigkeit"
+    },
+    "why": {
+      "title": "Schwarz von Natur, einzigartig durch seine Herkunft",
+      "subtitle": "Wie sich seine Farbe mit der Zeit verändert"
+    },
+    "products": {
+      "title": "Vom Steinbruch zum Projekt",
+      "subtitle": "Ligurischer Schiefer für Dächer, Böden, Treppen und Accessoires"
+    }
+  },
+  "contacts": {
+    "telephone": "Telefon",
+    "mobile": "Mobil",
+    "email": "E-Mail",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "location": "Betriebsstätte"
+  },
+  "why": {
+    "bulletPoints": {
+      "color": {
+        "title": "Eine Farbe, die sich mit der Zeit wandelt",
+        "description": "Wir wissen, wie sich das natürliche Schwarz des ligurischen Schiefers im Lauf der Jahre verändert und seine typischen Grautöne annimmt."
+      },
+      "aesthetic": {
+        "title": "Authentische Ästhetik",
+        "description": "Farb- und Texturunterschiede gehören natürlich zum Stein und machen jede Oberfläche einzigartig."
+      },
+      "experience": {
+        "title": "Erfahrung über die Zeit",
+        "description": "Eine lange Verlegetradition lässt uns den Stein nicht nur beim Abbau kennen, sondern auch nach Jahrzehnten der Nutzung."
+      },
+      "durability": {
+        "title": "Eine Wahl für die Dauer",
+        "description": "Wer die natürliche Entwicklung des Schiefers kennt, kann bewusst ein Material wählen, das für die Ewigkeit gemacht ist."
+      }
+    }
+  },
+  "products": {
+    "nav": {
+      "label": "Abschnitte der Seite",
+      "roofs": "Dächer",
+      "floors": "Böden",
+      "stairs": "Treppen",
+      "objects": "Accessoires"
+    }
+  },
+  "gallery": {
+    "showAll": "Alle Fotos anzeigen ({{total}})",
+    "showLess": "Weniger anzeigen",
+    "close": "Schließen",
+    "previous": "Vorheriges Foto",
+    "next": "Nächstes Foto",
+    "objectsAlt": "Gegenstand aus Schiefer, Foto {{current}} von {{total}}",
+    "roofsAlt": "Schieferdach, Foto {{current}} von {{total}}",
+    "roofs": {
+      "classico-francese": "Klassisch französisch",
+      "triplo-ligure": "Ligurische Dreifachdeckung",
+      "tranciato": "Gestanzt"
+    },
+    "objects": {
+      "timone": "Steuerrad",
+      "tagliere": "Schneidebrett",
+      "cuore": "Herz",
+      "sottobicchieri": "Untersetzer",
+      "sottopentola-teiera": "Topfuntersetzer Teekanne",
+      "decorazione-fiore": "Blumendekoration",
+      "grifone": "Greif",
+      "tagliere-lungo": "Langes Schneidebrett",
+      "cuore-traforato": "Durchbrochenes Herz",
+      "piatto-tondo": "Runder Teller",
+      "tagliere-manico": "Schneidebrett mit Griff"
+    },
+    "floorsAlt": "Schieferboden, Foto {{current}} von {{total}}",
+    "floors": {
+      "genovese": "Boden „alla genovese“",
+      "esterno-spacco": "Spaltrauer Außenboden"
+    },
+    "stairsAlt": "Schiefertreppe, Foto {{current}} von {{total}}",
+    "stairs": {
+      "scala-levigata": "Geschliffene Treppe",
+      "scala-a-spacco": "Spaltraue Treppe"
+    },
+    "roofsDescription": {
+      "classico-francese": "Eine Eindeckung mit regelmäßigen, geordneten Linien, geeignet für traditionelle wie für moderne Gebäude.",
+      "triplo-ligure": "Die typische Verlegung ligurischer Dächer, mit dreifach überlappenden Platten für maximalen Schutz.",
+      "tranciato": "Platten mit gestanzten Kanten, die ein natürliches, materialbetontes Aussehen bewahren."
+    }
   }
 }

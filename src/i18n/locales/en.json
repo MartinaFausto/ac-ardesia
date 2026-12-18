@@ -4,8 +4,7 @@
     "finishings": "Finishes",
     "products": "Products",
     "contacts": "Contacts",
-    "language": "Language",
-    "why": "Why Us"
+    "language": "Language"
   },
   "finish": {
     "natural": {
@@ -49,10 +48,6 @@
     "products": {
       "title": "The purity of black",
       "subtitle": "The elegance of the absence of color."
-    },
-    "why": {
-      "title": "The authenticity of stone",
-      "subtitle": "Black does not mean slate."
     }
   },
   "titletextblock": {

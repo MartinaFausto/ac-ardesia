@@ -8,8 +8,9 @@ import { ROUTES } from "../routes/routes";
 const languages = [
   { code: "it", label: "IT" },
   { code: "en", label: "EN" },
-  /*{ code: "es", label: "ES" },
-  { code: "pt", label: "PT" },*/
+  { code: "de", label: "DE" },
+  { code: "es", label: "ES" },
+  { code: "pt", label: "PT" },
 ];
 
 export default function Header() {
@@ -44,7 +45,7 @@ export default function Header() {
   };
 
   const currentLanguage =
-    languages.find((language) => language.code === i18n.language)?.label ?? "IT";
+    languages.find((language) => language.code === i18n.resolvedLanguage)?.label ?? "IT";
 
   return (
     <header
@@ -81,12 +82,6 @@ export default function Header() {
             {t("header.home")}
           </Link>
 
-          <Link
-            to={ROUTES.WHY}
-            className="text-sm text-white/80 transition-colors hover:text-white"
-          >
-            {t("header.why")}
-          </Link>
 
           <Link
             to={ROUTES.FINISHES}
@@ -146,7 +141,7 @@ export default function Header() {
                     className={`
                       block w-full px-4 py-2.5 text-left text-sm transition-colors
                       ${
-                        i18n.language === language.code
+                        i18n.resolvedLanguage === language.code
                           ? "bg-neutral-100 font-medium text-neutral-950"
                           : "text-neutral-600 hover:bg-neutral-50 hover:text-neutral-950"
                       }
@@ -183,13 +178,6 @@ export default function Header() {
               {t("header.home")}
             </Link>
 
-            <Link
-              to={ROUTES.WHY}
-              onClick={() => setMobileMenuOpen(false)}
-              className="border-b border-neutral-800/80 pb-4 hover:text-neutral-400 transition-colors"
-            >
-              {t("header.why")}
-            </Link>
 
             <Link
               to={ROUTES.FINISHES}
@@ -258,7 +246,7 @@ export default function Header() {
                     className={`
                       block w-full px-4 py-2.5 text-left text-sm transition-colors
                       ${
-                        i18n.language === language.code
+                        i18n.resolvedLanguage === language.code
                           ? "bg-neutral-100 font-medium text-neutral-950"
                           : "text-neutral-600 hover:bg-neutral-50 hover:text-neutral-950"
                       }
