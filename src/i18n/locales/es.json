@@ -192,5 +192,11 @@
       "triplo-ligure": "La colocación típica de los tejados de Liguria, con las losas superpuestas en tres capas para la máxima protección.",
       "tranciato": "Losas de bordes troquelados que conservan un aspecto natural y matérico."
     }
+  },
+  "footer": {
+    "vat": "NIF-IVA"
+  },
+  "home": {
+    "founder": "Angiolino Cuneo, fundador"
   }
 }

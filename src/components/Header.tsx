@@ -1,20 +1,25 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import i18n from "../i18n";
 import logo_bianco from "../assets/imgs/logo_bianco.png";
 import { ROUTES } from "../routes/routes";
-
-const languages = [
-  { code: "it", label: "IT" },
-  { code: "en", label: "EN" },
-  { code: "de", label: "DE" },
-  { code: "es", label: "ES" },
-  { code: "pt", label: "PT" },
-];
+import {
+  LANGUAGES as languages,
+  localizePath,
+  stripLanguage,
+  getLanguageFromPath,
+  type LanguageCode,
+} from "../i18n/languages";
 
 export default function Header() {
   const { t } = useTranslation();
+  const { pathname } = useLocation();
+  const navigate = useNavigate();
+
+  // Lingua attuale, presa dall'indirizzo, e link che restano nella stessa lingua
+  const activeLanguage = getLanguageFromPath(pathname);
+  const to = (path: string) => localizePath(path, activeLanguage);
 
   const [scrolled, setScrolled] = useState(false);
   const [languageOpen, setLanguageOpen] = useState(false);
@@ -38,14 +43,16 @@ export default function Header() {
     }
   }, [mobileMenuOpen]);
 
-  const changeLanguage = (language: string) => {
+  // Cambiare lingua porta alla stessa pagina nell'altra lingua: /products → /de/products
+  const changeLanguage = (language: LanguageCode) => {
     i18n.changeLanguage(language);
+    navigate(localizePath(stripLanguage(pathname), language));
     setLanguageOpen(false);
     setMobileMenuOpen(false);
   };
 
   const currentLanguage =
-    languages.find((language) => language.code === i18n.resolvedLanguage)?.label ?? "IT";
+    languages.find((language) => language.code === activeLanguage)?.label ?? "IT";
 
   return (
     <header
@@ -62,7 +69,7 @@ export default function Header() {
       <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between px-6 sm:px-8 lg:px-12 relative z-50">
         {/* Logo */}
         <Link
-          to="/"
+          to={to(ROUTES.HOME)}
           onClick={() => setMobileMenuOpen(false)}
           className="text-xl font-semibold tracking-tight text-white"
         >
@@ -76,7 +83,7 @@ export default function Header() {
         {/* Navigation Desktop */}
         <nav className="hidden items-center gap-8 md:flex">
           <Link
-            to="/"
+            to={to(ROUTES.HOME)}
             className="text-sm text-white/80 transition-colors hover:text-white"
           >
             {t("header.home")}
@@ -84,21 +91,21 @@ export default function Header() {
 
 
           <Link
-            to={ROUTES.FINISHES}
+            to={to(ROUTES.FINISHES)}
             className="text-sm text-white/80 transition-colors hover:text-white"
           >
             {t("header.finishings")}
           </Link>
 
           <Link
-            to={ROUTES.PRODUCTS}
+            to={to(ROUTES.PRODUCTS)}
             className="text-sm text-white/80 transition-colors hover:text-white"
           >
             {t("header.products")}
           </Link>
 
           <Link
-            to={ROUTES.CONTACTS}
+            to={to(ROUTES.CONTACTS)}
             className="text-sm text-white/80 transition-colors hover:text-white"
           >
             {t("header.contacts")}
@@ -141,7 +148,7 @@ export default function Header() {
                     className={`
                       block w-full px-4 py-2.5 text-left text-sm transition-colors
                       ${
-                        i18n.resolvedLanguage === language.code
+                        activeLanguage === language.code
                           ? "bg-neutral-100 font-medium text-neutral-950"
                           : "text-neutral-600 hover:bg-neutral-50 hover:text-neutral-950"
                       }
@@ -171,7 +178,7 @@ export default function Header() {
         <div className="fixed inset-0 h-screen w-screen bg-neutral-950/98 backdrop-blur-xl md:hidden z-40 flex flex-col justify-between px-8 pt-28 pb-12 transition-all duration-300 overflow-y-auto">
           <nav className="flex flex-col gap-6 text-xl font-light text-white">
             <Link
-              to="/"
+              to={to(ROUTES.HOME)}
               onClick={() => setMobileMenuOpen(false)}
               className="border-b border-neutral-800/80 pb-4 hover:text-neutral-400 transition-colors"
             >
@@ -180,7 +187,7 @@ export default function Header() {
 
 
             <Link
-              to={ROUTES.FINISHES}
+              to={to(ROUTES.FINISHES)}
               onClick={() => setMobileMenuOpen(false)}
               className="border-b border-neutral-800/80 pb-4 hover:text-neutral-400 transition-colors"
             >
@@ -188,7 +195,7 @@ export default function Header() {
             </Link>
 
             <Link
-              to={ROUTES.PRODUCTS}
+              to={to(ROUTES.PRODUCTS)}
               onClick={() => setMobileMenuOpen(false)}
               className="border-b border-neutral-800/80 pb-4 hover:text-neutral-400 transition-colors"
             >
@@ -196,7 +203,7 @@ export default function Header() {
             </Link>
 
             <Link
-              to={ROUTES.CONTACTS}
+              to={to(ROUTES.CONTACTS)}
               onClick={() => setMobileMenuOpen(false)}
               className="border-b border-neutral-800/80 pb-4 hover:text-neutral-400 transition-colors"
             >
@@ -246,7 +253,7 @@ export default function Header() {
                     className={`
                       block w-full px-4 py-2.5 text-left text-sm transition-colors
                       ${
-                        i18n.resolvedLanguage === language.code
+                        activeLanguage === language.code
                           ? "bg-neutral-100 font-medium text-neutral-950"
                           : "text-neutral-600 hover:bg-neutral-50 hover:text-neutral-950"
                       }

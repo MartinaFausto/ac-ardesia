@@ -192,5 +192,11 @@
       "triplo-ligure": "A colocação típica dos telhados da Ligúria, com as placas sobrepostas em três camadas para a máxima proteção.",
       "tranciato": "Placas de bordas recortadas que conservam um aspeto natural e matérico."
     }
+  },
+  "footer": {
+    "vat": "NIF"
+  },
+  "home": {
+    "founder": "Angiolino Cuneo, fundador"
   }
 }

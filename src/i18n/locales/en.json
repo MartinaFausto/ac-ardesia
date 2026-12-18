@@ -192,5 +192,11 @@
       "triplo-ligure": "The typical laying of Ligurian roofs, with slates overlapped in three layers for maximum protection.",
       "tranciato": "Slates with sheared edges that keep a natural, textured look."
     }
+  },
+  "footer": {
+    "vat": "VAT No."
+  },
+  "home": {
+    "founder": "Angiolino Cuneo, founder"
   }
 }

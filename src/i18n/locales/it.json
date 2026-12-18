@@ -192,5 +192,11 @@
             "triplo-ligure": "La posa tipica dei tetti liguri, con le lastre sovrapposte su tre strati per la massima protezione.",
             "tranciato": "Lastre dai bordi tranciati che conservano un aspetto naturale e materico."
         }
+    },
+    "footer": {
+        "vat": "P.IVA"
+    },
+    "home": {
+        "founder": "Angiolino Cuneo, fondatore"
     }
 }

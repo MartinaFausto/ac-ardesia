@@ -192,5 +192,11 @@
       "triplo-ligure": "Die typische Verlegung ligurischer Dächer, mit dreifach überlappenden Platten für maximalen Schutz.",
       "tranciato": "Platten mit gestanzten Kanten, die ein natürliches, materialbetontes Aussehen bewahren."
     }
+  },
+  "footer": {
+    "vat": "USt-IdNr."
+  },
+  "home": {
+    "founder": "Angiolino Cuneo, Gründer"
   }
 }

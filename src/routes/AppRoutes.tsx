@@ -1,18 +1,32 @@
 import { Routes, Route, Navigate } from "react-router-dom";
 import { ROUTES } from "./routes";
+import LanguageLayout from "./LanguageLayout";
+import { DEFAULT_LANGUAGE, LANGUAGES } from "../i18n/languages";
 
 import Home from "../pages/Home";
 import Finishing from "../pages/Finishing";
 import Products from "../pages/Products";
 import Contacts from "../pages/Contacts";
 
+// "/finishes" → "finishes": dentro il gruppo di ogni lingua i percorsi sono relativi
+const relative = (path: string) => path.replace(/^\//, "");
+
 export default function AppRoutes() {
   return (
     <Routes>
-      <Route path={ROUTES.HOME} element={<Home />} />
-      <Route path={ROUTES.FINISHES} element={<Finishing />} />
-      <Route path={ROUTES.PRODUCTS} element={<Products />} />
-      <Route path={ROUTES.CONTACTS} element={<Contacts />} />
+      {/* Italiano senza prefisso (/products), le altre lingue con prefisso (/de/products) */}
+      {LANGUAGES.map(({ code }) => (
+        <Route
+          key={code}
+          path={code === DEFAULT_LANGUAGE ? ROUTES.HOME : `/${code}`}
+          element={<LanguageLayout language={code} />}
+        >
+          <Route index element={<Home />} />
+          <Route path={relative(ROUTES.FINISHES)} element={<Finishing />} />
+          <Route path={relative(ROUTES.PRODUCTS)} element={<Products />} />
+          <Route path={relative(ROUTES.CONTACTS)} element={<Contacts />} />
+        </Route>
+      ))}
       <Route path="*" element={<Navigate to={ROUTES.HOME} replace />} />
     </Routes>
   );

@@ -1,0 +1,202 @@
+{
+  "header": {
+    "home": "Accueil",
+    "finishings": "Finitions",
+    "products": "Produits",
+    "contacts": "Contact",
+    "language": "Langue"
+  },
+  "finish": {
+    "natural": {
+      "title": "Naturelle",
+      "description": "La surface authentique de l'ardoise, qui conserve les caractéristiques naturelles de la pierre."
+    },
+    "flamed": {
+      "title": "Flammée",
+      "description": "Un traitement qui met en valeur la structure et la matière naturelle de la pierre."
+    },
+    "polished": {
+      "title": "Adoucie",
+      "description": "Une surface lisse et uniforme, idéale pour une esthétique élégante et contemporaine."
+    },
+    "antiquated": {
+      "title": "Vieillie",
+      "description": "Une finition qui sublime la texture naturelle de la pierre."
+    },
+    "sandblasted": {
+      "title": "Sablée",
+      "description": "Une surface légèrement rugueuse, au caractère brut."
+    },
+    "bush": {
+      "title": "Bouchardée",
+      "description": "Une finition raffinée qui révèle les nuances et la profondeur de la pierre."
+    }
+  },
+  "banner": {
+    "home": {
+      "title": "La précision de la taille",
+      "subtitle": "Chaque veine raconte une histoire unique."
+    },
+    "finishings": {
+      "title": "L'art du façonnage",
+      "subtitle": "À chaque besoin, sa finition."
+    },
+    "contacts": {
+      "title": "À l'écoute de la matière",
+      "subtitle": "Nous transformons les idées en réalité."
+    },
+    "products": {
+      "title": "La pureté du noir",
+      "subtitle": "L'élégance de l'absence de couleur."
+    }
+  },
+  "titletextblock": {
+    "home": {
+      "title": "Née il y a 50 ans de l'intuition d'Angiolino Cuneo",
+      "subtitle": "L'histoire de Cuneo Angiolino & C. est une histoire de famille, profondément enracinée dans l'arrière-pays de Lavagna, et d'une passion transmise de génération en génération. Nous associons le savoir-faire artisanal de nos maîtres fendeurs aux technologies de façonnage les plus avancées, en gérant tout le cycle, de l'extraction à la commercialisation, pour donner forme et nouvelle vie à l'authentique pierre noire de Ligurie."
+    },
+    "story": {
+      "title": "La pureté du noir",
+      "subtitle": "L'élégance de l'absence de couleur."
+    },
+    "finishings": {
+      "title": "Choisir la bonne finition, c'est adapter la pierre au lieu où elle sera vécue",
+      "subtitle": "En intérieur, les surfaces adoucies et brossées offrent douceur au toucher, élégance et facilité d'entretien pour les plans de cuisine ou les sols. En extérieur, les finitions naturelles, sablées ou flammées garantissent une résistance maximale aux écarts de température et les propriétés antidérapantes indispensables pour les allées et les margelles de piscine."
+    },
+    "why": {
+      "title": "Portée sur les épaules, des montagnes jusqu'à la mer",
+      "subtitle": "Pendant des siècles, les « lavagnine » parcouraient les sentiers de l'arrière-pays ligure en portant sur la tête les lourdes plaques d'ardoise extraites des carrières, jusqu'aux villages et à la côte. Un travail rude, qui a lié à jamais la pierre à l'histoire et à la culture du territoire. La Ligurie connaît cette pierre depuis des siècles, et c'est précisément ce savoir, mûri au fil des générations, qui fait de l'ardoise de Ligurie un choix sûr, face à des pierres d'origine plus récente dont on n'a pas encore la même expérience historique."
+    },
+    "contacts": {
+      "title": "Demandez un devis ou un conseil",
+      "subtitle": "Vous nous trouverez à Cicagna, dans le Val Fontanabuona, province de Gênes. Pour les devis et les conseils, notre bureau est à votre disposition : écrivez-nous ou appelez-nous. Pour voir les matériaux en vrai, vous pouvez convenir d'une visite à l'atelier, à côté du bureau."
+    },
+    "products": {
+      "title": "Chaque ouvrage réalisé sur mesure",
+      "subtitle": "Pour découvrir toutes les solutions disponibles ou demander un devis, contactez notre bureau. Pour voir les matériaux en vrai, venez nous rendre visite à l'atelier."
+    },
+    "roofs": {
+      "title": "Toitures en ardoise",
+      "subtitle": "L'ardoise est depuis des siècles la couverture traditionnelle des toits ligures : légère, résistante et capable de protéger la maison pendant des générations. Nous réalisons des toitures de différents modèles, pour les constructions neuves comme pour les restaurations."
+    },
+    "objects": {
+      "title": "Objets",
+      "subtitle": "Planches à découper, assiettes, sous-verres et dessous-de-plat pour la table, ainsi que des décorations murales découpées sur dessin : du gouvernail au griffon, l'ardoise de Ligurie prend la forme que vous souhaitez."
+    },
+    "floors": {
+      "title": "Sols",
+      "subtitle": "Sols en ardoise pour l'intérieur et l'extérieur : de la pose traditionnelle « à la génoise », avec des dalles octogonales alternées de cabochons clairs, aux sols clivés pour cours, terrasses et allées."
+    },
+    "stairs": {
+      "title": "Escaliers",
+      "subtitle": "Marches, contremarches et paliers en ardoise pour l'intérieur et l'extérieur, réalisés sur mesure avec la finition la mieux adaptée à l'usage."
+    }
+  },
+  "boldtexttitleblock": {
+    "home": {
+      "title": "Maîtres de la pierre locale",
+      "subtitle": "L'authentique ardoise du Val Fontanabuona"
+    },
+    "contacts": {
+      "title": "L'avis des experts",
+      "subtitle": "Découvrez notre atelier"
+    },
+    "finishings": {
+      "title": "De l'intérieur à l'extérieur : quand la fonction rencontre le design",
+      "subtitle": "Esthétique, sécurité et durabilité"
+    },
+    "why": {
+      "title": "Noire par nature, unique par son origine",
+      "subtitle": "Connaître sa couleur au fil du temps"
+    },
+    "products": {
+      "title": "De la carrière au projet",
+      "subtitle": "Ardoise de Ligurie pour toitures, sols, escaliers et objets"
+    }
+  },
+  "contacts": {
+    "telephone": "Téléphone",
+    "mobile": "Portable",
+    "email": "E-mail",
+    "copy": "Copier",
+    "copied": "Copié",
+    "location": "Siège"
+  },
+  "why": {
+    "bulletPoints": {
+      "color": {
+        "title": "Une couleur qui évolue avec le temps",
+        "description": "Nous savons comment le noir naturel de l'ardoise de Ligurie se transforme au fil des années, en prenant ses nuances grises caractéristiques."
+      },
+      "aesthetic": {
+        "title": "Une esthétique authentique",
+        "description": "Les variations de teinte et de texture font naturellement partie de la pierre et rendent chaque surface unique."
+      },
+      "experience": {
+        "title": "L'expérience du temps",
+        "description": "Une longue tradition de pose nous permet de connaître la pierre non seulement à l'extraction, mais aussi après des décennies d'usage."
+      },
+      "durability": {
+        "title": "Un choix fait pour durer",
+        "description": "Connaître l'évolution naturelle de l'ardoise, c'est pouvoir choisir en connaissance de cause un matériau pensé pour durer."
+      }
+    }
+  },
+  "products": {
+    "nav": {
+      "label": "Sections de la page",
+      "roofs": "Toitures",
+      "floors": "Sols",
+      "stairs": "Escaliers",
+      "objects": "Objets"
+    }
+  },
+  "gallery": {
+    "showAll": "Voir toutes les photos ({{total}})",
+    "showLess": "Voir moins",
+    "close": "Fermer",
+    "previous": "Photo précédente",
+    "next": "Photo suivante",
+    "objectsAlt": "Objet en ardoise, photo {{current}} sur {{total}}",
+    "roofsAlt": "Toiture en ardoise, photo {{current}} sur {{total}}",
+    "roofs": {
+      "classico-francese": "Classique à la française",
+      "triplo-ligure": "Triple ligure",
+      "tranciato": "Coupé"
+    },
+    "objects": {
+      "timone": "Gouvernail",
+      "tagliere": "Planche à découper",
+      "cuore": "Cœur",
+      "sottobicchieri": "Sous-verres",
+      "sottopentola-teiera": "Dessous-de-plat théière",
+      "decorazione-fiore": "Décoration fleur",
+      "grifone": "Griffon",
+      "tagliere-lungo": "Planche à découper longue",
+      "cuore-traforato": "Cœur ajouré",
+      "piatto-tondo": "Assiette ronde",
+      "tagliere-manico": "Planche à manche"
+    },
+    "floorsAlt": "Sol en ardoise, photo {{current}} sur {{total}}",
+    "floors": {
+      "genovese": "Sol à la génoise",
+      "esterno-spacco": "Extérieur clivé"
+    },
+    "stairsAlt": "Escalier en ardoise, photo {{current}} sur {{total}}",
+    "stairs": {
+      "scala-levigata": "Escalier adouci",
+      "scala-a-spacco": "Escalier clivé"
+    },
+    "roofsDescription": {
+      "classico-francese": "Une couverture aux lignes régulières et ordonnées, adaptée aux bâtiments traditionnels comme contemporains.",
+      "triplo-ligure": "La pose typique des toits ligures, avec des ardoises superposées sur trois couches pour une protection maximale.",
+      "tranciato": "Des ardoises aux bords coupés qui conservent un aspect naturel et brut."
+    }
+  },
+  "footer": {
+    "vat": "N° TVA"
+  },
+  "home": {
+    "founder": "Angiolino Cuneo, fondateur"
+  }
+}
