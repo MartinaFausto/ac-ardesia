@@ -198,5 +198,12 @@
     },
     "home": {
         "founder": "Angiolino Cuneo, fondatore"
+    },
+    "reviews": {
+        "eyebrow": "Recensioni Google",
+        "title": "Dicono di noi",
+        "count_one": "{{count}} recensione su Google",
+        "count_other": "{{count}} recensioni su Google",
+        "readAll": "Leggi tutte le recensioni su Google"
     }
 }

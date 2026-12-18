@@ -6,6 +6,7 @@ import BoldTextTitleBlock from "../components/BoldTextTitleBlock";
 import BulletPoints from "../components/BulletPoints";
 import { motivations } from "../data/motivations";
 import fondatore from "../assets/imgs/fondatore.jpg";
+import GoogleReviews from "../components/GoogleReviews";
 import { useTranslation } from "react-i18next";
 
 export default function Home() {
@@ -44,6 +45,9 @@ export default function Home() {
               </figcaption>
             </figure>
           </div>
+
+          {/* Recensioni Google, sotto la storia e il ritratto del fondatore */}
+          <GoogleReviews />
 
           {/* Perché scegliere l'ardesia ligure (ex pagina "Perché noi") */}
           <div className="mt-24">
