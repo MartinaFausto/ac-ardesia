@@ -1,6 +1,6 @@
 import ImageBanner from "../components/ImageBanner";
 import lavagnine from "../assets/imgs/lavagnine.png";
-import sottile from "../assets/imgs/sottile.jpg";
+import tavolo_giardino from "../assets/imgs/tavolo_giardino.jpg";
 import BoldTextTitleBlock from "../components/BoldTextTitleBlock";
 import BulletPoints from "../components/BulletPoints";
 import TitleTextBlock from "../components/TitleTextBlock";
@@ -10,7 +10,7 @@ export default function Why() {
   return (
     <main className="min-h-screen bg-white">
       <ImageBanner
-        image={sottile}
+        image={tavolo_giardino}
         titleKey="why"
       />
 

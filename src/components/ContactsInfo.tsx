@@ -6,6 +6,7 @@ export default function Contacts() {
   const { t } = useTranslation();
   const email = "patrizia@ac-ardesia.com";
   const phone = "0185 929983";
+  const mobile = "+39 347 860 8559";
 
   const handleCopy = (text: string, key: string) => {
     navigator.clipboard.writeText(text);
@@ -48,6 +49,22 @@ export default function Contacts() {
                     <span>{phone}</span>
                     <span className="text-[10px] uppercase tracking-widest text-neutral-400 border border-neutral-200 px-2 py-0.5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                       {copied === "phone" ? `${t("contacts.copied")} ✓` : t("contacts.copy")}
+                    </span>
+                  </button>
+                </div>
+
+                {/* Cellulare */}
+                <div className="group flex flex-col items-start">
+                  <span className="text-[10px] font-medium uppercase tracking-[0.25em] text-neutral-400 mb-1">
+                    {t('contacts.mobile')}
+                  </span>
+                  <button
+                    onClick={() => handleCopy(mobile, "mobile")}
+                    className="flex items-center gap-4 text-xl font-light tracking-tight text-neutral-900 transition-colors duration-300 hover:text-neutral-500 sm:text-2xl lg:text-3xl text-left cursor-pointer"
+                  >
+                    <span>{mobile}</span>
+                    <span className="text-[10px] uppercase tracking-widest text-neutral-400 border border-neutral-200 px-2 py-0.5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                      {copied === "mobile" ? `${t("contacts.copied")} ✓` : t("contacts.copy")}
                     </span>
                   </button>
                 </div>

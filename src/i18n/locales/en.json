@@ -121,6 +121,7 @@
   },
   "contacts": {
     "telephone": "Phone",
+    "mobile": "Mobile",
     "email": "Email",
     "copy": "Copy",
     "copied": "Copied",

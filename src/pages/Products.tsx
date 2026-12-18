@@ -1,5 +1,5 @@
 import ImageBanner from "../components/ImageBanner";
-import sottile from "../assets/imgs/sottile.jpg";
+import tegole_ardesia from "../assets/imgs/tegole_ardesia.jpg";
 import BoldTextTitleBlock from "../components/BoldTextTitleBlock";
 import TitleTextBlock from "../components/TitleTextBlock";
 import SectionNav from "../components/SectionNav";
@@ -16,7 +16,7 @@ export default function Products() {
   return (
     <main className="min-h-screen bg-white">
       <ImageBanner
-        image={sottile}
+        image={tegole_ardesia}
         titleKey="products"
       />
 
