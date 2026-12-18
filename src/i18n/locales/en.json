@@ -73,8 +73,28 @@
       "subtitle": "For centuries, the Lavagnine women walked the paths of the Ligurian hinterland, carrying heavy slate slabs extracted from the quarries on their heads, bringing them towards the villages and the coast. It was hard work that indissolubly linked the stone to the history and culture of the region. Liguria has known this stone for centuries, and it is precisely this knowledge, built through generations, that makes Ligurian slate a reliable choice compared to stones from more recent sources, for which the same historical experience is not yet available."
     },
     "contacts": {
-        "title": "Request a quote or consultation",
-        "subtitle": "You can find us in Cicagna, in Val Fontanabuona, province of Genoa. For quotes and consultations, our office is available: write to us or call us. To see the materials in person, you can arrange a visit to the factory, next to the office."
+      "title": "Request a quote or consultation",
+      "subtitle": "You can find us in Cicagna, in Val Fontanabuona, province of Genoa. For quotes and consultations, our office is available: write to us or call us. To see the materials in person, you can arrange a visit to the factory, next to the office."
+    },
+    "products": {
+      "title": "Every job made to measure",
+      "subtitle": "To discover all available solutions or request a quote, contact our office. To see the materials in person, you are welcome to visit our factory."
+    },
+    "roofs": {
+      "title": "Roofing",
+      "subtitle": "For centuries slate has been the traditional roofing of Ligurian houses: light, strong and able to protect a home for generations. We make roofs in different models, for new buildings and restorations."
+    },
+    "objects": {
+      "title": "Objects",
+      "subtitle": "Cutting boards, plates, coasters and trivets for the table, together with wall decorations cut to design: from the ship's wheel to the griffin, Ligurian slate takes the shape you want."
+    },
+    "floors": {
+      "title": "Floors",
+      "subtitle": "Slate floors for indoors and outdoors: from the traditional Genoese pattern, with octagonal slabs alternating with light inserts, to natural cleft floors for courtyards, terraces and walkways."
+    },
+    "stairs": {
+      "title": "Stairs",
+      "subtitle": "Slate treads, risers and landings for indoors and outdoors, made to measure and with the finish best suited to their use."
     }
   },
   "boldtexttitleblock": {
@@ -93,6 +113,10 @@
     "why": {
       "title": "Black by nature, unique by origin",
       "subtitle": "Understanding its color over time"
+    },
+    "products": {
+      "title": "From the quarry to the project",
+      "subtitle": "Ligurian slate for roofs, floors, stairs and objects"
     }
   },
   "contacts": {
@@ -120,6 +144,57 @@
         "title": "A choice made to last",
         "description": "Understanding the natural evolution of slate means being able to consciously choose a material designed to last over time."
       }
+    }
+  },
+  "products": {
+    "nav": {
+      "label": "Page sections",
+      "roofs": "Roofing",
+      "floors": "Floors",
+      "stairs": "Stairs",
+      "objects": "Objects"
+    }
+  },
+  "gallery": {
+    "showAll": "Show all photos ({{total}})",
+    "showLess": "Show less",
+    "close": "Close",
+    "previous": "Previous photo",
+    "next": "Next photo",
+    "objectsAlt": "Slate object, photo {{current}} of {{total}}",
+    "roofsAlt": "Slate roof, photo {{current}} of {{total}}",
+    "roofs": {
+      "classico-francese": "Classic French",
+      "triplo-ligure": "Ligurian triple",
+      "tranciato": "Sheared"
+    },
+    "objects": {
+      "timone": "Ship's wheel",
+      "tagliere": "Cutting board",
+      "cuore": "Heart",
+      "sottobicchieri": "Coasters",
+      "sottopentola-teiera": "Teapot trivet",
+      "decorazione-fiore": "Flower decoration",
+      "grifone": "Griffin",
+      "tagliere-lungo": "Long serving board",
+      "cuore-traforato": "Openwork heart",
+      "piatto-tondo": "Round plate",
+      "tagliere-manico": "Board with handle"
+    },
+    "floorsAlt": "Slate floor, photo {{current}} of {{total}}",
+    "floors": {
+      "genovese": "Genoese-style floor",
+      "esterno-spacco": "Natural cleft outdoor floor"
+    },
+    "stairsAlt": "Slate staircase, photo {{current}} of {{total}}",
+    "stairs": {
+      "scala-levigata": "Polished staircase",
+      "scala-a-spacco": "Natural cleft staircase"
+    },
+    "roofsDescription": {
+      "classico-francese": "A roof with regular, orderly lines, suited to both traditional and contemporary buildings.",
+      "triplo-ligure": "The typical laying of Ligurian roofs, with slates overlapped in three layers for maximum protection.",
+      "tranciato": "Slates with sheared edges that keep a natural, textured look."
     }
   }
 }

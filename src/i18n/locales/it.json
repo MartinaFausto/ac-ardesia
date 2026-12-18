@@ -9,28 +9,28 @@
     },
     "finish": {
         "natural": {
-        "title": "Naturale",
-        "description": "La superficie autentica dell'ardesia, che conserva le caratteristiche naturali della pietra."
+            "title": "Naturale",
+            "description": "La superficie autentica dell'ardesia, che conserva le caratteristiche naturali della pietra."
         },
         "flamed": {
-        "title": "Fiammata",
-        "description": "Una lavorazione che valorizza la struttura e la matericità naturale della pietra."
+            "title": "Fiammata",
+            "description": "Una lavorazione che valorizza la struttura e la matericità naturale della pietra."
         },
         "polished": {
-        "title": "Levigata",
-        "description": "Una superficie liscia e uniforme, ideale per un'estetica elegante e contemporanea."
+            "title": "Levigata",
+            "description": "Una superficie liscia e uniforme, ideale per un'estetica elegante e contemporanea."
         },
         "antiquated": {
-        "title": "Anticata",
-        "description": "Una finitura che esalta la texture naturale della pietra."
+            "title": "Anticata",
+            "description": "Una finitura che esalta la texture naturale della pietra."
         },
         "sandblasted": {
-        "title": "Sabbiata",
-        "description": "Una superficie delicatamente ruvida dal carattere materico."
+            "title": "Sabbiata",
+            "description": "Una superficie delicatamente ruvida dal carattere materico."
         },
         "bush": {
-        "title": "Bocciardata",
-        "description": "Una finitura raffinata che valorizza le tonalità e la profondità della pietra."
+            "title": "Bocciardata",
+            "description": "Una finitura raffinata che valorizza le tonalità e la profondità della pietra."
         }
     },
     "banner": {
@@ -75,6 +75,26 @@
         "contacts": {
             "title": "Richiedi un preventivo o una consulenza",
             "subtitle": "Ci trovi a Cicagna, in Val Fontanabuona, provincia di Genova. Per preventivi e consulenze il nostro ufficio è a disposizione: scrivici o chiamaci. Per vedere i materiali dal vivo, ci si può accordare per passare in fabbrica, accanto all'ufficio."
+        },
+        "products": {
+            "title": "Ogni lavoro realizzato su misura",
+            "subtitle": "Per conoscere tutte le soluzioni disponibili o richiedere un preventivo, contatta il nostro ufficio. Per vedere i materiali dal vivo puoi passare a trovarci in fabbrica."
+        },
+        "roofs": {
+            "title": "Coperture per tetti",
+            "subtitle": "L'ardesia è da secoli la copertura tradizionale dei tetti liguri: leggera, resistente e capace di proteggere la casa per generazioni. Realizziamo coperture in diversi modelli, per nuove costruzioni e restauri."
+        },
+        "objects": {
+            "title": "Oggettistica",
+            "subtitle": "Taglieri, piatti, sottobicchieri e sottopentola per la tavola, insieme a decorazioni da parete tagliate su disegno: dal timone al grifone, l'ardesia ligure prende la forma che desideri."
+        },
+        "floors": {
+            "title": "Pavimenti",
+            "subtitle": "Pavimenti in ardesia per interni ed esterni: dalla tradizionale posa alla genovese, con le lastre ottagonali alternate ai tozzetti chiari, ai pavimenti a spacco per cortili, terrazze e camminamenti."
+        },
+        "stairs": {
+            "title": "Scale",
+            "subtitle": "Gradini, alzate e pianerottoli in ardesia per interni ed esterni, realizzati su misura e con la finitura più adatta all'uso."
         }
     },
     "boldtexttitleblock": {
@@ -93,6 +113,10 @@
         "why": {
             "title": "Nera per natura, unica per origine",
             "subtitle": "Conoscere il suo colore nel tempo"
+        },
+        "products": {
+            "title": "Dalla cava al progetto",
+            "subtitle": "Ardesia ligure per tetti, pavimenti, scale e oggetti"
         }
     },
     "contacts": {
@@ -120,6 +144,57 @@
                 "title": "Una scelta destinata a durare",
                 "description": "Conoscere l'evoluzione naturale dell'ardesia significa poter scegliere consapevolmente un materiale pensato per durare nel tempo."
             }
+        }
+    },
+    "products": {
+        "nav": {
+            "label": "Sezioni della pagina",
+            "roofs": "Coperture",
+            "floors": "Pavimenti",
+            "stairs": "Scale",
+            "objects": "Oggettistica"
+        }
+    },
+    "gallery": {
+        "showAll": "Mostra tutte le foto ({{total}})",
+        "showLess": "Mostra meno",
+        "close": "Chiudi",
+        "previous": "Foto precedente",
+        "next": "Foto successiva",
+        "objectsAlt": "Oggetto in ardesia, foto {{current}} di {{total}}",
+        "roofsAlt": "Copertura in ardesia, foto {{current}} di {{total}}",
+        "roofs": {
+            "classico-francese": "Classico francese",
+            "triplo-ligure": "Triplo ligure",
+            "tranciato": "Tranciato"
+        },
+        "objects": {
+            "timone": "Timone",
+            "tagliere": "Tagliere",
+            "cuore": "Cuore",
+            "sottobicchieri": "Sottobicchieri",
+            "sottopentola-teiera": "Sottopentola teiera",
+            "decorazione-fiore": "Decorazione a fiore",
+            "grifone": "Grifone",
+            "tagliere-lungo": "Tagliere lungo",
+            "cuore-traforato": "Cuore traforato",
+            "piatto-tondo": "Piatto tondo",
+            "tagliere-manico": "Tagliere con manico"
+        },
+        "floorsAlt": "Pavimento in ardesia, foto {{current}} di {{total}}",
+        "floors": {
+            "genovese": "Pavimento alla genovese",
+            "esterno-spacco": "Esterno a spacco"
+        },
+        "stairsAlt": "Scala in ardesia, foto {{current}} di {{total}}",
+        "stairs": {
+            "scala-levigata": "Scala levigata",
+            "scala-a-spacco": "Scala a spacco"
+        },
+        "roofsDescription": {
+            "classico-francese": "Copertura dalle linee regolari e ordinate, adatta sia agli edifici tradizionali sia a quelli contemporanei.",
+            "triplo-ligure": "La posa tipica dei tetti liguri, con le lastre sovrapposte su tre strati per la massima protezione.",
+            "tranciato": "Lastre dai bordi tranciati che conservano un aspetto naturale e materico."
         }
     }
 }

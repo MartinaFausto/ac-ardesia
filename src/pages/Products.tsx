@@ -1,6 +1,16 @@
 import ImageBanner from "../components/ImageBanner";
-
 import sottile from "../assets/imgs/sottile.jpg";
+import BoldTextTitleBlock from "../components/BoldTextTitleBlock";
+import TitleTextBlock from "../components/TitleTextBlock";
+import SectionNav from "../components/SectionNav";
+import Gallery from "../components/Gallery";
+import {
+  productSections,
+  roofImages,
+  floorImages,
+  stairImages,
+  objectImages,
+} from "../data/products";
 
 export default function Products() {
   return (
@@ -11,8 +21,79 @@ export default function Products() {
       />
 
       <section className="mx-auto max-w-7xl px-6 pb-24 pt-16 sm:px-8 lg:px-12">
-    
+        <BoldTextTitleBlock
+          titleKey="products"
+        />
 
+        {/* Navigazione laterale + sezioni */}
+        <div className="mt-12 grid grid-cols-1 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-x-12">
+          <SectionNav items={productSections} />
+
+          <div className="min-w-0">
+            {/* Coperture per tetti */}
+            <div id="roofs" className="scroll-mt-36 lg:scroll-mt-24">
+              <TitleTextBlock
+                titleKey="roofs"
+              />
+
+              <div className="mt-8">
+                <Gallery
+                  images={roofImages}
+                  altKey="gallery.roofsAlt"
+                  landscape
+                />
+              </div>
+            </div>
+
+            {/* Pavimenti */}
+            <div id="floors" className="scroll-mt-36 lg:scroll-mt-24">
+              <TitleTextBlock
+                titleKey="floors"
+              />
+
+              <div className="mt-8">
+                <Gallery
+                  images={floorImages}
+                  altKey="gallery.floorsAlt"
+                  landscape
+                />
+              </div>
+            </div>
+
+            {/* Scale */}
+            <div id="stairs" className="scroll-mt-36 lg:scroll-mt-24">
+              <TitleTextBlock
+                titleKey="stairs"
+              />
+
+              <div className="mt-8">
+                <Gallery
+                  images={stairImages}
+                  altKey="gallery.stairsAlt"
+                  landscape
+                />
+              </div>
+            </div>
+
+            {/* Oggettistica */}
+            <div id="objects" className="scroll-mt-36 lg:scroll-mt-24">
+              <TitleTextBlock
+                titleKey="objects"
+              />
+
+              <div className="mt-8">
+                <Gallery
+                  images={objectImages}
+                  altKey="gallery.objectsAlt"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <TitleTextBlock
+          titleKey="products"
+        />
       </section>
     </main>
   );

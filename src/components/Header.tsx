@@ -95,14 +95,12 @@ export default function Header() {
             {t("header.finishings")}
           </Link>
 
-          {/*
           <Link
-            to="/prodotti"
+            to={ROUTES.PRODUCTS}
             className="text-sm text-white/80 transition-colors hover:text-white"
           >
             {t("header.products")}
           </Link>
-          */}
 
           <Link
             to={ROUTES.CONTACTS}
@@ -201,15 +199,13 @@ export default function Header() {
               {t("header.finishings")}
             </Link>
 
-            {/*
             <Link
-              to="/prodotti"
+              to={ROUTES.PRODUCTS}
               onClick={() => setMobileMenuOpen(false)}
               className="border-b border-neutral-800/80 pb-4 hover:text-neutral-400 transition-colors"
             >
               {t("header.products")}
             </Link>
-            */}
 
             <Link
               to={ROUTES.CONTACTS}
