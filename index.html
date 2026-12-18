@@ -2,7 +2,11 @@
 <html lang="it">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="src/assets/imgs/logo_nero.png" />
+    <!-- Icona della scheda e della schermata Home del telefono -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0a0a0a" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- Valori di partenza (Home in italiano). Il sito li aggiorna a ogni pagina e lingua;
@@ -22,6 +26,43 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Tetto in ardesia ligure con il logo di Cuneo Angiolino &amp; C." />
     <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Dati strutturati: scheda dell'azienda per Google (invisibile sulla pagina).
+         Devono corrispondere ai dati veri e visibili nella pagina Contatti. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "RoofingContractor",
+        "@id": "https://ac-ardesia.vercel.app/#azienda",
+        "name": "AC Ardesia - Cuneo Angiolino & C.",
+        "legalName": "Cuneo Angiolino & C.",
+        "description": "Lavorazione della vera ardesia ligure della Val Fontanabuona: coperture per tetti, pavimenti, scale e oggetti su misura, dalla cava alla posa.",
+        "url": "https://ac-ardesia.vercel.app/",
+        "logo": "https://ac-ardesia.vercel.app/icon-512.png",
+        "image": "https://ac-ardesia.vercel.app/og-image.jpg",
+        "telephone": "+39 0185 929983",
+        "email": "patrizia@ac-ardesia.com",
+        "vatID": "IT00191720994",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Via Pian degli Alberi, 29",
+          "postalCode": "16044",
+          "addressLocality": "Cicagna",
+          "addressRegion": "GE",
+          "addressCountry": "IT"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 44.4030513,
+          "longitude": 9.2451648
+        },
+        "hasMap": "https://maps.google.com/?cid=3144957807091233010",
+        "sameAs": ["https://maps.google.com/?cid=3144957807091233010"],
+        "areaServed": ["Liguria", "Italia"],
+        "knowsAbout": ["Ardesia ligure", "Coperture in ardesia", "Pavimenti in ardesia", "Scale in ardesia"],
+        "availableLanguage": ["it", "en", "de", "fr", "es", "pt"]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

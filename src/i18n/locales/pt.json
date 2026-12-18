@@ -222,6 +222,17 @@
     "contacts": {
       "title": "Contactos e orçamentos, Cicagna (Génova) | AC Ardesia",
       "description": "Peça um orçamento para telhados, pavimentos e escadas em ardósia da Ligúria. Estamos em Cicagna, Val Fontanabuona (Génova, Itália). Telefone +39 0185 929983."
+    },
+    "privacy": {
+      "title": "Privacidade e cookies | AC Ardesia",
+      "description": "Política de privacidade e cookies do site da Cuneo Angiolino & C., Cicagna (Itália)."
     }
+  },
+  "whatsapp": {
+    "label": "Escreva-nos no WhatsApp",
+    "message": "Bom dia, gostaria de obter informações sobre os vossos produtos em ardósia."
+  },
+  "privacy": {
+    "link": "Privacidade e cookies"
   }
 }

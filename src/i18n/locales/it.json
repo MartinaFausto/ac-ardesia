@@ -222,6 +222,50 @@
         "contacts": {
             "title": "Contatti e preventivi, Cicagna (GE) | AC Ardesia",
             "description": "Richiedi un preventivo per tetti, pavimenti e scale in ardesia ligure. Ci trovi a Cicagna, in Val Fontanabuona (Genova). Telefono 0185 929983."
+        },
+        "privacy": {
+            "title": "Privacy e cookie | AC Ardesia",
+            "description": "Informativa privacy e cookie del sito di Cuneo Angiolino & C., Cicagna (GE)."
         }
+    },
+    "whatsapp": {
+        "label": "Scrivici su WhatsApp",
+        "message": "Buongiorno, vorrei avere informazioni sui vostri prodotti in ardesia."
+    },
+    "privacy": {
+        "eyebrow": "Informativa",
+        "title": "Privacy e cookie",
+        "updated": "Ultimo aggiornamento: dicembre 2026",
+        "link": "Privacy e cookie",
+        "sections": [
+            {
+                "title": "Titolare del trattamento",
+                "text": "Cuneo Angiolino & C., Via Pian degli Alberi 29, 16044 Cicagna (GE), Italia\nP.IVA 00191720994\nEmail: patrizia@ac-ardesia.com · Telefono: 0185 929983"
+            },
+            {
+                "title": "Quali dati raccogliamo",
+                "text": "Questo sito non ha moduli, aree riservate né registrazione, e non usa cookie di profilazione, pubblicitari o di statistica. Trattiamo solo i dati tecnici necessari al funzionamento del sito e i dati che ci invii tu quando ci contatti."
+            },
+            {
+                "title": "Dati tecnici e hosting",
+                "text": "Il sito è ospitato da Vercel Inc. (Stati Uniti). Come ogni server, registra per motivi di sicurezza e funzionamento alcuni dati tecnici delle visite, come indirizzo IP, tipo di browser e data e ora della richiesta. Il trasferimento negli Stati Uniti avviene nel rispetto del GDPR (EU-U.S. Data Privacy Framework e clausole contrattuali standard)."
+            },
+            {
+                "title": "Cookie e memoria del browser",
+                "text": "Il sito non installa cookie e non carica contenuti di terze parti (mappe, video, statistiche). Salva solo, nella memoria temporanea del browser (sessionStorage), un'informazione tecnica sulla versione del sito, che serve ad aggiornarlo dopo una modifica e si cancella alla chiusura della scheda. Per questi strumenti tecnici non è richiesto il consenso."
+            },
+            {
+                "title": "Link a servizi esterni",
+                "text": "I link a WhatsApp, alle recensioni e alla scheda Google Maps aprono siti di terze parti, che trattano i dati secondo le proprie informative. Il bottone WhatsApp apre una chat con noi: il messaggio parte solo se decidi di inviarlo."
+            },
+            {
+                "title": "Quando ci contatti",
+                "text": "Se ci scrivi via email o WhatsApp o ci telefoni, usiamo i tuoi dati (nome, recapiti, contenuto della richiesta) solo per risponderti e, se lo chiedi, per preparare un preventivo. La base giuridica è l'esecuzione di misure precontrattuali (art. 6.1.b GDPR). I dati non vengono ceduti a terzi e sono conservati per il tempo necessario a gestire la richiesta e gli eventuali obblighi di legge."
+            },
+            {
+                "title": "I tuoi diritti",
+                "text": "Puoi chiedere in ogni momento di accedere ai tuoi dati, correggerli, cancellarli, limitarne il trattamento, opporti o riceverli in un formato portabile, scrivendo a patrizia@ac-ardesia.com. Hai anche il diritto di presentare reclamo al Garante per la protezione dei dati personali (garanteprivacy.it)."
+            }
+        ]
     }
 }

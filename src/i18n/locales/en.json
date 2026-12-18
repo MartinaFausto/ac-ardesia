@@ -222,6 +222,50 @@
     "contacts": {
       "title": "Contact and quotes, Cicagna (Genoa) | AC Ardesia",
       "description": "Request a quote for Ligurian slate roofs, floors and stairs. Find us in Cicagna, Val Fontanabuona (Genoa, Italy). Phone +39 0185 929983."
+    },
+    "privacy": {
+      "title": "Privacy and cookies | AC Ardesia",
+      "description": "Privacy and cookie notice of the Cuneo Angiolino & C. website, Cicagna (Italy)."
     }
+  },
+  "whatsapp": {
+    "label": "Message us on WhatsApp",
+    "message": "Hello, I would like some information about your slate products."
+  },
+  "privacy": {
+    "eyebrow": "Notice",
+    "title": "Privacy and cookies",
+    "updated": "Last updated: December 2026",
+    "link": "Privacy and cookies",
+    "sections": [
+      {
+        "title": "Data controller",
+        "text": "Cuneo Angiolino & C., Via Pian degli Alberi 29, 16044 Cicagna (GE), Italy\nVAT No. IT00191720994\nEmail: patrizia@ac-ardesia.com · Phone: +39 0185 929983"
+      },
+      {
+        "title": "What data we collect",
+        "text": "This website has no forms, private areas or registration, and does not use profiling, advertising or analytics cookies. We only process the technical data needed to run the site and the data you send us when you contact us."
+      },
+      {
+        "title": "Technical data and hosting",
+        "text": "The website is hosted by Vercel Inc. (United States). Like any server, for security and operational purposes it records some technical data about visits, such as IP address, browser type and the date and time of the request. Transfers to the United States comply with the GDPR (EU-U.S. Data Privacy Framework and standard contractual clauses)."
+      },
+      {
+        "title": "Cookies and browser storage",
+        "text": "The website does not set cookies and does not load third-party content (maps, videos, analytics). It only stores, in the browser's temporary storage (sessionStorage), a technical value about the website version, used to update the site after a change and deleted when the tab is closed. No consent is required for these technical tools."
+      },
+      {
+        "title": "Links to external services",
+        "text": "Links to WhatsApp, to the reviews and to the Google Maps listing open third-party websites, which process data under their own policies. The WhatsApp button opens a chat with us: the message is sent only if you decide to send it."
+      },
+      {
+        "title": "When you contact us",
+        "text": "If you email us, message us on WhatsApp or call us, we use your data (name, contact details, content of the request) only to reply and, if you ask, to prepare a quote. The legal basis is taking steps prior to entering into a contract (Art. 6(1)(b) GDPR). Data is not shared with third parties and is kept for as long as needed to handle the request and meet any legal obligations."
+      },
+      {
+        "title": "Your rights",
+        "text": "You can ask at any time to access, correct or delete your data, restrict or object to its processing, or receive it in a portable format, by writing to patrizia@ac-ardesia.com. You also have the right to lodge a complaint with the Italian Data Protection Authority (garanteprivacy.it)."
+      }
+    ]
   }
 }

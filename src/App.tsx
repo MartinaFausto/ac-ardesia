@@ -5,6 +5,7 @@ import Footer from './components/Footer';
 import ScrollToTop from './utils/ScrollToTop';
 import AppRoutes from './routes/AppRoutes';
 import UpdateChecker from './utils/UpdateChecker';
+import WhatsAppButton from './components/WhatsAppButton';
 
 function App() {
   return (
@@ -17,6 +18,8 @@ function App() {
       <AppRoutes />
 
       <Footer />
+
+      <WhatsAppButton />
     </BrowserRouter>
   )
 }

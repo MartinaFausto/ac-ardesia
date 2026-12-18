@@ -222,6 +222,17 @@
     "contacts": {
       "title": "Contacto y presupuestos, Cicagna (Génova) | AC Ardesia",
       "description": "Solicita un presupuesto para tejados, suelos y escaleras de pizarra de Liguria. Estamos en Cicagna, Val Fontanabuona (Génova, Italia). Teléfono +39 0185 929983."
+    },
+    "privacy": {
+      "title": "Privacidad y cookies | AC Ardesia",
+      "description": "Política de privacidad y cookies del sitio de Cuneo Angiolino & C., Cicagna (Italia)."
     }
+  },
+  "whatsapp": {
+    "label": "Escríbenos por WhatsApp",
+    "message": "Buenos días, me gustaría recibir información sobre sus productos de pizarra."
+  },
+  "privacy": {
+    "link": "Privacidad y cookies"
   }
 }

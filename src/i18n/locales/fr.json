@@ -222,6 +222,17 @@
     "contacts": {
       "title": "Contact et devis, Cicagna (Gênes) | AC Ardesia",
       "description": "Demandez un devis pour vos toitures, sols et escaliers en ardoise de Ligurie. Retrouvez-nous à Cicagna, Val Fontanabuona (Gênes, Italie). Tél. +39 0185 929983."
+    },
+    "privacy": {
+      "title": "Confidentialité et cookies | AC Ardesia",
+      "description": "Politique de confidentialité et cookies du site de Cuneo Angiolino & C., Cicagna (Italie)."
     }
+  },
+  "whatsapp": {
+    "label": "Écrivez-nous sur WhatsApp",
+    "message": "Bonjour, je souhaiterais des informations sur vos produits en ardoise."
+  },
+  "privacy": {
+    "link": "Confidentialité et cookies"
   }
 }

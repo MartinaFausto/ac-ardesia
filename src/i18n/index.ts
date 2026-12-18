@@ -35,7 +35,8 @@ i18n
 
     // La lingua la decide l'indirizzo della pagina (/de/…, /en/…; senza prefisso = italiano)
     lng: getLanguageFromPath(window.location.pathname),
-    fallbackLng: "it",
+    // Testi mancanti (es. la privacy in DE/FR/ES/PT): in inglese per gli stranieri, altrimenti italiano
+    fallbackLng: { de: ["en"], fr: ["en"], es: ["en"], pt: ["en"], default: ["it"] },
 
     interpolation: {
       escapeValue: false,

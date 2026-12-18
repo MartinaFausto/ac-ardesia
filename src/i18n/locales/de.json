@@ -222,6 +222,17 @@
     "contacts": {
       "title": "Kontakt und Angebote, Cicagna (Genua) | AC Ardesia",
       "description": "Fordern Sie ein Angebot für Dächer, Böden und Treppen aus ligurischem Schiefer an. Sie finden uns in Cicagna, Val Fontanabuona (Genua). Telefon +39 0185 929983."
+    },
+    "privacy": {
+      "title": "Datenschutz und Cookies | AC Ardesia",
+      "description": "Datenschutz- und Cookie-Hinweise der Website von Cuneo Angiolino & C., Cicagna (Italien)."
     }
+  },
+  "whatsapp": {
+    "label": "Schreiben Sie uns auf WhatsApp",
+    "message": "Guten Tag, ich hätte gerne Informationen zu Ihren Schieferprodukten."
+  },
+  "privacy": {
+    "link": "Datenschutz und Cookies"
   }
 }

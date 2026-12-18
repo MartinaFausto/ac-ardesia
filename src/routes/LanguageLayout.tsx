@@ -43,6 +43,7 @@ const SEO_KEYS: Record<string, string> = {
   "/finishes": "finishes",
   "/products": "products",
   "/contacts": "contacts",
+  "/privacy": "privacy",
 };
 
 // Codici lingua+paese per l'anteprima di condivisione (og:locale)
