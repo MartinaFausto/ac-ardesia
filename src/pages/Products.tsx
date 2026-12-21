@@ -4,6 +4,7 @@ import BoldTextTitleBlock from "../components/BoldTextTitleBlock";
 import TitleTextBlock from "../components/TitleTextBlock";
 import SectionNav from "../components/SectionNav";
 import Gallery from "../components/Gallery";
+import ArtistLamps from "../components/ArtistLamps";
 import {
   productSections,
   roofImages,
@@ -87,6 +88,16 @@ export default function Products() {
                   altKey="gallery.objectsAlt"
                 />
               </div>
+
+            </div>
+
+            {/* Design: le lampade in ardesia dell'artista Filiberto Maria Festa */}
+            <div id="design" className="scroll-mt-36 lg:scroll-mt-24">
+              <TitleTextBlock
+                titleKey="design"
+              />
+
+              <ArtistLamps />
             </div>
           </div>
         </div>

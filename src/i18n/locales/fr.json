@@ -4,7 +4,8 @@
     "finishings": "Finitions",
     "products": "Produits",
     "contacts": "Contact",
-    "language": "Langue"
+    "language": "Langue",
+    "faq": "FAQ"
   },
   "finish": {
     "natural": {
@@ -34,8 +35,8 @@
   },
   "banner": {
     "home": {
-      "title": "La précision de la taille",
-      "subtitle": "Chaque veine raconte une histoire unique."
+      "title": "Ardoise ligure sur mesure",
+      "subtitle": "La précision de la taille, depuis la vallée de Fontanabuona"
     },
     "finishings": {
       "title": "L'art du façonnage",
@@ -48,12 +49,16 @@
     "products": {
       "title": "La pureté du noir",
       "subtitle": "L'élégance de l'absence de couleur."
+    },
+    "faq": {
+      "subtitle": "Questions fréquentes",
+      "title": "Tout sur l'ardoise ligure"
     }
   },
   "titletextblock": {
     "home": {
       "title": "Née il y a 50 ans de l'intuition d'Angiolino Cuneo",
-      "subtitle": "L'histoire de Cuneo Angiolino & C. est une histoire de famille, profondément enracinée dans l'arrière-pays de Lavagna, et d'une passion transmise de génération en génération. Nous associons le savoir-faire artisanal de nos maîtres fendeurs aux technologies de façonnage les plus avancées, en gérant tout le cycle, de l'extraction à la commercialisation, pour donner forme et nouvelle vie à l'authentique pierre noire de Ligurie."
+      "subtitle": "L'histoire de Cuneo Angiolino & C. est une histoire de famille, profondément enracinée dans l'arrière-pays de Lavagna, et d'une passion transmise de génération en génération. Aujourd'hui, l'entreprise est dirigée par les enfants d'Angiolino, qui poursuivent son travail. Nous associons le savoir-faire artisanal de nos maîtres fendeurs aux technologies de façonnage les plus avancées, en gérant tout le cycle, de l'extraction à la commercialisation, pour donner forme et nouvelle vie à l'authentique pierre noire de Ligurie."
     },
     "story": {
       "title": "La pureté du noir",
@@ -64,8 +69,8 @@
       "subtitle": "En intérieur, les surfaces adoucies et brossées offrent douceur au toucher, élégance et facilité d'entretien pour les plans de cuisine ou les sols. En extérieur, les finitions naturelles, sablées ou flammées garantissent une résistance maximale aux écarts de température et les propriétés antidérapantes indispensables pour les allées et les margelles de piscine."
     },
     "why": {
-      "title": "Portée sur les épaules, des montagnes jusqu'à la mer",
-      "subtitle": "Pendant des siècles, les « lavagnine » parcouraient les sentiers de l'arrière-pays ligure en portant sur la tête les lourdes plaques d'ardoise extraites des carrières, jusqu'aux villages et à la côte. Un travail rude, qui a lié à jamais la pierre à l'histoire et à la culture du territoire. La Ligurie connaît cette pierre depuis des siècles, et c'est précisément ce savoir, mûri au fil des générations, qui fait de l'ardoise de Ligurie un choix sûr, face à des pierres d'origine plus récente dont on n'a pas encore la même expérience historique."
+      "title": "Des carrières de la vallée de Fontanabuona jusqu'à la mer",
+      "subtitle": "Pendant des siècles, les lavagnine, les porteuses de l'arrière-pays ligure, ont parcouru les sentiers de la vallée de Fontanabuona en portant sur la tête les lourdes plaques d'ardoise extraites des carrières, jusqu'aux villages et au port de Lavagna. De là, l'ardoise partait par la mer, à tel point qu'en italien la pierre a pris le nom de la ville : lavagna. Un travail rude, qui a lié l'ardoise ligure à l'histoire et à la culture du Tigullio, des toits en ardoise des villages aux portails et aux escaliers des palais génois. Aujourd'hui encore, on peut refaire leur chemin le long de la Via dell'Ardesia, le sentier de l'ardoise qui monte de Lavagna vers le Monte San Giacomo et le Monte Rocchette : sur le parcours, une dalle d'ardoise gravée, posée en 2007 par une société ouvrière de secours mutuel, rend hommage aux porteuses de «ciappe», les plaques d'ardoise. C'est précisément cette expérience, mûrie au fil de siècles d'utilisation, qui fait de l'ardoise ligure un choix sûr face à des pierres d'origine plus récente."
     },
     "contacts": {
       "title": "Demandez un devis ou un conseil",
@@ -89,7 +94,11 @@
     },
     "stairs": {
       "title": "Escaliers",
-      "subtitle": "Marches, contremarches et paliers en ardoise pour l'intérieur et l'extérieur, réalisés sur mesure avec la finition la mieux adaptée à l'usage."
+      "subtitle": "Marches, contremarches et paliers en ardoise pour l'intérieur et l'extérieur, réalisés sur mesure avec la finition la mieux adaptée à l'usage. Sur la photo, un escalier en ardoise adoucie pour un appartement au centre de Chiavari."
+    },
+    "design": {
+      "title": "Design",
+      "subtitle": "Entre les mains d'artistes et de designers, l'ardoise ligure devient lumière, sculpture et mobilier : des pièces uniques qui révèlent tout le caractère de cette pierre."
     }
   },
   "boldtexttitleblock": {
@@ -105,10 +114,6 @@
       "title": "De l'intérieur à l'extérieur : quand la fonction rencontre le design",
       "subtitle": "Esthétique, sécurité et durabilité"
     },
-    "why": {
-      "title": "Noire par nature, unique par son origine",
-      "subtitle": "Connaître sa couleur au fil du temps"
-    },
     "products": {
       "title": "De la carrière au projet",
       "subtitle": "Ardoise de Ligurie pour toitures, sols, escaliers et objets"
@@ -122,33 +127,14 @@
     "copied": "Copié",
     "location": "Siège"
   },
-  "why": {
-    "bulletPoints": {
-      "color": {
-        "title": "Une couleur qui évolue avec le temps",
-        "description": "Nous savons comment le noir naturel de l'ardoise de Ligurie se transforme au fil des années, en prenant ses nuances grises caractéristiques."
-      },
-      "aesthetic": {
-        "title": "Une esthétique authentique",
-        "description": "Les variations de teinte et de texture font naturellement partie de la pierre et rendent chaque surface unique."
-      },
-      "experience": {
-        "title": "L'expérience du temps",
-        "description": "Une longue tradition de pose nous permet de connaître la pierre non seulement à l'extraction, mais aussi après des décennies d'usage."
-      },
-      "durability": {
-        "title": "Un choix fait pour durer",
-        "description": "Connaître l'évolution naturelle de l'ardoise, c'est pouvoir choisir en connaissance de cause un matériau pensé pour durer."
-      }
-    }
-  },
   "products": {
     "nav": {
       "label": "Sections de la page",
       "roofs": "Toitures",
       "floors": "Sols",
       "stairs": "Escaliers",
-      "objects": "Objets"
+      "objects": "Objets",
+      "design": "Design"
     }
   },
   "gallery": {
@@ -184,8 +170,7 @@
     },
     "stairsAlt": "Escalier en ardoise, photo {{current}} sur {{total}}",
     "stairs": {
-      "scala-levigata": "Escalier adouci",
-      "scala-a-spacco": "Escalier clivé"
+      "scala-levigata": "Escalier adouci"
     },
     "roofsDescription": {
       "classico-francese": "Une couverture aux lignes régulières et ordonnées, adaptée aux bâtiments traditionnels comme contemporains.",
@@ -197,7 +182,16 @@
     "vat": "N° TVA"
   },
   "home": {
-    "founder": "Angiolino Cuneo, fondateur"
+    "founder": "Angiolino Cuneo (1938–2026), fondateur",
+    "services": {
+      "eyebrow": "Ce que nous faisons",
+      "title": "Ardoise ligure pour toitures, sols, escaliers et objets",
+      "more": "Découvrir",
+      "roofs": "Toitures en ardoise pour constructions neuves et restaurations, en pose classique à la française, triple ligure et coupée.",
+      "floors": "Sols intérieurs et extérieurs, de la pose génoise traditionnelle aux dalles clivées pour cours et terrasses.",
+      "stairs": "Marches, contremarches et paliers sur mesure, avec la finition la mieux adaptée à leur usage.",
+      "objects": "Planches à découper, assiettes, dessous-de-plat et décorations murales découpées selon vos dessins."
+    }
   },
   "reviews": {
     "eyebrow": "Avis Google",
@@ -226,6 +220,10 @@
     "privacy": {
       "title": "Confidentialité et cookies | AC Ardesia",
       "description": "Politique de confidentialité et cookies du site de Cuneo Angiolino & C., Cicagna (Italie)."
+    },
+    "faq": {
+      "title": "Questions fréquentes sur l'ardoise ligure | AC Ardesia",
+      "description": "Combien de temps dure un toit en ardoise, comment l'entretenir, quelle finition choisir, peut-on l'utiliser en extérieur : 50 ans d'expérience de l'ardoise ligure."
     }
   },
   "whatsapp": {
@@ -234,5 +232,57 @@
   },
   "privacy": {
     "link": "Confidentialité et cookies"
+  },
+  "faq": {
+    "intro": "Les questions que nous posent le plus souvent clients, architectes et entreprises. Si vous ne trouvez pas votre réponse, écrivez-nous ou appelez-nous.",
+    "items": [
+      {
+        "q": "Qu'est-ce que l'ardoise ligure et qu'est-ce qui la distingue ?",
+        "a": "C'est la pierre noire extraite depuis des siècles dans la vallée de Fontanabuona, dans l'arrière-pays de Lavagna. Contrairement aux pierres arrivées plus récemment sur le marché, on connaît son comportement après des décennies et des siècles d'utilisation sur les toits, les sols et les escaliers : c'est cette longue expérience qui en fait un choix sûr."
+      },
+      {
+        "q": "Combien de temps dure un toit en ardoise ?",
+        "a": "Très longtemps : en Ligurie, certains toits en ardoise protègent les maisons depuis des générations. Sa durée dépend de la qualité de la pierre, de la pose et d'un entretien régulier, comme le contrôle des ardoises après de fortes tempêtes ou de la grêle."
+      },
+      {
+        "q": "Pourquoi l'ardoise change-t-elle de couleur avec le temps ?",
+        "a": "Exposé aux intempéries, le noir naturel de l'ardoise ligure prend au fil des années ses nuances grises caractéristiques. C'est une évolution naturelle et attendue, qui fait partie de la beauté de la pierre : nous pouvons vous montrer son aspect après des années d'utilisation."
+      },
+      {
+        "q": "Peut-on utiliser l'ardoise en extérieur ?",
+        "a": "Oui. En extérieur, nous conseillons les finitions naturelle, sablée ou flammée, qui résistent aux écarts de température et sont antidérapantes : idéales pour terrasses, allées, cours et plages de piscine."
+      },
+      {
+        "q": "Quelle finition choisir ?",
+        "a": "Cela dépend de l'endroit où la pierre sera utilisée. En intérieur, les surfaces adoucies sont douces au toucher et faciles à nettoyer, parfaites pour les sols et les plans. En extérieur, il faut des finitions plus rugueuses et antidérapantes. La page Finitions les présente toutes : naturelle, adoucie, flammée, vieillie, sablée et bouchardée."
+      },
+      {
+        "q": "Comment nettoyer et entretenir l'ardoise ?",
+        "a": "De l'eau et un détergent neutre suffisent. Il vaut mieux éviter les produits acides ou agressifs. Les plans de cuisine et les surfaces en contact avec les aliments et les liquides peuvent recevoir un traitement protecteur qui facilite le nettoyage : nous vous conseillerons celui qui convient."
+      },
+      {
+        "q": "Réalisez-vous des travaux sur mesure ?",
+        "a": "Oui, chaque travail est réalisé sur mesure : couvertures de toit, sols, escaliers, plans et objets découpés selon vos dessins. Nous gérons tout le cycle, de l'extraction à la transformation."
+      },
+      {
+        "q": "Comment demander un devis ?",
+        "a": "Appelez-nous, envoyez-nous un e-mail ou un message WhatsApp. Pour un devis précis, il est utile de nous indiquer le type de travail, les dimensions ou les mètres carrés, le lieu et, si vous en avez, quelques photos ou un plan."
+      },
+      {
+        "q": "Puis-je voir les matériaux en vrai ?",
+        "a": "Bien sûr : vous pouvez nous rendre visite à Cicagna, dans la vallée de Fontanabuona, pour voir les dalles et les différentes finitions. Prévenez-nous avant, afin que nous puissions vous consacrer le temps nécessaire."
+      }
+    ]
+  },
+  "artist": {
+    "eyebrow": "Filiberto Maria Festa",
+    "title": "Lampes en ardoise",
+    "text": "Filiberto Maria Festa, né à Rome et installé depuis 2006 à Uscio, a travaillé comme artisan de l'aménagement naval, notamment pour les navires de croisière de Princess Cruises et de Cunard. En 2014, le tournant : l'idée de « sculpter la lumière à travers la matière ». Ainsi naissent ses sculptures illuminantes en ardoise ligure, où la chaleur de la lumière LED rencontre la fraîcheur de la pierre noire et crée des effets de couleur toujours différents. Son atnacollection a été présentée lors d'expositions collectives et personnelles à Gênes, Venise, Milan et Paris.",
+    "credit": "Œuvre de Filiberto Maria Festa",
+    "alt": "Lampe en ardoise ligure aux motifs découpés et à la lumière violette, œuvre de Filiberto Maria Festa",
+    "altExhibition": "Sculptures lumineuses en ardoise de Filiberto Maria Festa lors d'une exposition",
+    "altOff": "Lampe en ardoise ligure éteinte, aux motifs découpés, œuvre de Filiberto Maria Festa",
+    "altTall": "Grand lampadaire en ardoise ligure à la lumière verte, sur un pied en bois, œuvre de Filiberto Maria Festa",
+    "altColors": "Le grand lampadaire en ardoise de Filiberto Maria Festa en lumière bleue, blanche et rouge"
   }
 }

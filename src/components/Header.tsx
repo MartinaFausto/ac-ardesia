@@ -105,6 +105,14 @@ export default function Header() {
           </Link>
 
           <Link
+            to={to(ROUTES.FAQ)}
+            className="text-sm text-white/80 transition-colors hover:text-white"
+          >
+            {t("header.faq")}
+          </Link>
+
+
+          <Link
             to={to(ROUTES.CONTACTS)}
             className="text-sm text-white/80 transition-colors hover:text-white"
           >
@@ -201,6 +209,15 @@ export default function Header() {
             >
               {t("header.products")}
             </Link>
+
+            <Link
+              to={to(ROUTES.FAQ)}
+              onClick={() => setMobileMenuOpen(false)}
+              className="border-b border-neutral-800/80 pb-4 hover:text-neutral-400 transition-colors"
+            >
+              {t("header.faq")}
+            </Link>
+
 
             <Link
               to={to(ROUTES.CONTACTS)}

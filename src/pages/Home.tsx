@@ -3,10 +3,9 @@ import spacchino from '../assets/imgs/spacchino.jpg';
 import lavagnine from "../assets/imgs/lavagnine.png";
 import TitleTextBlock from "../components/TitleTextBlock";
 import BoldTextTitleBlock from "../components/BoldTextTitleBlock";
-import BulletPoints from "../components/BulletPoints";
-import { motivations } from "../data/motivations";
 import fondatore from "../assets/imgs/fondatore.jpg";
 import GoogleReviews from "../components/GoogleReviews";
+import HomeServices from "../components/HomeServices";
 import { useTranslation } from "react-i18next";
 
 export default function Home() {
@@ -46,17 +45,16 @@ export default function Home() {
             </figure>
           </div>
 
+          {/* Cosa facciamo: rimanda alle sezioni della pagina Prodotti */}
+
+          <HomeServices />
+
+
           {/* Recensioni Google, sotto la storia e il ritratto del fondatore */}
           <GoogleReviews />
 
-          {/* Perché scegliere l'ardesia ligure (ex pagina "Perché noi") */}
+          {/* Storia dell'ardesia ligure: le lavagnine e il porto di Lavagna */}
           <div className="mt-24">
-            <BoldTextTitleBlock
-              titleKey="why"
-            />
-
-            <BulletPoints items={motivations} />
-
             <TitleTextBlock
               titleKey="why"
             />

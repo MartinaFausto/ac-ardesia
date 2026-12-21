@@ -241,4 +241,64 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://ac-ardesia.vercel.app/pt/contacts"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ac-ardesia.vercel.app/contacts"/>
   </url>
+  <url>
+    <loc>https://ac-ardesia.vercel.app/faq</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ac-ardesia.vercel.app/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ac-ardesia.vercel.app/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ac-ardesia.vercel.app/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ac-ardesia.vercel.app/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ac-ardesia.vercel.app/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ac-ardesia.vercel.app/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ac-ardesia.vercel.app/faq"/>
+  </url>
+  <url>
+    <loc>https://ac-ardesia.vercel.app/en/faq</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ac-ardesia.vercel.app/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ac-ardesia.vercel.app/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ac-ardesia.vercel.app/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ac-ardesia.vercel.app/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ac-ardesia.vercel.app/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ac-ardesia.vercel.app/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ac-ardesia.vercel.app/faq"/>
+  </url>
+  <url>
+    <loc>https://ac-ardesia.vercel.app/de/faq</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ac-ardesia.vercel.app/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ac-ardesia.vercel.app/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ac-ardesia.vercel.app/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ac-ardesia.vercel.app/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ac-ardesia.vercel.app/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ac-ardesia.vercel.app/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ac-ardesia.vercel.app/faq"/>
+  </url>
+  <url>
+    <loc>https://ac-ardesia.vercel.app/fr/faq</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ac-ardesia.vercel.app/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ac-ardesia.vercel.app/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ac-ardesia.vercel.app/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ac-ardesia.vercel.app/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ac-ardesia.vercel.app/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ac-ardesia.vercel.app/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ac-ardesia.vercel.app/faq"/>
+  </url>
+  <url>
+    <loc>https://ac-ardesia.vercel.app/es/faq</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ac-ardesia.vercel.app/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ac-ardesia.vercel.app/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ac-ardesia.vercel.app/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ac-ardesia.vercel.app/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ac-ardesia.vercel.app/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ac-ardesia.vercel.app/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ac-ardesia.vercel.app/faq"/>
+  </url>
+  <url>
+    <loc>https://ac-ardesia.vercel.app/pt/faq</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ac-ardesia.vercel.app/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ac-ardesia.vercel.app/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ac-ardesia.vercel.app/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ac-ardesia.vercel.app/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ac-ardesia.vercel.app/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ac-ardesia.vercel.app/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ac-ardesia.vercel.app/faq"/>
+  </url>
 </urlset>

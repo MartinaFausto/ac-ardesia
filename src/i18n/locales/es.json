@@ -4,7 +4,8 @@
     "finishings": "Acabados",
     "products": "Productos",
     "contacts": "Contacto",
-    "language": "Idioma"
+    "language": "Idioma",
+    "faq": "FAQ"
   },
   "finish": {
     "natural": {
@@ -34,8 +35,8 @@
   },
   "banner": {
     "home": {
-      "title": "La precisión del corte",
-      "subtitle": "Cada veta cuenta una historia única."
+      "title": "Pizarra ligur a medida",
+      "subtitle": "La precisión del corte, desde el valle de Fontanabuona"
     },
     "finishings": {
       "title": "El arte de la elaboración",
@@ -48,12 +49,16 @@
     "products": {
       "title": "La pureza del negro",
       "subtitle": "La elegancia de la ausencia de color."
+    },
+    "faq": {
+      "subtitle": "Preguntas frecuentes",
+      "title": "Todo sobre la pizarra ligur"
     }
   },
   "titletextblock": {
     "home": {
       "title": "Nacida hace 50 años de la intuición de Angiolino Cuneo",
-      "subtitle": "La historia de Cuneo Angiolino & C. es una historia de familia, de raíces profundas en el interior de Lavagna y de una pasión transmitida de generación en generación. Unimos el saber artesanal de nuestros maestros canteros a las tecnologías de elaboración más avanzadas, gestionando todo el ciclo, desde la extracción hasta la comercialización, para dar forma y nueva vida a la auténtica piedra negra de Liguria."
+      "subtitle": "La historia de Cuneo Angiolino & C. es una historia de familia, de raíces profundas en el interior de Lavagna y de una pasión transmitida de generación en generación. Hoy la empresa está dirigida por los hijos de Angiolino, que continúan su trabajo. Unimos el saber artesanal de nuestros maestros canteros a las tecnologías de elaboración más avanzadas, gestionando todo el ciclo, desde la extracción hasta la comercialización, para dar forma y nueva vida a la auténtica piedra negra de Liguria."
     },
     "story": {
       "title": "La pureza del negro",
@@ -64,8 +69,8 @@
       "subtitle": "En interiores, las superficies pulidas y cepilladas ofrecen suavidad al tacto, elegancia y facilidad de limpieza para encimeras de cocina o suelos. En exteriores, los acabados naturales, arenados o flameados garantizan la máxima resistencia a los cambios de temperatura y las propiedades antideslizantes esenciales para caminos y bordes de piscina."
     },
     "why": {
-      "title": "Llevada a hombros desde las montañas hasta el mar",
-      "subtitle": "Durante siglos, las «lavagnine» recorrieron los senderos del interior de Liguria transportando sobre la cabeza las pesadas losas de pizarra extraídas de las canteras, llevándolas hacia los pueblos y la costa. Un trabajo duro, que ha unido para siempre la piedra a la historia y la cultura del territorio. Liguria conoce esta piedra desde hace siglos, y es precisamente este conocimiento, madurado a lo largo de generaciones, lo que hace de la pizarra de Liguria una elección segura frente a piedras de origen más reciente, de las que aún no se tiene la misma experiencia histórica."
+      "title": "De las canteras del valle de Fontanabuona hasta el mar",
+      "subtitle": "Durante siglos, las lavagnine, las porteadoras del interior de Liguria, recorrieron los senderos del valle de Fontanabuona transportando sobre la cabeza las pesadas losas de pizarra extraídas de las canteras, hasta los pueblos y el puerto de Lavagna. Desde allí la pizarra salía por mar, tanto que en italiano la piedra tomó el nombre de la ciudad: lavagna. Un trabajo duro, que unió la pizarra ligur a la historia y la cultura del Tigullio, desde los tejados de pizarra de los pueblos hasta los portales y las escaleras de los palacios genoveses. Todavía hoy se puede recorrer su camino por la Via dell'Ardesia, el sendero de la pizarra que sube desde Lavagna hacia el Monte San Giacomo y el Monte Rocchette: a lo largo del recorrido, una losa de pizarra grabada, colocada en 2007 por una sociedad obrera de socorros mutuos, recuerda a las porteadoras de «ciappe», las losas de pizarra. Es precisamente esta experiencia, madurada en siglos de uso, lo que hace de la pizarra ligur una elección segura frente a piedras de origen más reciente."
     },
     "contacts": {
       "title": "Solicita un presupuesto o una consulta",
@@ -89,7 +94,11 @@
     },
     "stairs": {
       "title": "Escaleras",
-      "subtitle": "Peldaños, contrahuellas y rellanos de pizarra para interior y exterior, hechos a medida y con el acabado más adecuado para su uso."
+      "subtitle": "Peldaños, contrahuellas y rellanos de pizarra para interior y exterior, hechos a medida y con el acabado más adecuado para su uso. En la foto, una escalera de pizarra pulida para un piso en el centro de Chiavari."
+    },
+    "design": {
+      "title": "Diseño",
+      "subtitle": "En manos de artistas y diseñadores, la pizarra ligur se convierte en luz, escultura y mobiliario: piezas únicas que muestran todo el carácter de esta piedra."
     }
   },
   "boldtexttitleblock": {
@@ -105,10 +114,6 @@
       "title": "Del interior al exterior: cuando la función se encuentra con el diseño",
       "subtitle": "Estética, seguridad y durabilidad"
     },
-    "why": {
-      "title": "Negra por naturaleza, única por origen",
-      "subtitle": "Conocer su color a lo largo del tiempo"
-    },
     "products": {
       "title": "De la cantera al proyecto",
       "subtitle": "Pizarra de Liguria para tejados, suelos, escaleras y objetos"
@@ -122,33 +127,14 @@
     "copied": "Copiado",
     "location": "Sede operativa"
   },
-  "why": {
-    "bulletPoints": {
-      "color": {
-        "title": "Un color que evoluciona con el tiempo",
-        "description": "Sabemos cómo el negro natural de la pizarra de Liguria se transforma con los años, adquiriendo sus característicos tonos grises."
-      },
-      "aesthetic": {
-        "title": "Estética auténtica",
-        "description": "Las variaciones de tono y textura forman parte natural de la piedra y hacen única cada superficie."
-      },
-      "experience": {
-        "title": "Experiencia en el tiempo",
-        "description": "Una larga tradición de colocación nos permite conocer la piedra no solo cuando se extrae, sino también tras décadas de uso."
-      },
-      "durability": {
-        "title": "Una elección hecha para durar",
-        "description": "Conocer la evolución natural de la pizarra significa poder elegir con conocimiento un material pensado para durar en el tiempo."
-      }
-    }
-  },
   "products": {
     "nav": {
       "label": "Secciones de la página",
       "roofs": "Cubiertas",
       "floors": "Suelos",
       "stairs": "Escaleras",
-      "objects": "Objetos"
+      "objects": "Objetos",
+      "design": "Diseño"
     }
   },
   "gallery": {
@@ -184,8 +170,7 @@
     },
     "stairsAlt": "Escalera de pizarra, foto {{current}} de {{total}}",
     "stairs": {
-      "scala-levigata": "Escalera pulida",
-      "scala-a-spacco": "Escalera de cara natural"
+      "scala-levigata": "Escalera pulida"
     },
     "roofsDescription": {
       "classico-francese": "Cubierta de líneas regulares y ordenadas, adecuada tanto para edificios tradicionales como contemporáneos.",
@@ -197,7 +182,16 @@
     "vat": "NIF-IVA"
   },
   "home": {
-    "founder": "Angiolino Cuneo, fundador"
+    "founder": "Angiolino Cuneo (1938–2026), fundador",
+    "services": {
+      "eyebrow": "Qué hacemos",
+      "title": "Pizarra ligur para tejados, suelos, escaleras y objetos",
+      "more": "Descubrir",
+      "roofs": "Tejados de pizarra para obra nueva y restauraciones, en los modelos clásico francés, triple ligur y troquelado.",
+      "floors": "Suelos para interior y exterior, desde la tradicional colocación genovesa hasta las losas a corte natural para patios y terrazas.",
+      "stairs": "Peldaños, contrahuellas y rellanos a medida, con el acabado más adecuado al lugar donde se usarán.",
+      "objects": "Tablas de cortar, platos, salvamanteles y decoraciones de pared cortadas según diseño."
+    }
   },
   "reviews": {
     "eyebrow": "Reseñas de Google",
@@ -226,6 +220,10 @@
     "privacy": {
       "title": "Privacidad y cookies | AC Ardesia",
       "description": "Política de privacidad y cookies del sitio de Cuneo Angiolino & C., Cicagna (Italia)."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes sobre la pizarra ligur | AC Ardesia",
+      "description": "Cuánto dura un tejado de pizarra, cómo se limpia, qué acabado elegir, si sirve para exteriores: respuestas de quien trabaja la pizarra ligur desde hace 50 años."
     }
   },
   "whatsapp": {
@@ -234,5 +232,57 @@
   },
   "privacy": {
     "link": "Privacidad y cookies"
+  },
+  "faq": {
+    "intro": "Las preguntas que más a menudo nos hacen clientes, arquitectos y empresas. Si no encuentras la respuesta que buscas, escríbenos o llámanos.",
+    "items": [
+      {
+        "q": "¿Qué es la pizarra ligur y qué la distingue?",
+        "a": "Es la piedra negra que se extrae desde hace siglos en el valle de Fontanabuona, en el interior de Lavagna. A diferencia de piedras que han llegado al mercado más recientemente, se conoce su comportamiento tras décadas y siglos de uso en tejados, suelos y escaleras: esta larga experiencia la convierte en una elección segura."
+      },
+      {
+        "q": "¿Cuánto dura un tejado de pizarra?",
+        "a": "Muchísimo: en Liguria hay tejados de pizarra que protegen las casas desde hace generaciones. Su duración depende de la calidad de la piedra, de la colocación y de un mantenimiento periódico, como revisar las placas después de fuertes temporales o granizadas."
+      },
+      {
+        "q": "¿Por qué la pizarra cambia de color con el tiempo?",
+        "a": "Expuesto a la intemperie, el negro natural de la pizarra ligur adquiere con los años sus característicos tonos grises. Es una evolución natural y esperada, que forma parte de la belleza de la piedra: podemos mostrarte cómo se ve tras años de uso."
+      },
+      {
+        "q": "¿Se puede usar la pizarra en exteriores?",
+        "a": "Sí. Para exteriores recomendamos acabados natural, arenado o flameado, que resisten los cambios de temperatura y son antideslizantes: ideales para terrazas, caminos, patios y bordes de piscina."
+      },
+      {
+        "q": "¿Qué acabado elegir?",
+        "a": "Depende de dónde se vaya a usar la piedra. En interiores, las superficies pulidas son suaves al tacto y fáciles de limpiar, perfectas para suelos y encimeras. En exteriores se necesitan acabados más rugosos y antideslizantes. En la página Acabados los encontrarás todos: natural, pulido, flameado, envejecido, arenado y abujardado."
+      },
+      {
+        "q": "¿Cómo se limpia y se mantiene la pizarra?",
+        "a": "Basta con agua y un detergente neutro. Es mejor evitar productos ácidos o agresivos. Las encimeras de cocina y las superficies en contacto con alimentos y líquidos pueden recibir un tratamiento protector que facilita la limpieza: te recomendamos el adecuado."
+      },
+      {
+        "q": "¿Hacéis trabajos a medida?",
+        "a": "Sí, cada trabajo se realiza a medida: cubiertas de tejado, suelos, escaleras, encimeras y objetos cortados según diseño. Gestionamos todo el ciclo, desde la extracción hasta la elaboración."
+      },
+      {
+        "q": "¿Cómo puedo pedir un presupuesto?",
+        "a": "Llámanos, envíanos un correo o un mensaje de WhatsApp. Para un presupuesto preciso es útil indicarnos el tipo de trabajo, las medidas o los metros cuadrados, la localidad y, si las tienes, algunas fotos o un dibujo."
+      },
+      {
+        "q": "¿Puedo ver los materiales en persona?",
+        "a": "Claro: puedes visitarnos en Cicagna, en el valle de Fontanabuona, para ver las placas y los distintos acabados. Te recomendamos avisarnos antes, para poder dedicarte el tiempo necesario."
+      }
+    ]
+  },
+  "artist": {
+    "eyebrow": "Filiberto Maria Festa",
+    "title": "Lámparas de pizarra",
+    "text": "Filiberto Maria Festa, nacido en Roma y desde 2006 en Uscio, trabajó como artesano del interiorismo naval, también para cruceros de Princess Cruises y Cunard. En 2014 llegó el cambio: la idea de «esculpir la luz a través de la materia». Así nacen sus esculturas iluminantes de pizarra ligur, donde la calidez de la luz led se encuentra con el frío de la piedra negra y crea efectos de color siempre distintos. Su atnacollection se ha expuesto en muestras colectivas e individuales en Génova, Venecia, Milán y París.",
+    "credit": "Obra de Filiberto Maria Festa",
+    "alt": "Lámpara de pizarra ligur con motivos tallados y luz violeta, obra de Filiberto Maria Festa",
+    "altExhibition": "Esculturas luminosas de pizarra de Filiberto Maria Festa en una exposición",
+    "altOff": "Lámpara de pizarra ligur apagada, con motivos tallados, obra de Filiberto Maria Festa",
+    "altTall": "Lámpara de pie alta de pizarra ligur con luz verde y base de madera, obra de Filiberto Maria Festa",
+    "altColors": "La lámpara alta de pizarra de Filiberto Maria Festa con luz azul, blanca y roja"
   }
 }

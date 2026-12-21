@@ -4,7 +4,8 @@
     "finishings": "Finishes",
     "products": "Products",
     "contacts": "Contacts",
-    "language": "Language"
+    "language": "Language",
+    "faq": "FAQ"
   },
   "finish": {
     "natural": {
@@ -34,8 +35,8 @@
   },
   "banner": {
     "home": {
-      "title": "The precision of cutting",
-      "subtitle": "Every vein tells a unique story."
+      "title": "Made-to-measure Ligurian slate",
+      "subtitle": "The precision of cutting, from the Fontanabuona Valley"
     },
     "finishings": {
       "title": "The art of craftsmanship",
@@ -48,12 +49,16 @@
     "products": {
       "title": "The purity of black",
       "subtitle": "The elegance of the absence of color."
+    },
+    "faq": {
+      "subtitle": "Frequently asked questions",
+      "title": "All about Ligurian slate"
     }
   },
   "titletextblock": {
     "home": {
       "title": "Founded 50 Years Ago by Angiolino Cuneo's Vision",
-      "subtitle": "The story of Cuneo Angiolino & C. is a family story, rooted deeply in the hinterland of Lavagna and driven by a passion passed down from generation to generation. We combine the craftsmanship of our master splitters with the most advanced processing technologies, managing the entire process from extraction to distribution to give shape and new life to authentic Ligurian black stone."
+      "subtitle": "The story of Cuneo Angiolino & C. is a family story, rooted deeply in the hinterland of Lavagna and driven by a passion passed down from generation to generation. Today the company is run by Angiolino's children, who carry on his work. We combine the craftsmanship of our master splitters with the most advanced processing technologies, managing the entire process from extraction to distribution to give shape and new life to authentic Ligurian black stone."
     },
     "story": {
       "title": "The purity of black",
@@ -64,8 +69,8 @@
       "subtitle": "For interiors, polished and brushed surfaces offer a soft touch, elegance, and easy maintenance for kitchen countertops and floors. Outdoors, natural, sandblasted, or flamed finishes provide maximum resistance to temperature changes and essential anti-slip properties for walkways and pool surrounds."
     },
     "why": {
-      "title": "Carried on Shoulders from the Mountains to the Sea",
-      "subtitle": "For centuries, the Lavagnine women walked the paths of the Ligurian hinterland, carrying heavy slate slabs extracted from the quarries on their heads, bringing them towards the villages and the coast. It was hard work that indissolubly linked the stone to the history and culture of the region. Liguria has known this stone for centuries, and it is precisely this knowledge, built through generations, that makes Ligurian slate a reliable choice compared to stones from more recent sources, for which the same historical experience is not yet available."
+      "title": "From the quarries of the Fontanabuona Valley to the sea",
+      "subtitle": "For centuries the lavagnine, the women porters of the Ligurian hinterland, walked the paths of the Fontanabuona Valley carrying on their heads the heavy slate slabs extracted from the quarries, down to the villages and the port of Lavagna. From there the slate was shipped by sea, so much so that in Italian the stone took the town's name: lavagna. It was hard work that bound Ligurian slate to the history and culture of the Tigullio, from the slate roofs of its villages to the portals and staircases of Genoa's palaces. Their route can still be walked today along the Via dell'Ardesia, the slate trail that climbs from Lavagna towards Monte San Giacomo and Monte Rocchette: along the way, an engraved slate slab placed in 2007 by a workers' mutual aid society commemorates the women who carried the «ciappe», the slate slabs. It is precisely this experience, built over centuries of use, that makes Ligurian slate a safe choice compared to stones of more recent origin."
     },
     "contacts": {
       "title": "Request a quote or consultation",
@@ -89,7 +94,11 @@
     },
     "stairs": {
       "title": "Stairs",
-      "subtitle": "Slate treads, risers and landings for indoors and outdoors, made to measure and with the finish best suited to their use."
+      "subtitle": "Slate treads, risers and landings for indoors and outdoors, made to measure and with the finish best suited to their use. In the photo, a honed slate staircase for an apartment in the centre of Chiavari."
+    },
+    "design": {
+      "title": "Design",
+      "subtitle": "In the hands of artists and designers, Ligurian slate becomes light, sculpture and furniture: unique pieces that show the full character of this stone."
     }
   },
   "boldtexttitleblock": {
@@ -105,10 +114,6 @@
       "title": "From indoor to outdoor: where function meets design",
       "subtitle": "Aesthetics, safety, and lasting durability"
     },
-    "why": {
-      "title": "Black by nature, unique by origin",
-      "subtitle": "Understanding its color over time"
-    },
     "products": {
       "title": "From the quarry to the project",
       "subtitle": "Ligurian slate for roofs, floors, stairs and objects"
@@ -122,33 +127,14 @@
     "copied": "Copied",
     "location": "Operating Facility"
   },
-  "why": {
-    "bulletPoints": {
-      "color": {
-        "title": "A color that evolves over time",
-        "description": "We know how the natural black of Ligurian slate transforms over the years, developing its characteristic shades of grey."
-      },
-      "aesthetic": {
-        "title": "Authentic aesthetics",
-        "description": "Variations in tone and texture are a natural part of the stone, making every surface unique."
-      },
-      "experience": {
-        "title": "Experience over time",
-        "description": "A tradition of installation allows us to understand the stone not only when it is extracted, but also after decades of use."
-      },
-      "durability": {
-        "title": "A choice made to last",
-        "description": "Understanding the natural evolution of slate means being able to consciously choose a material designed to last over time."
-      }
-    }
-  },
   "products": {
     "nav": {
       "label": "Page sections",
       "roofs": "Roofing",
       "floors": "Floors",
       "stairs": "Stairs",
-      "objects": "Objects"
+      "objects": "Objects",
+      "design": "Design"
     }
   },
   "gallery": {
@@ -184,8 +170,7 @@
     },
     "stairsAlt": "Slate staircase, photo {{current}} of {{total}}",
     "stairs": {
-      "scala-levigata": "Polished staircase",
-      "scala-a-spacco": "Natural cleft staircase"
+      "scala-levigata": "Polished staircase"
     },
     "roofsDescription": {
       "classico-francese": "A roof with regular, orderly lines, suited to both traditional and contemporary buildings.",
@@ -197,7 +182,16 @@
     "vat": "VAT No."
   },
   "home": {
-    "founder": "Angiolino Cuneo, founder"
+    "founder": "Angiolino Cuneo (1938–2026), founder",
+    "services": {
+      "eyebrow": "What we do",
+      "title": "Ligurian slate for roofs, floors, stairs and objects",
+      "more": "Discover",
+      "roofs": "Slate roofs for new buildings and restorations, in the Classic French, Ligurian triple and sheared styles.",
+      "floors": "Indoor and outdoor floors, from the traditional Genoese pattern to split-face slabs for courtyards and terraces.",
+      "stairs": "Made-to-measure treads, risers and landings, with the finish best suited to where they will be used.",
+      "objects": "Chopping boards, plates, trivets and wall decorations cut to your design."
+    }
   },
   "reviews": {
     "eyebrow": "Google reviews",
@@ -226,6 +220,10 @@
     "privacy": {
       "title": "Privacy and cookies | AC Ardesia",
       "description": "Privacy and cookie notice of the Cuneo Angiolino & C. website, Cicagna (Italy)."
+    },
+    "faq": {
+      "title": "Frequently asked questions about Ligurian slate | AC Ardesia",
+      "description": "How long a slate roof lasts, how to clean slate, which finish to choose, whether it can be used outdoors: answers from 50 years of working Ligurian slate."
     }
   },
   "whatsapp": {
@@ -267,5 +265,57 @@
         "text": "You can ask at any time to access, correct or delete your data, restrict or object to its processing, or receive it in a portable format, by writing to patrizia@ac-ardesia.com. You also have the right to lodge a complaint with the Italian Data Protection Authority (garanteprivacy.it)."
       }
     ]
+  },
+  "faq": {
+    "intro": "The questions clients, architects and builders ask us most often. If you can't find the answer you need, write to us or give us a call.",
+    "items": [
+      {
+        "q": "What is Ligurian slate and what makes it different?",
+        "a": "It is the black stone quarried for centuries in the Fontanabuona Valley, inland from Lavagna. Unlike stones that reached the market more recently, its behaviour after decades and centuries of use on roofs, floors and stairs is well known: this long history is what makes it a safe choice."
+      },
+      {
+        "q": "How long does a slate roof last?",
+        "a": "A very long time: in Liguria there are slate roofs that have protected homes for generations. Its life depends on the quality of the stone, the installation and regular maintenance, such as checking the slates after strong storms or hail."
+      },
+      {
+        "q": "Why does slate change colour over time?",
+        "a": "Exposed to the weather, the natural black of Ligurian slate takes on its characteristic grey tones over the years. It is a natural and expected change, part of the beauty of the stone: we can show you how it looks after years of use."
+      },
+      {
+        "q": "Can slate be used outdoors?",
+        "a": "Yes. Outdoors we recommend natural, sandblasted or flamed finishes, which withstand temperature changes and are non-slip: ideal for terraces, paths, courtyards and pool surrounds."
+      },
+      {
+        "q": "Which finish should I choose?",
+        "a": "It depends on where the stone will be used. Indoors, honed surfaces are smooth to the touch and easy to clean, perfect for floors and worktops. Outdoors you need rougher, non-slip finishes. The Finishes page shows them all: natural, honed, flamed, antiqued, sandblasted and bush-hammered."
+      },
+      {
+        "q": "How do I clean and look after slate?",
+        "a": "Water and a neutral detergent are enough. Avoid acidic or aggressive products. Kitchen worktops and surfaces in contact with food and liquids can be given a protective treatment that makes them easier to clean: we will recommend the right one."
+      },
+      {
+        "q": "Do you make custom pieces?",
+        "a": "Yes, every job is made to measure: roofing, floors, stairs, worktops and objects cut to your design. We handle the whole process, from quarrying to finishing."
+      },
+      {
+        "q": "How can I ask for a quote?",
+        "a": "Call us, send us an email or a WhatsApp message. For an accurate quote it helps to tell us the type of work, the measurements or square metres, the location and, if you have them, a few photos or a drawing."
+      },
+      {
+        "q": "Can I see the materials in person?",
+        "a": "Of course: you can visit us in Cicagna, in the Fontanabuona Valley, to see the slabs and the different finishes. Please let us know in advance so we can give you the time you need."
+      }
+    ]
+  },
+  "artist": {
+    "eyebrow": "Filiberto Maria Festa",
+    "title": "Slate lamps",
+    "text": "Filiberto Maria Festa, born in Rome and living since 2006 in Uscio, worked as a craftsman in ship interiors, including cruise ships for Princess Cruises and Cunard. In 2014 came the turning point: the idea of “sculpting light through matter”. This gave birth to his enlightening sculptures in Ligurian slate, where the warmth of LED light meets the coolness of the black stone and creates ever-changing colour effects. His atnacollection has been shown in group and solo exhibitions in Genoa, Venice, Milan and Paris.",
+    "credit": "Work by Filiberto Maria Festa",
+    "alt": "Ligurian slate lamp with cut-out patterns and purple light, by Filiberto Maria Festa",
+    "altExhibition": "Slate light sculptures by Filiberto Maria Festa on display at an exhibition",
+    "altOff": "Ligurian slate lamp switched off, with cut-out patterns, by Filiberto Maria Festa",
+    "altTall": "Tall Ligurian slate floor lamp with green light and a wooden base, by Filiberto Maria Festa",
+    "altColors": "The tall slate lamp by Filiberto Maria Festa with blue, white and red light"
   }
 }

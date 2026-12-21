@@ -4,7 +4,8 @@
         "finishings": "Finiture",
         "products": "Prodotti",
         "contacts": "Contatti",
-        "language": "Lingua"
+        "language": "Lingua",
+        "faq": "FAQ"
     },
     "finish": {
         "natural": {
@@ -34,8 +35,8 @@
     },
     "banner": {
         "home": {
-            "title": "La precisione del taglio",
-            "subtitle": "Ogni venatura racconta una storia unica."
+            "title": "Ardesia ligure su misura",
+            "subtitle": "La precisione del taglio, dalla Val Fontanabuona"
         },
         "finishings": {
             "title": "L'arte della lavorazione",
@@ -48,12 +49,16 @@
         "products": {
             "title": "La purezza del nero",
             "subtitle": "L'eleganza dell'assenza di colore."
+        },
+        "faq": {
+            "subtitle": "Domande frequenti",
+            "title": "Tutto sull'ardesia ligure"
         }
     },
     "titletextblock": {
         "home": {
             "title": "Nata 50 anni fa dall'intuizione di Angiolino Cuneo",
-            "subtitle": "La storia della Cuneo Angiolino & C. è una storia di famiglia, di radici profonde nell'entroterra di Lavagna e di una passione tramandata di generazione in generazione. Uniamo il sapere artigianale dei nostri maestri spacchini alle tecnologie di lavorazione più avanzate, gestendo l'intero ciclo, dall'estrazione alla commercializzazione, per dare forma e nuova vita alla vera pietra nera ligure."
+            "subtitle": "La storia della Cuneo Angiolino & C. è una storia di famiglia, di radici profonde nell'entroterra di Lavagna e di una passione tramandata di generazione in generazione. Oggi l'azienda è guidata dai figli di Angiolino, che ne portano avanti il lavoro. Uniamo il sapere artigianale dei nostri maestri spacchini alle tecnologie di lavorazione più avanzate, gestendo l'intero ciclo, dall'estrazione alla commercializzazione, per dare forma e nuova vita alla vera pietra nera ligure."
         },
         "story": {
             "title": "La purezza del nero",
@@ -64,8 +69,8 @@
             "subtitle": "Negli interni, superfici levigate e spazzolate offrono morbidezza al tatto, eleganza e facilità di pulizia per piani cucina o pavimenti. Negli esterni, finiture naturali, sabbiate o fiammate garantiscono la massima resistenza agli sbalzi termici e proprietà antiscivolo essenziali per camminamenti e bordi piscina."
         },
         "why": {
-            "title": "Portata sulle spalle dalle montagne fino al mare",
-            "subtitle": "Per secoli, le lavagnine percorrevano i sentieri dell'entroterra ligure trasportando sulla testa le pesanti lastre di ardesia estratte dalle cave, portandole verso i paesi e la costa. Un lavoro duro, che ha legato indissolubilmente la pietra alla storia e alla cultura del territorio. È una pietra che la Liguria conosce da secoli ed è proprio questa conoscenza maturata attraverso le generazioni a rendere l'ardesia ligure una scelta sicura, rispetto a pietre di origine più recente di cui non si ha ancora la stessa esperienza storica."
+            "title": "Dalle cave della Val Fontanabuona fino al mare",
+            "subtitle": "Per secoli le lavagnine, le portatrici dell'entroterra ligure, hanno percorso i sentieri della Val Fontanabuona trasportando sulla testa le pesanti lastre di ardesia estratte dalle cave, fino ai paesi e al porto di Lavagna. Da qui l'ardesia partiva via mare, tanto che in italiano la pietra ha preso il nome della città: la lavagna. Un lavoro duro, che ha legato l'ardesia ligure alla storia e alla cultura del Tigullio, dai tetti in ardesia dei borghi ai portali e alle scale dei palazzi genovesi. Ancora oggi si può ripercorrere il loro cammino lungo la Via dell'Ardesia, il sentiero che da Lavagna sale verso il Monte San Giacomo e il Monte Rocchette: lungo il percorso una lastra di ardesia incisa, posata nel 2007 da una società operaia di mutuo soccorso, ricorda le portatrici di «ciappe», le lastre di ardesia. È proprio questa esperienza, maturata in secoli di utilizzo, a rendere l'ardesia ligure una scelta sicura rispetto a pietre di origine più recente."
         },
         "contacts": {
             "title": "Richiedi un preventivo o una consulenza",
@@ -89,7 +94,11 @@
         },
         "stairs": {
             "title": "Scale",
-            "subtitle": "Gradini, alzate e pianerottoli in ardesia per interni ed esterni, realizzati su misura e con la finitura più adatta all'uso."
+            "subtitle": "Gradini, alzate e pianerottoli in ardesia per interni ed esterni, realizzati su misura e con la finitura più adatta all'uso. Nella foto, una scala in ardesia levigata per un appartamento nel centro di Chiavari."
+        },
+        "design": {
+            "title": "Design",
+            "subtitle": "Nelle mani di artisti e designer l'ardesia ligure diventa luce, scultura e arredo: pezzi unici che mostrano tutto il carattere di questa pietra."
         }
     },
     "boldtexttitleblock": {
@@ -105,10 +114,6 @@
             "title": "Dall'indoor all'outdoor: quando la funzione incontra il design",
             "subtitle": "Estetica, sicurezza e durata nel tempo"
         },
-        "why": {
-            "title": "Nera per natura, unica per origine",
-            "subtitle": "Conoscere il suo colore nel tempo"
-        },
         "products": {
             "title": "Dalla cava al progetto",
             "subtitle": "Ardesia ligure per tetti, pavimenti, scale e oggetti"
@@ -122,33 +127,14 @@
         "copied": "Copiato",
         "location": "Sede operativa"
     },
-    "why": {
-        "bulletPoints": {
-            "color": {
-                "title": "Colore che evolve nel tempo",
-                "description": "Conosciamo come il nero naturale dell'ardesia ligure si trasforma negli anni, assumendo le sue caratteristiche tonalità grigie."
-            },
-            "aesthetic": {
-                "title": "Estetica autentica",
-                "description": "Le variazioni di tonalità e texture sono parte naturale della pietra e rendono ogni superficie unica."
-            },
-            "experience": {
-                "title": "Esperienza nel tempo",
-                "description": "Una tradizione di posa ci permette di conoscere la pietra non solo quando viene estratta, ma anche dopo decenni di utilizzo."
-            },
-            "durability": {
-                "title": "Una scelta destinata a durare",
-                "description": "Conoscere l'evoluzione naturale dell'ardesia significa poter scegliere consapevolmente un materiale pensato per durare nel tempo."
-            }
-        }
-    },
     "products": {
         "nav": {
             "label": "Sezioni della pagina",
             "roofs": "Coperture",
             "floors": "Pavimenti",
             "stairs": "Scale",
-            "objects": "Oggettistica"
+            "objects": "Oggettistica",
+            "design": "Design"
         }
     },
     "gallery": {
@@ -184,8 +170,7 @@
         },
         "stairsAlt": "Scala in ardesia, foto {{current}} di {{total}}",
         "stairs": {
-            "scala-levigata": "Scala levigata",
-            "scala-a-spacco": "Scala a spacco"
+            "scala-levigata": "Scala levigata"
         },
         "roofsDescription": {
             "classico-francese": "Copertura dalle linee regolari e ordinate, adatta sia agli edifici tradizionali sia a quelli contemporanei.",
@@ -197,7 +182,16 @@
         "vat": "P.IVA"
     },
     "home": {
-        "founder": "Angiolino Cuneo, fondatore"
+        "founder": "Angiolino Cuneo (1938–2026), fondatore",
+        "services": {
+            "eyebrow": "Cosa facciamo",
+            "title": "Ardesia ligure per tetti, pavimenti, scale e oggetti",
+            "more": "Scopri",
+            "roofs": "Tetti in ardesia per nuove costruzioni e restauri, nei modelli classico francese, triplo ligure e tranciato.",
+            "floors": "Pavimenti per interni ed esterni, dalla tradizionale posa alla genovese alle lastre a spacco per cortili e terrazze.",
+            "stairs": "Gradini, alzate e pianerottoli su misura, con la finitura più adatta a dove verranno vissuti.",
+            "objects": "Taglieri, piatti, sottopentola e decorazioni da parete tagliate su disegno."
+        }
     },
     "reviews": {
         "eyebrow": "Recensioni Google",
@@ -226,6 +220,10 @@
         "privacy": {
             "title": "Privacy e cookie | AC Ardesia",
             "description": "Informativa privacy e cookie del sito di Cuneo Angiolino & C., Cicagna (GE)."
+        },
+        "faq": {
+            "title": "Domande frequenti sull'ardesia ligure | AC Ardesia",
+            "description": "Quanto dura un tetto in ardesia, come si pulisce, quale finitura scegliere, se resiste all'esterno: le risposte di chi lavora l'ardesia ligure da 50 anni."
         }
     },
     "whatsapp": {
@@ -267,5 +265,57 @@
                 "text": "Puoi chiedere in ogni momento di accedere ai tuoi dati, correggerli, cancellarli, limitarne il trattamento, opporti o riceverli in un formato portabile, scrivendo a patrizia@ac-ardesia.com. Hai anche il diritto di presentare reclamo al Garante per la protezione dei dati personali (garanteprivacy.it)."
             }
         ]
+    },
+    "faq": {
+        "intro": "Le domande che ci fanno più spesso clienti, architetti e imprese. Se non trovi la risposta che cerchi, scrivici o chiamaci.",
+        "items": [
+            {
+                "q": "Cos'è l'ardesia ligure e cosa la distingue dalle altre?",
+                "a": "È la pietra nera estratta da secoli in Val Fontanabuona, nell'entroterra di Lavagna. A differenza di pietre arrivate sul mercato più di recente, se ne conosce il comportamento dopo decenni e secoli di uso su tetti, pavimenti e scale: è questa esperienza storica a renderla una scelta sicura."
+            },
+            {
+                "q": "Quanto dura un tetto in ardesia?",
+                "a": "Moltissimo: in Liguria ci sono tetti in ardesia che proteggono le case da generazioni. La durata dipende dalla qualità della pietra, dalla posa e da una manutenzione periodica, come il controllo delle lastre dopo forti mareggiate o grandinate."
+            },
+            {
+                "q": "Perché l'ardesia cambia colore nel tempo?",
+                "a": "Il nero naturale dell'ardesia ligure, esposto agli agenti atmosferici, assume negli anni le sue caratteristiche tonalità grigie. È un'evoluzione naturale e attesa, che fa parte della bellezza della pietra: possiamo mostrarti come appare dopo anni di utilizzo."
+            },
+            {
+                "q": "Si può usare l'ardesia all'esterno?",
+                "a": "Sì. Per gli esterni consigliamo finiture naturali, sabbiate o fiammate, che resistono agli sbalzi termici e sono antiscivolo: ideali per terrazze, camminamenti, cortili e bordi piscina."
+            },
+            {
+                "q": "Quale finitura scegliere?",
+                "a": "Dipende da dove verrà vissuta la pietra. Negli interni le superfici levigate sono morbide al tatto e facili da pulire, perfette per pavimenti e piani. Negli esterni servono finiture più ruvide e antiscivolo. Nella pagina Finiture trovi tutte le lavorazioni: naturale, levigata, fiammata, anticata, sabbiata e bocciardata."
+            },
+            {
+                "q": "Come si pulisce e si mantiene l'ardesia?",
+                "a": "Basta acqua e un detergente neutro. Meglio evitare prodotti acidi o aggressivi. Per piani cucina e superfici a contatto con cibi e liquidi si può applicare un trattamento protettivo, che rende la pietra più facile da pulire: ti consigliamo noi quello adatto."
+            },
+            {
+                "q": "Realizzate lavori su misura?",
+                "a": "Sì, ogni lavoro è realizzato su misura: coperture per tetti, pavimenti, scale, piani e oggetti tagliati su disegno. Gestiamo tutto il ciclo, dall'estrazione alla lavorazione."
+            },
+            {
+                "q": "Come posso chiedere un preventivo?",
+                "a": "Chiamaci, scrivici un'email o un messaggio su WhatsApp. Per un preventivo preciso sono utili: il tipo di lavoro, le misure o i metri quadri, la località e, se le hai, alcune foto o un disegno."
+            },
+            {
+                "q": "Posso vedere i materiali dal vivo?",
+                "a": "Certo: puoi venire a trovarci a Cicagna, in Val Fontanabuona, per vedere le lastre e le diverse finiture. Ti consigliamo di avvisarci prima, così possiamo dedicarti il tempo necessario."
+            }
+        ]
+    },
+    "artist": {
+        "eyebrow": "Filiberto Maria Festa",
+        "title": "Lampade in ardesia",
+        "text": "Filiberto Maria Festa, nato a Roma e dal 2006 a Uscio, ha lavorato come artigiano dell'arredamento navale, anche per le navi da crociera di Princess Cruises e Cunard. Nel 2014 la svolta: l'idea di «scolpire la luce attraverso la materia». Nascono così le sue sculture illuminanti in ardesia ligure, dove il calore della luce a led incontra il freddo della pietra nera e crea effetti di colore sempre diversi. La sua atnacollection è stata protagonista di mostre collettive e personali a Genova, Venezia, Milano e Parigi.",
+        "credit": "Opera di Filiberto Maria Festa",
+        "alt": "Lampada in ardesia ligure con decori intagliati e luce viola, opera di Filiberto Maria Festa",
+        "altExhibition": "Sculture luminose in ardesia di Filiberto Maria Festa esposte in una mostra",
+        "altOff": "Lampada in ardesia ligure spenta, con decori intagliati, opera di Filiberto Maria Festa",
+        "altTall": "Lampada da terra in ardesia ligure a forma di pala, con luce verde e base in legno, opera di Filiberto Maria Festa",
+        "altColors": "La lampada a pala in ardesia di Filiberto Maria Festa con luce azzurra, bianca e rossa"
     }
 }

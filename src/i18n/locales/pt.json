@@ -4,7 +4,8 @@
     "finishings": "Acabamentos",
     "products": "Produtos",
     "contacts": "Contactos",
-    "language": "Idioma"
+    "language": "Idioma",
+    "faq": "FAQ"
   },
   "finish": {
     "natural": {
@@ -34,8 +35,8 @@
   },
   "banner": {
     "home": {
-      "title": "A precisão do corte",
-      "subtitle": "Cada veio conta uma história única."
+      "title": "Ardósia lígure por medida",
+      "subtitle": "A precisão do corte, do vale de Fontanabuona"
     },
     "finishings": {
       "title": "A arte da transformação",
@@ -48,12 +49,16 @@
     "products": {
       "title": "A pureza do negro",
       "subtitle": "A elegância da ausência de cor."
+    },
+    "faq": {
+      "subtitle": "Perguntas frequentes",
+      "title": "Tudo sobre a ardósia lígure"
     }
   },
   "titletextblock": {
     "home": {
       "title": "Nascida há 50 anos da intuição de Angiolino Cuneo",
-      "subtitle": "A história da Cuneo Angiolino & C. é uma história de família, de raízes profundas no interior de Lavagna e de uma paixão transmitida de geração em geração. Unimos o saber artesanal dos nossos mestres canteiros às tecnologias de transformação mais avançadas, gerindo todo o ciclo, da extração à comercialização, para dar forma e nova vida à verdadeira pedra negra da Ligúria."
+      "subtitle": "A história da Cuneo Angiolino & C. é uma história de família, de raízes profundas no interior de Lavagna e de uma paixão transmitida de geração em geração. Hoje a empresa é dirigida pelos filhos de Angiolino, que continuam o seu trabalho. Unimos o saber artesanal dos nossos mestres canteiros às tecnologias de transformação mais avançadas, gerindo todo o ciclo, da extração à comercialização, para dar forma e nova vida à verdadeira pedra negra da Ligúria."
     },
     "story": {
       "title": "A pureza do negro",
@@ -64,8 +69,8 @@
       "subtitle": "No interior, as superfícies polidas e escovadas oferecem suavidade ao toque, elegância e facilidade de limpeza para bancadas de cozinha ou pavimentos. No exterior, os acabamentos naturais, jateados ou flamejados garantem a máxima resistência às variações de temperatura e as propriedades antiderrapantes essenciais para caminhos e bordas de piscina."
     },
     "why": {
-      "title": "Levada aos ombros das montanhas até ao mar",
-      "subtitle": "Durante séculos, as «lavagnine» percorreram os trilhos do interior da Ligúria transportando à cabeça as pesadas placas de ardósia extraídas das pedreiras, levando-as para as aldeias e para a costa. Um trabalho duro, que ligou para sempre a pedra à história e à cultura do território. A Ligúria conhece esta pedra há séculos, e é precisamente este conhecimento, amadurecido ao longo de gerações, que faz da ardósia da Ligúria uma escolha segura, em comparação com pedras de origem mais recente, das quais ainda não se tem a mesma experiência histórica."
+      "title": "Das pedreiras do vale de Fontanabuona até ao mar",
+      "subtitle": "Durante séculos, as lavagnine, as carregadoras do interior da Ligúria, percorreram os trilhos do vale de Fontanabuona transportando à cabeça as pesadas placas de ardósia extraídas das pedreiras, até às aldeias e ao porto de Lavagna. Dali a ardósia partia por mar, tanto que em italiano a pedra ganhou o nome da cidade: lavagna. Um trabalho duro, que ligou a ardósia lígure à história e à cultura do Tigullio, dos telhados de ardósia das aldeias aos portais e às escadas dos palácios genoveses. Ainda hoje se pode refazer o seu caminho ao longo da Via dell'Ardesia, o trilho da ardósia que sobe de Lavagna em direção ao Monte San Giacomo e ao Monte Rocchette: ao longo do percurso, uma placa de ardósia gravada, colocada em 2007 por uma sociedade operária de socorros mútuos, recorda as carregadoras de «ciappe», as placas de ardósia. É precisamente esta experiência, amadurecida em séculos de uso, que faz da ardósia lígure uma escolha segura face a pedras de origem mais recente."
     },
     "contacts": {
       "title": "Peça um orçamento ou uma consultoria",
@@ -89,7 +94,11 @@
     },
     "stairs": {
       "title": "Escadas",
-      "subtitle": "Degraus, espelhos e patamares em ardósia para interior e exterior, feitos à medida e com o acabamento mais adequado ao uso."
+      "subtitle": "Degraus, espelhos e patamares em ardósia para interior e exterior, feitos à medida e com o acabamento mais adequado ao uso. Na foto, uma escada em ardósia polida para um apartamento no centro de Chiavari."
+    },
+    "design": {
+      "title": "Design",
+      "subtitle": "Nas mãos de artistas e designers, a ardósia lígure torna-se luz, escultura e mobiliário: peças únicas que mostram todo o carácter desta pedra."
     }
   },
   "boldtexttitleblock": {
@@ -105,10 +114,6 @@
       "title": "Do interior ao exterior: quando a função encontra o design",
       "subtitle": "Estética, segurança e durabilidade"
     },
-    "why": {
-      "title": "Negra por natureza, única pela origem",
-      "subtitle": "Conhecer a sua cor ao longo do tempo"
-    },
     "products": {
       "title": "Da pedreira ao projeto",
       "subtitle": "Ardósia da Ligúria para telhados, pavimentos, escadas e objetos"
@@ -122,33 +127,14 @@
     "copied": "Copiado",
     "location": "Sede operacional"
   },
-  "why": {
-    "bulletPoints": {
-      "color": {
-        "title": "Uma cor que evolui com o tempo",
-        "description": "Sabemos como o negro natural da ardósia da Ligúria se transforma ao longo dos anos, assumindo as suas características tonalidades cinzentas."
-      },
-      "aesthetic": {
-        "title": "Estética autêntica",
-        "description": "As variações de tonalidade e textura fazem parte natural da pedra e tornam cada superfície única."
-      },
-      "experience": {
-        "title": "Experiência ao longo do tempo",
-        "description": "Uma longa tradição de colocação permite-nos conhecer a pedra não só quando é extraída, mas também após décadas de utilização."
-      },
-      "durability": {
-        "title": "Uma escolha feita para durar",
-        "description": "Conhecer a evolução natural da ardósia significa poder escolher conscientemente um material pensado para durar no tempo."
-      }
-    }
-  },
   "products": {
     "nav": {
       "label": "Secções da página",
       "roofs": "Coberturas",
       "floors": "Pavimentos",
       "stairs": "Escadas",
-      "objects": "Objetos"
+      "objects": "Objetos",
+      "design": "Design"
     }
   },
   "gallery": {
@@ -184,8 +170,7 @@
     },
     "stairsAlt": "Escada em ardósia, foto {{current}} de {{total}}",
     "stairs": {
-      "scala-levigata": "Escada polida",
-      "scala-a-spacco": "Escada de face natural"
+      "scala-levigata": "Escada polida"
     },
     "roofsDescription": {
       "classico-francese": "Cobertura de linhas regulares e ordenadas, adequada tanto a edifícios tradicionais como contemporâneos.",
@@ -197,7 +182,16 @@
     "vat": "NIF"
   },
   "home": {
-    "founder": "Angiolino Cuneo, fundador"
+    "founder": "Angiolino Cuneo (1938–2026), fundador",
+    "services": {
+      "eyebrow": "O que fazemos",
+      "title": "Ardósia lígure para telhados, pavimentos, escadas e objetos",
+      "more": "Descobrir",
+      "roofs": "Telhados de ardósia para construções novas e restauros, nos modelos clássico francês, triplo lígure e recortado.",
+      "floors": "Pavimentos para interior e exterior, da tradicional colocação genovesa às placas de corte natural para pátios e terraços.",
+      "stairs": "Degraus, espelhos e patamares por medida, com o acabamento mais adequado ao local onde serão usados.",
+      "objects": "Tábuas de corte, pratos, bases para tachos e decorações de parede cortadas segundo desenho."
+    }
   },
   "reviews": {
     "eyebrow": "Avaliações Google",
@@ -226,6 +220,10 @@
     "privacy": {
       "title": "Privacidade e cookies | AC Ardesia",
       "description": "Política de privacidade e cookies do site da Cuneo Angiolino & C., Cicagna (Itália)."
+    },
+    "faq": {
+      "title": "Perguntas frequentes sobre a ardósia lígure | AC Ardesia",
+      "description": "Quanto dura um telhado de ardósia, como se limpa, que acabamento escolher, se pode ser usada no exterior: respostas de quem trabalha a ardósia lígure há 50 anos."
     }
   },
   "whatsapp": {
@@ -234,5 +232,57 @@
   },
   "privacy": {
     "link": "Privacidade e cookies"
+  },
+  "faq": {
+    "intro": "As perguntas que clientes, arquitetos e empresas nos fazem com mais frequência. Se não encontrar a resposta que procura, escreva-nos ou ligue-nos.",
+    "items": [
+      {
+        "q": "O que é a ardósia lígure e o que a distingue?",
+        "a": "É a pedra negra extraída há séculos no vale de Fontanabuona, no interior de Lavagna. Ao contrário de pedras que chegaram ao mercado mais recentemente, conhece-se o seu comportamento após décadas e séculos de uso em telhados, pavimentos e escadas: é esta longa experiência que a torna uma escolha segura."
+      },
+      {
+        "q": "Quanto dura um telhado de ardósia?",
+        "a": "Muito tempo: na Ligúria há telhados de ardósia que protegem as casas há gerações. A duração depende da qualidade da pedra, da colocação e de uma manutenção periódica, como verificar as placas após fortes tempestades ou granizo."
+      },
+      {
+        "q": "Porque é que a ardósia muda de cor com o tempo?",
+        "a": "Exposto às intempéries, o negro natural da ardósia lígure adquire com os anos os seus característicos tons cinzentos. É uma evolução natural e esperada, que faz parte da beleza da pedra: podemos mostrar-lhe o seu aspeto após anos de uso."
+      },
+      {
+        "q": "A ardósia pode ser usada no exterior?",
+        "a": "Sim. Para o exterior recomendamos acabamentos natural, jateado ou flamejado, que resistem às variações de temperatura e são antiderrapantes: ideais para terraços, caminhos, pátios e bordas de piscina."
+      },
+      {
+        "q": "Que acabamento escolher?",
+        "a": "Depende de onde a pedra vai ser usada. No interior, as superfícies polidas são suaves ao toque e fáceis de limpar, perfeitas para pavimentos e bancadas. No exterior são precisos acabamentos mais rugosos e antiderrapantes. Na página Acabamentos encontra todos: natural, polido, flamejado, envelhecido, jateado e bujardado."
+      },
+      {
+        "q": "Como se limpa e mantém a ardósia?",
+        "a": "Basta água e um detergente neutro. É melhor evitar produtos ácidos ou agressivos. As bancadas de cozinha e as superfícies em contacto com alimentos e líquidos podem receber um tratamento protetor que facilita a limpeza: aconselhamos o mais adequado."
+      },
+      {
+        "q": "Fazem trabalhos por medida?",
+        "a": "Sim, cada trabalho é feito por medida: coberturas de telhado, pavimentos, escadas, bancadas e objetos cortados segundo desenho. Gerimos todo o ciclo, da extração à transformação."
+      },
+      {
+        "q": "Como posso pedir um orçamento?",
+        "a": "Ligue-nos, envie-nos um e-mail ou uma mensagem por WhatsApp. Para um orçamento preciso é útil indicar o tipo de trabalho, as medidas ou os metros quadrados, a localidade e, se tiver, algumas fotos ou um desenho."
+      },
+      {
+        "q": "Posso ver os materiais ao vivo?",
+        "a": "Claro: pode visitar-nos em Cicagna, no vale de Fontanabuona, para ver as placas e os diferentes acabamentos. Recomendamos que nos avise antes, para lhe podermos dedicar o tempo necessário."
+      }
+    ]
+  },
+  "artist": {
+    "eyebrow": "Filiberto Maria Festa",
+    "title": "Candeeiros em ardósia",
+    "text": "Filiberto Maria Festa, nascido em Roma e desde 2006 em Uscio, trabalhou como artesão de interiores navais, também para navios de cruzeiro da Princess Cruises e da Cunard. Em 2014 deu-se a viragem: a ideia de «esculpir a luz através da matéria». Nascem assim as suas esculturas iluminantes em ardósia lígure, onde o calor da luz led encontra o frio da pedra negra e cria efeitos de cor sempre diferentes. A sua atnacollection tem sido exposta em mostras coletivas e individuais em Génova, Veneza, Milão e Paris.",
+    "credit": "Obra de Filiberto Maria Festa",
+    "alt": "Candeeiro em ardósia lígure com motivos recortados e luz violeta, obra de Filiberto Maria Festa",
+    "altExhibition": "Esculturas luminosas em ardósia de Filiberto Maria Festa numa exposição",
+    "altOff": "Candeeiro em ardósia lígure desligado, com motivos recortados, obra de Filiberto Maria Festa",
+    "altTall": "Candeeiro de pé alto em ardósia lígure com luz verde e base de madeira, obra de Filiberto Maria Festa",
+    "altColors": "O candeeiro alto em ardósia de Filiberto Maria Festa com luz azul, branca e vermelha"
   }
 }

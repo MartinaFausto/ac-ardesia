@@ -42,6 +42,7 @@ const SEO_KEYS: Record<string, string> = {
   "/": "home",
   "/finishes": "finishes",
   "/products": "products",
+  "/faq": "faq",
   "/contacts": "contacts",
   "/privacy": "privacy",
 };

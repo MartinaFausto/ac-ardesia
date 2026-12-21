@@ -8,6 +8,7 @@ import Finishing from "../pages/Finishing";
 import Products from "../pages/Products";
 import Contacts from "../pages/Contacts";
 import Privacy from "../pages/Privacy";
+import Faq from "../pages/Faq";
 
 // "/finishes" → "finishes": dentro il gruppo di ogni lingua i percorsi sono relativi
 const relative = (path: string) => path.replace(/^\//, "");
@@ -25,6 +26,7 @@ export default function AppRoutes() {
           <Route index element={<Home />} />
           <Route path={relative(ROUTES.FINISHES)} element={<Finishing />} />
           <Route path={relative(ROUTES.PRODUCTS)} element={<Products />} />
+          <Route path={relative(ROUTES.FAQ)} element={<Faq />} />
           <Route path={relative(ROUTES.CONTACTS)} element={<Contacts />} />
           <Route path={relative(ROUTES.PRIVACY)} element={<Privacy />} />
         </Route>

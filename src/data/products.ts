@@ -18,6 +18,10 @@ export const productSections = [
     id: "objects",
     labelKey: "products.nav.objects",
   },
+  {
+    id: "design",
+    labelKey: "products.nav.design",
+  },
 ];
 
 // ---------------------------------------------------------------------------

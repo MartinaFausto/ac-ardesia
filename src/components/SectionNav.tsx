@@ -17,7 +17,11 @@ interface SectionNavProps {
 export default function SectionNav({ items }: SectionNavProps) {
   const { t } = useTranslation();
 
-  const [activeId, setActiveId] = useState(items[0]?.id);
+  // Se la pagina si apre su una sezione (/products#design), parte già da quella
+  const [activeId, setActiveId] = useState(() => {
+    const fromHash = window.location.hash.slice(1);
+    return items.some((item) => item.id === fromHash) ? fromHash : items[0]?.id;
+  });
 
   useEffect(() => {
     const handleScroll = () => {
@@ -29,14 +33,21 @@ export default function SectionNav({ items }: SectionNavProps) {
           current = item.id;
         }
       }
+      // In fondo alla pagina l'ultima sezione può non salire fino a lì: è comunque quella attiva
+      const atBottom =
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      if (atBottom) current = items[items.length - 1]?.id;
+
       setActiveId(current);
     };
 
-    handleScroll();
+    // Ricontrolla dopo il salto alla sezione fatto all'apertura della pagina
+    const timer = window.setTimeout(handleScroll, 300);
     window.addEventListener("scroll", handleScroll, { passive: true });
     window.addEventListener("resize", handleScroll);
 
     return () => {
+      window.clearTimeout(timer);
       window.removeEventListener("scroll", handleScroll);
       window.removeEventListener("resize", handleScroll);
     };
@@ -58,6 +69,7 @@ export default function SectionNav({ items }: SectionNavProps) {
   }, [activeId]);
 
   const scrollToSection = (id: string) => {
+    setActiveId(id); // evidenziata subito, senza aspettare la fine dello scorrimento
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 

@@ -4,7 +4,8 @@
     "finishings": "Oberflächen",
     "products": "Produkte",
     "contacts": "Kontakt",
-    "language": "Sprache"
+    "language": "Sprache",
+    "faq": "FAQ"
   },
   "finish": {
     "natural": {
@@ -34,8 +35,8 @@
   },
   "banner": {
     "home": {
-      "title": "Die Präzision des Schnitts",
-      "subtitle": "Jede Maserung erzählt eine einzigartige Geschichte."
+      "title": "Ligurischer Schiefer nach Maß",
+      "subtitle": "Die Präzision des Schnitts, aus dem Fontanabuona-Tal"
     },
     "finishings": {
       "title": "Die Kunst der Bearbeitung",
@@ -48,12 +49,16 @@
     "products": {
       "title": "Die Reinheit des Schwarz",
       "subtitle": "Die Eleganz der Farblosigkeit."
+    },
+    "faq": {
+      "subtitle": "Häufige Fragen",
+      "title": "Alles über ligurischen Schiefer"
     }
   },
   "titletextblock": {
     "home": {
       "title": "Vor 50 Jahren aus der Idee von Angiolino Cuneo entstanden",
-      "subtitle": "Die Geschichte von Cuneo Angiolino & C. ist eine Familiengeschichte, tief verwurzelt im Hinterland von Lavagna, getragen von einer Leidenschaft, die von Generation zu Generation weitergegeben wird. Wir verbinden das handwerkliche Können unserer Schieferspalter mit modernsten Bearbeitungstechnologien und betreuen den gesamten Prozess, vom Abbau bis zum Vertrieb, um dem echten schwarzen ligurischen Stein Form und neues Leben zu geben."
+      "subtitle": "Die Geschichte von Cuneo Angiolino & C. ist eine Familiengeschichte, tief verwurzelt im Hinterland von Lavagna, getragen von einer Leidenschaft, die von Generation zu Generation weitergegeben wird. Heute wird das Unternehmen von Angiolinos Kindern geführt, die sein Werk fortsetzen. Wir verbinden das handwerkliche Können unserer Schieferspalter mit modernsten Bearbeitungstechnologien und betreuen den gesamten Prozess, vom Abbau bis zum Vertrieb, um dem echten schwarzen ligurischen Stein Form und neues Leben zu geben."
     },
     "story": {
       "title": "Die Reinheit des Schwarz",
@@ -64,8 +69,8 @@
       "subtitle": "In Innenräumen bieten geschliffene und gebürstete Oberflächen eine angenehme Haptik, Eleganz und leichte Reinigung für Küchenarbeitsplatten oder Böden. Im Außenbereich garantieren naturbelassene, sandgestrahlte oder geflammte Oberflächen höchste Beständigkeit gegen Temperaturschwankungen und die rutschhemmenden Eigenschaften, die für Wege und Poolumrandungen unerlässlich sind."
     },
     "why": {
-      "title": "Auf den Schultern von den Bergen bis ans Meer getragen",
-      "subtitle": "Jahrhundertelang gingen die „Lavagnine“ die Pfade des ligurischen Hinterlands entlang und trugen die schweren, in den Brüchen gewonnenen Schieferplatten auf dem Kopf zu den Dörfern und an die Küste. Eine harte Arbeit, die den Stein untrennbar mit der Geschichte und Kultur der Region verbunden hat. Ligurien kennt diesen Stein seit Jahrhunderten, und genau dieses über Generationen gewachsene Wissen macht ligurischen Schiefer zu einer sicheren Wahl, im Vergleich zu Steinen jüngerer Herkunft, mit denen es noch nicht dieselbe historische Erfahrung gibt."
+      "title": "Aus den Brüchen des Fontanabuona-Tals bis ans Meer",
+      "subtitle": "Jahrhundertelang gingen die Lavagnine, die Trägerinnen des ligurischen Hinterlands, die Pfade des Fontanabuona-Tals entlang und trugen die schweren, in den Brüchen gewonnenen Schieferplatten auf dem Kopf zu den Dörfern und zum Hafen von Lavagna. Von dort wurde der Schiefer über das Meer verschifft – so sehr, dass der Stein im Italienischen den Namen der Stadt trägt: lavagna. Eine harte Arbeit, die den ligurischen Schiefer mit der Geschichte und Kultur des Tigullio verbunden hat, von den Schieferdächern der Dörfer bis zu den Portalen und Treppen der Genueser Paläste. Ihren Weg kann man noch heute auf der Via dell'Ardesia nachgehen, dem Schieferpfad, der von Lavagna zum Monte San Giacomo und Monte Rocchette hinaufführt: Unterwegs erinnert eine gravierte Schieferplatte, 2007 von einem Arbeiter-Hilfsverein aufgestellt, an die Trägerinnen der «ciappe», der Schieferplatten. Genau diese über Jahrhunderte gewachsene Erfahrung macht ligurischen Schiefer zu einer sicheren Wahl gegenüber Steinen jüngerer Herkunft."
     },
     "contacts": {
       "title": "Fordern Sie ein Angebot oder eine Beratung an",
@@ -89,7 +94,11 @@
     },
     "stairs": {
       "title": "Treppen",
-      "subtitle": "Stufen, Setzstufen und Podeste aus Schiefer für innen und außen, nach Maß gefertigt und mit der für die Nutzung am besten geeigneten Oberfläche."
+      "subtitle": "Stufen, Setzstufen und Podeste aus Schiefer für innen und außen, nach Maß gefertigt und mit der für die Nutzung am besten geeigneten Oberfläche. Im Foto: eine Treppe aus geschliffenem Schiefer für eine Wohnung im Zentrum von Chiavari."
+    },
+    "design": {
+      "title": "Design",
+      "subtitle": "In den Händen von Künstlern und Designern wird ligurischer Schiefer zu Licht, Skulptur und Einrichtung: Unikate, die den ganzen Charakter dieses Steins zeigen."
     }
   },
   "boldtexttitleblock": {
@@ -105,10 +114,6 @@
       "title": "Von innen nach außen: wenn Funktion auf Design trifft",
       "subtitle": "Ästhetik, Sicherheit und Langlebigkeit"
     },
-    "why": {
-      "title": "Schwarz von Natur, einzigartig durch seine Herkunft",
-      "subtitle": "Wie sich seine Farbe mit der Zeit verändert"
-    },
     "products": {
       "title": "Vom Steinbruch zum Projekt",
       "subtitle": "Ligurischer Schiefer für Dächer, Böden, Treppen und Accessoires"
@@ -122,33 +127,14 @@
     "copied": "Kopiert",
     "location": "Betriebsstätte"
   },
-  "why": {
-    "bulletPoints": {
-      "color": {
-        "title": "Eine Farbe, die sich mit der Zeit wandelt",
-        "description": "Wir wissen, wie sich das natürliche Schwarz des ligurischen Schiefers im Lauf der Jahre verändert und seine typischen Grautöne annimmt."
-      },
-      "aesthetic": {
-        "title": "Authentische Ästhetik",
-        "description": "Farb- und Texturunterschiede gehören natürlich zum Stein und machen jede Oberfläche einzigartig."
-      },
-      "experience": {
-        "title": "Erfahrung über die Zeit",
-        "description": "Eine lange Verlegetradition lässt uns den Stein nicht nur beim Abbau kennen, sondern auch nach Jahrzehnten der Nutzung."
-      },
-      "durability": {
-        "title": "Eine Wahl für die Dauer",
-        "description": "Wer die natürliche Entwicklung des Schiefers kennt, kann bewusst ein Material wählen, das für die Ewigkeit gemacht ist."
-      }
-    }
-  },
   "products": {
     "nav": {
       "label": "Abschnitte der Seite",
       "roofs": "Dächer",
       "floors": "Böden",
       "stairs": "Treppen",
-      "objects": "Accessoires"
+      "objects": "Accessoires",
+      "design": "Design"
     }
   },
   "gallery": {
@@ -184,8 +170,7 @@
     },
     "stairsAlt": "Schiefertreppe, Foto {{current}} von {{total}}",
     "stairs": {
-      "scala-levigata": "Geschliffene Treppe",
-      "scala-a-spacco": "Spaltraue Treppe"
+      "scala-levigata": "Geschliffene Treppe"
     },
     "roofsDescription": {
       "classico-francese": "Eine Eindeckung mit regelmäßigen, geordneten Linien, geeignet für traditionelle wie für moderne Gebäude.",
@@ -197,7 +182,16 @@
     "vat": "USt-IdNr."
   },
   "home": {
-    "founder": "Angiolino Cuneo, Gründer"
+    "founder": "Angiolino Cuneo (1938–2026), Gründer",
+    "services": {
+      "eyebrow": "Was wir machen",
+      "title": "Ligurischer Schiefer für Dächer, Böden, Treppen und Objekte",
+      "more": "Entdecken",
+      "roofs": "Schieferdächer für Neubauten und Restaurierungen, in klassisch französischer, ligurischer Dreifach- und gestanzter Deckung.",
+      "floors": "Böden für innen und außen, vom traditionellen Genueser Muster bis zu spaltrauen Platten für Höfe und Terrassen.",
+      "stairs": "Stufen, Setzstufen und Podeste nach Maß, mit der Oberfläche, die am besten zu ihrem Einsatzort passt.",
+      "objects": "Schneidebretter, Teller, Untersetzer und Wanddekorationen nach Zeichnung."
+    }
   },
   "reviews": {
     "eyebrow": "Google-Bewertungen",
@@ -226,6 +220,10 @@
     "privacy": {
       "title": "Datenschutz und Cookies | AC Ardesia",
       "description": "Datenschutz- und Cookie-Hinweise der Website von Cuneo Angiolino & C., Cicagna (Italien)."
+    },
+    "faq": {
+      "title": "Häufige Fragen zum ligurischen Schiefer | AC Ardesia",
+      "description": "Wie lange ein Schieferdach hält, wie man Schiefer reinigt, welche Oberfläche passt, ob er für außen geeignet ist: Antworten aus 50 Jahren Erfahrung."
     }
   },
   "whatsapp": {
@@ -234,5 +232,57 @@
   },
   "privacy": {
     "link": "Datenschutz und Cookies"
+  },
+  "faq": {
+    "intro": "Die Fragen, die uns Kunden, Architekten und Bauunternehmen am häufigsten stellen. Wenn Sie Ihre Antwort nicht finden, schreiben Sie uns oder rufen Sie uns an.",
+    "items": [
+      {
+        "q": "Was ist ligurischer Schiefer und was unterscheidet ihn?",
+        "a": "Es ist der schwarze Stein, der seit Jahrhunderten im Fontanabuona-Tal im Hinterland von Lavagna abgebaut wird. Anders als bei Steinen, die erst seit Kurzem auf dem Markt sind, kennt man sein Verhalten nach Jahrzehnten und Jahrhunderten auf Dächern, Böden und Treppen: Diese lange Erfahrung macht ihn zu einer sicheren Wahl."
+      },
+      {
+        "q": "Wie lange hält ein Schieferdach?",
+        "a": "Sehr lange: In Ligurien gibt es Schieferdächer, die Häuser seit Generationen schützen. Die Lebensdauer hängt von der Qualität des Steins, der Verlegung und einer regelmäßigen Wartung ab, etwa der Kontrolle der Platten nach starken Stürmen oder Hagel."
+      },
+      {
+        "q": "Warum verändert Schiefer mit der Zeit seine Farbe?",
+        "a": "Unter dem Einfluss der Witterung nimmt das natürliche Schwarz des ligurischen Schiefers mit den Jahren seine typischen Grautöne an. Das ist eine natürliche und erwartete Entwicklung, die zur Schönheit des Steins gehört: Wir zeigen Ihnen gerne, wie er nach Jahren aussieht."
+      },
+      {
+        "q": "Kann man Schiefer im Außenbereich verwenden?",
+        "a": "Ja. Für außen empfehlen wir natürliche, sandgestrahlte oder geflammte Oberflächen, die Temperaturschwankungen standhalten und rutschfest sind: ideal für Terrassen, Wege, Höfe und Poolränder."
+      },
+      {
+        "q": "Welche Oberfläche soll ich wählen?",
+        "a": "Das hängt davon ab, wo der Stein verwendet wird. Innen sind geschliffene Oberflächen angenehm glatt und leicht zu reinigen, perfekt für Böden und Arbeitsplatten. Außen braucht es rauere, rutschfeste Oberflächen. Auf der Seite Oberflächen finden Sie alle: natur, geschliffen, geflammt, antik, sandgestrahlt und gestockt."
+      },
+      {
+        "q": "Wie reinigt und pflegt man Schiefer?",
+        "a": "Wasser und ein neutrales Reinigungsmittel genügen. Säurehaltige oder aggressive Produkte sollte man vermeiden. Küchenarbeitsplatten und Flächen, die mit Speisen und Flüssigkeiten in Kontakt kommen, können eine Schutzbehandlung erhalten, die die Reinigung erleichtert: Wir empfehlen Ihnen die passende."
+      },
+      {
+        "q": "Fertigen Sie nach Maß?",
+        "a": "Ja, jede Arbeit wird nach Maß gefertigt: Dacheindeckungen, Böden, Treppen, Platten und Objekte nach Zeichnung. Wir betreuen den gesamten Prozess, vom Abbau bis zur Bearbeitung."
+      },
+      {
+        "q": "Wie erhalte ich ein Angebot?",
+        "a": "Rufen Sie uns an, schreiben Sie uns eine E-Mail oder eine WhatsApp-Nachricht. Für ein genaues Angebot helfen uns: die Art der Arbeit, die Maße oder Quadratmeter, der Ort und, falls vorhanden, einige Fotos oder eine Zeichnung."
+      },
+      {
+        "q": "Kann ich die Materialien vor Ort sehen?",
+        "a": "Natürlich: Besuchen Sie uns in Cicagna im Fontanabuona-Tal, um die Platten und die verschiedenen Oberflächen zu sehen. Bitte melden Sie sich vorher an, damit wir uns die nötige Zeit für Sie nehmen können."
+      }
+    ]
+  },
+  "artist": {
+    "eyebrow": "Filiberto Maria Festa",
+    "title": "Lampen aus Schiefer",
+    "text": "Filiberto Maria Festa, in Rom geboren und seit 2006 in Uscio zu Hause, arbeitete als Handwerker im Schiffsinnenausbau, auch für Kreuzfahrtschiffe von Princess Cruises und Cunard. 2014 kam die Wende: die Idee, „das Licht durch die Materie zu formen“. So entstanden seine Lichtskulpturen aus ligurischem Schiefer, in denen die Wärme des LED-Lichts auf die Kühle des schwarzen Steins trifft und immer neue Farbeffekte erzeugt. Seine atnacollection wurde in Gruppen- und Einzelausstellungen in Genua, Venedig, Mailand und Paris gezeigt.",
+    "credit": "Werk von Filiberto Maria Festa",
+    "alt": "Lampe aus ligurischem Schiefer mit ausgeschnittenen Mustern und violettem Licht, von Filiberto Maria Festa",
+    "altExhibition": "Lichtskulpturen aus Schiefer von Filiberto Maria Festa in einer Ausstellung",
+    "altOff": "Ausgeschaltete Lampe aus ligurischem Schiefer mit ausgeschnittenen Mustern, von Filiberto Maria Festa",
+    "altTall": "Hohe Stehlampe aus ligurischem Schiefer mit grünem Licht und Holzfuß, von Filiberto Maria Festa",
+    "altColors": "Die hohe Schieferlampe von Filiberto Maria Festa mit blauem, weißem und rotem Licht"
   }
 }
