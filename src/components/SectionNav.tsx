@@ -77,8 +77,8 @@ export default function SectionNav({ items }: SectionNavProps) {
     <nav
       aria-label={t("products.nav.label")}
       className="
-        sticky top-20 z-30 -mx-6 min-w-0 self-start border-b border-neutral-200 bg-white/95 px-6 backdrop-blur-md sm:-mx-8 sm:px-8
-        lg:top-28 lg:mx-0 lg:border-0 lg:bg-transparent lg:px-0 lg:pt-10 lg:backdrop-blur-none
+        sticky top-20 z-30 -mx-6 min-w-0 self-start border-b border-neutral-200 bg-white px-6 sm:-mx-8 sm:px-8
+        lg:top-28 lg:mx-0 lg:border-0 lg:bg-transparent lg:px-0 lg:pt-10
       "
     >
       <ul

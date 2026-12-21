@@ -14,7 +14,7 @@ export default function ImageBanner({
   const { t } = useTranslation();
 
   return (
-    <section className="relative h-dvh overflow-hidden md:h-[75vh] md:min-h-[500px]">
+    <section className="relative h-svh overflow-hidden md:h-[75vh] md:min-h-[500px]">
       {/* Background */}
       <img
         src={image}

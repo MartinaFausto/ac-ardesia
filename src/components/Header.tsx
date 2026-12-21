@@ -58,10 +58,10 @@ export default function Header() {
     <header
       className={`
         fixed inset-x-0 top-0 z-50
-        transition-all duration-500
+        transition-[background-color,box-shadow] duration-500
         ${
           scrolled || mobileMenuOpen
-            ? "bg-neutral-950/95 shadow-lg backdrop-blur-md"
+            ? "bg-neutral-950/95 shadow-lg md:backdrop-blur-md"
             : "bg-transparent"
         }
       `}
